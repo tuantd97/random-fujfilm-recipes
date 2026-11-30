@@ -2,7 +2,7 @@ import { Suspense } from "react";
 import type { Metadata } from "next";
 
 import { RecipeCatalog } from "@/components/recipe-catalog";
-import { filmSimulations, findScene, recipes } from "@/lib/recipes";
+import { filmSimulations, findScene, findTag, recipes } from "@/lib/recipes";
 
 export const metadata: Metadata = {
   title: "Tất cả recipes",
@@ -10,17 +10,15 @@ export const metadata: Metadata = {
 };
 
 async function Catalog({ searchParams }: { searchParams: PageProps<"/recipes">["searchParams"] }) {
-  const { q, scene, sim } = await searchParams;
-  return (
-    <RecipeCatalog
-      initialFilters={{
-        query: typeof q === "string" ? q : undefined,
-        scene: findScene(typeof scene === "string" ? scene : undefined)?.slug,
-        filmSimulation:
-          typeof sim === "string" && filmSimulations.includes(sim) ? sim : undefined,
-      }}
-    />
-  );
+  const { q, scene, tag, sim } = await searchParams;
+  const initialFilters = {
+    query: typeof q === "string" ? q : undefined,
+    scene: findScene(typeof scene === "string" ? scene : undefined)?.slug,
+    tag: findTag(typeof tag === "string" ? tag : undefined)?.slug,
+    filmSimulation: typeof sim === "string" && filmSimulations.includes(sim) ? sim : undefined,
+  };
+  // Remount when a link brings new filters (e.g. a tag badge), instead of keeping old state.
+  return <RecipeCatalog key={JSON.stringify(initialFilters)} initialFilters={initialFilters} />;
 }
 
 export default function RecipesPage({ searchParams }: PageProps<"/recipes">) {

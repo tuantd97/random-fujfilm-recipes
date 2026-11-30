@@ -3,16 +3,16 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { CalendarClock, CloudSun, Shuffle, Sparkles } from "lucide-react";
 
-import { FilterChip } from "@/components/filter-chip";
 import { ForecastHighlights, ForecastOutlook, slotElementId } from "@/components/forecast-outlook";
 import { RecipeDetail } from "@/components/recipe-detail";
 import { RecipePickCard } from "@/components/recipe-pick-card";
+import { ScopeFilters, type Scope } from "@/components/scope-filters";
 import { WeatherPanel } from "@/components/weather-panel";
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { useWeather } from "@/hooks/use-weather";
-import { findScene, pickRandomSet, recipes, recipesInScene, scenes, type Recipe } from "@/lib/recipes";
+import { findScene, findTag, pickRandomSet, recipes, recipesInScope, type Recipe } from "@/lib/recipes";
 import { forecastHighlights, forecastSlots, OUTLOOK_HOURS } from "@/lib/forecast-slots";
 import { recommend, weatherProfile } from "@/lib/recommend";
 
@@ -20,9 +20,10 @@ const PICK_COUNT = 3;
 
 type Mode = "now" | "forecast" | "random";
 
-function syncUrl(sceneSlug?: string, recipeSlug?: string) {
+function syncUrl({ scene, tag }: Scope, recipeSlug?: string) {
   const params = new URLSearchParams();
-  if (sceneSlug) params.set("scene", sceneSlug);
+  if (scene) params.set("scene", scene);
+  if (tag) params.set("tag", tag);
   if (recipeSlug) params.set("r", recipeSlug);
   const query = params.toString();
   window.history.replaceState(null, "", query ? `?${query}` : window.location.pathname);
@@ -31,12 +32,14 @@ function syncUrl(sceneSlug?: string, recipeSlug?: string) {
 export function RecipeExplorer({
   initialSlug,
   initialScene,
+  initialTag,
 }: {
   initialSlug?: string;
   initialScene?: string;
+  initialTag?: string;
 }) {
   const weather = useWeather();
-  const [scene, setScene] = useState<string | undefined>(initialScene);
+  const [scope, setScope] = useState<Scope>({ scene: initialScene, tag: initialTag });
   const [mode, setMode] = useState<Mode>("now");
   const [randomPicks, setRandomPicks] = useState<Recipe[]>([]);
   // A recipe the user clicked (or opened via ?r=). Undefined = show the first card.
@@ -45,8 +48,10 @@ export function RecipeExplorer({
   const [flashSlot, setFlashSlot] = useState<number>();
   const detailRef = useRef<HTMLElement>(null);
 
-  const pool = recipesInScene(scene);
-  const activeScene = findScene(scene);
+  const pool = recipesInScope(scope);
+  const scopeLabel = [findScene(scope.scene)?.name, findTag(scope.tag)?.name]
+    .filter(Boolean)
+    .join(" + ");
 
   const profile = useMemo(
     () => (weather.weather ? weatherProfile(weather.weather) : undefined),
@@ -55,9 +60,9 @@ export function RecipeExplorer({
   const recommendations = useMemo(
     () =>
       profile && weather.weather
-        ? recommend(recipesInScene(scene), profile, weather.weather.time.slice(0, 10), PICK_COUNT)
+        ? recommend(recipesInScope(scope), profile, weather.weather.time.slice(0, 10), PICK_COUNT)
         : [],
-    [profile, weather.weather, scene],
+    [profile, weather.weather, scope],
   );
 
   const slots = useMemo(
@@ -68,10 +73,10 @@ export function RecipeExplorer({
     () =>
       weather.weather
         ? slots.map((slot) =>
-            recommend(recipesInScene(scene), slot.profile, weather.weather!.time.slice(0, 10), PICK_COUNT),
+            recommend(recipesInScope(scope), slot.profile, weather.weather!.time.slice(0, 10), PICK_COUNT),
           )
         : [],
-    [slots, weather.weather, scene],
+    [slots, weather.weather, scope],
   );
   const highlights = useMemo(() => forecastHighlights(slots), [slots]);
 
@@ -85,11 +90,11 @@ export function RecipeExplorer({
     recipes.find((r) => r.slug === selectedSlug) ?? (list.length > 0 ? list[0] : undefined);
 
   const roll = useCallback(
-    (sceneSlug: string | undefined, avoid: string[]) => {
-      setRandomPicks(pickRandomSet(recipesInScene(sceneSlug), PICK_COUNT, avoid));
+    (inScope: Scope, avoid: string[]) => {
+      setRandomPicks(pickRandomSet(recipesInScope(inScope), PICK_COUNT, avoid));
       setSelectedSlug(undefined);
       setRolls((n) => n + 1);
-      syncUrl(sceneSlug);
+      syncUrl(inScope);
     },
     [],
   );
@@ -97,8 +102,8 @@ export function RecipeExplorer({
   function changeMode(next: Mode) {
     setMode(next);
     setSelectedSlug(undefined);
-    syncUrl(scene);
-    if (next === "random" && randomPicks.length === 0) roll(scene, []);
+    syncUrl(scope);
+    if (next === "random" && randomPicks.length === 0) roll(scope, []);
   }
 
   function openSlot(index: number) {
@@ -107,7 +112,7 @@ export function RecipeExplorer({
     const top = slotRecommendations[index]?.[0]?.recipe;
     if (top) {
       setSelectedSlug(top.slug);
-      syncUrl(scene, top.slug);
+      syncUrl(scope, top.slug);
     }
     setFlashSlot(index);
     // Wait for the tab panel to render before scrolling to the slot.
@@ -117,16 +122,16 @@ export function RecipeExplorer({
     setTimeout(() => setFlashSlot(undefined), 1600);
   }
 
-  function selectScene(sceneSlug?: string) {
-    setScene(sceneSlug);
+  function changeScope(next: Scope) {
+    setScope(next);
     setSelectedSlug(undefined);
-    syncUrl(sceneSlug);
-    if (mode === "random") roll(sceneSlug, randomPicks.map((r) => r.slug));
+    syncUrl(next);
+    if (mode === "random") roll(next, randomPicks.map((r) => r.slug));
   }
 
   function selectRecipe(recipe: Recipe) {
     setSelectedSlug(recipe.slug);
-    syncUrl(scene, recipe.slug);
+    syncUrl(scope, recipe.slug);
     // On phones the cards stack, so bring the details into view if they're below the fold.
     requestAnimationFrame(() => {
       const el = detailRef.current;
@@ -144,12 +149,12 @@ export function RecipeExplorer({
       if (e.code === "Space" || e.key.toLowerCase() === "r") {
         e.preventDefault();
         setMode("random");
-        roll(scene, randomPicks.map((r) => r.slug));
+        roll(scope, randomPicks.map((r) => r.slug));
       }
     }
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
-  }, [roll, scene, randomPicks]);
+  }, [roll, scope, randomPicks]);
 
   return (
     <div className="flex w-full flex-col gap-6">
@@ -164,16 +169,7 @@ export function RecipeExplorer({
 
       <section className="flex flex-col gap-3">
         <h2 className="text-sm font-medium text-muted-foreground">Lọc theo điều kiện chụp</h2>
-        <div role="radiogroup" aria-label="Lọc theo điều kiện chụp" className="flex flex-wrap gap-2">
-          <FilterChip active={!scene} onClick={() => selectScene(undefined)}>
-            Tất cả <span className="opacity-60">{recipes.length}</span>
-          </FilterChip>
-          {scenes.map((s) => (
-            <FilterChip key={s.slug} active={scene === s.slug} onClick={() => selectScene(s.slug)}>
-              {s.name} <span className="opacity-60">{recipesInScene(s.slug).length}</span>
-            </FilterChip>
-          ))}
-        </div>
+        <ScopeFilters scene={scope.scene} tag={scope.tag} onChange={changeScope} />
       </section>
 
       <Tabs value={mode} onValueChange={(value) => changeMode(value as Mode)} className="gap-4">
@@ -199,7 +195,7 @@ export function RecipeExplorer({
                   <span className="font-medium text-foreground">{profile.summary}</span>
                 </span>{" "}
                 <span>
-                  · trong {pool.length} recipes{activeScene ? ` của ${activeScene.name}` : ""}
+                  · trong {pool.length} recipes{scopeLabel ? ` của ${scopeLabel}` : ""}
                 </span>
               </>
             ) : weather.status === "loading" ? (
@@ -236,7 +232,7 @@ export function RecipeExplorer({
           <p className="flex gap-2 text-sm text-muted-foreground">
             <CalendarClock className="mt-0.5 size-4 shrink-0 text-amber-500" />
             {slots.length > 0
-              ? `Ánh sáng ${OUTLOOK_HOURS} giờ tới theo dự báo, mỗi khung kèm top ${PICK_COUNT} trong ${pool.length} recipes${activeScene ? ` của ${activeScene.name}` : ""}.`
+              ? `Ánh sáng ${OUTLOOK_HOURS} giờ tới theo dự báo, mỗi khung kèm top ${PICK_COUNT} trong ${pool.length} recipes${scopeLabel ? ` của ${scopeLabel}` : ""}.`
               : weather.status === "loading"
                 ? "Đang đọc dự báo theo giờ…"
                 : "Cần thời tiết để xem dự báo. Chọn vị trí ở trên."}
@@ -258,13 +254,13 @@ export function RecipeExplorer({
           <div className="flex flex-wrap items-center justify-between gap-2">
             <p className="text-sm text-muted-foreground">
               {PICK_COUNT} recipe ngẫu nhiên trong {pool.length} recipes
-              {activeScene ? ` của ${activeScene.name}` : ""}
+              {scopeLabel ? ` của ${scopeLabel}` : ""}
               <span className="hidden sm:inline">
                 {" "}
                 · nhấn <kbd className="rounded border bg-muted px-1.5 py-0.5 font-mono text-xs">Space</kbd>
               </span>
             </p>
-            <Button variant="outline" onClick={() => roll(scene, randomPicks.map((r) => r.slug))}>
+            <Button variant="outline" onClick={() => roll(scope, randomPicks.map((r) => r.slug))}>
               <Shuffle /> Random lại
             </Button>
           </div>

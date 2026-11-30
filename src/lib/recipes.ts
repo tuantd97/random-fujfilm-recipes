@@ -61,6 +61,8 @@ export const filmSimulations = [
 export type RecipeFilters = {
   query?: string;
   scene?: string;
+  /** Slug of one of `extraTags`. */
+  tag?: string;
   filmSimulation?: string;
 };
 
@@ -68,9 +70,9 @@ const normalize = (s: string) =>
   s.normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/đ/gi, "d").toLowerCase();
 
 /** Filters for the catalog page; the text query matches name, film stock and description. */
-export function filterRecipes({ query, scene, filmSimulation }: RecipeFilters) {
+export function filterRecipes({ query, scene, tag, filmSimulation }: RecipeFilters) {
   const q = query ? normalize(query.trim()) : "";
-  return recipesInScene(scene).filter((r) => {
+  return recipesInScope({ scene, tag }).filter((r) => {
     if (filmSimulation && filmSimulationOf(r) !== filmSimulation) return false;
     if (!q) return true;
     return normalize(`${r.name} ${r.emulates} ${r.description} ${r.scenes.join(" ")}`).includes(q);
@@ -79,7 +81,68 @@ export function filterRecipes({ query, scene, filmSimulation }: RecipeFilters) {
 
 /** Recipes in a scene category, or every recipe when no scene is given. */
 export function recipesInScene(sceneSlug?: string) {
-  return sceneSlug ? recipes.filter((r) => r.categories.includes(sceneSlug)) : recipes;
+  return recipesInScope({ scene: sceneSlug });
+}
+
+/** Recipes matching a scene category and/or a tag; every recipe when neither is set. */
+export function recipesInScope({ scene, tag }: Pick<RecipeFilters, "scene" | "tag">) {
+  if (!scene && !tag) return recipes;
+  return recipes.filter(
+    (r) =>
+      (!scene || r.categories.includes(scene)) &&
+      (!tag || r.scenes.some((t) => tagSlug(t) === tag)),
+  );
+}
+
+// Tags that share a name with a scene category. Every recipe carrying one also
+// sits in that category, so the category filter already covers them.
+const CATEGORY_TAGS: Record<string, string> = {
+  night: "night",
+  portraits: "portraits",
+  street: "street-photography",
+  "golden-hour": "golden-hour",
+  travel: "travel",
+  "black-white": "black-and-white",
+  cinematic: "cinematic",
+  overcast: "overcast",
+};
+
+export type Tag = { slug: string; name: string };
+
+export function tagSlug(name: string) {
+  return normalize(name)
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+}
+
+/** Recipe tags that no scene category covers, most used first. */
+export const extraTags: Tag[] = (() => {
+  const counts = new Map<string, Tag & { count: number }>();
+  for (const name of recipes.flatMap((r) => r.scenes)) {
+    const slug = tagSlug(name);
+    if (CATEGORY_TAGS[slug]) continue;
+    const entry = counts.get(slug) ?? { slug, name, count: 0 };
+    entry.count++;
+    counts.set(slug, entry);
+  }
+  return [...counts.values()]
+    .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name))
+    .map(({ slug, name }) => ({ slug, name }));
+})();
+
+export function findTag(slug: string | null | undefined) {
+  return slug ? extraTags.find((t) => t.slug === slug) : undefined;
+}
+
+/** Where a recipe's tag badge should lead: its tag filter, or the matching category. */
+export function filterForTag(name: string): Pick<RecipeFilters, "scene" | "tag"> {
+  const slug = tagSlug(name);
+  return CATEGORY_TAGS[slug] ? { scene: CATEGORY_TAGS[slug] } : { tag: slug };
+}
+
+export function filterHrefForTag(name: string) {
+  const { scene, tag } = filterForTag(name);
+  return scene ? `/recipes?scene=${scene}` : `/recipes?tag=${tag}`;
 }
 
 const SETTING_GROUPS: { label: string; names: string[] }[] = [

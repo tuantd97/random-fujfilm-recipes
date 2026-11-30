@@ -24,7 +24,7 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import { Separator } from "@/components/ui/separator";
-import { getTips, groupSettings, settingsToText, type Recipe } from "@/lib/recipes";
+import { filterHrefForTag, getTips, groupSettings, settingsToText, type Recipe } from "@/lib/recipes";
 
 export function RecipeDetail({
   recipe,
@@ -63,9 +63,14 @@ export function RecipeDetail({
         </CardTitle>
         <CardDescription className="text-sm leading-relaxed">{recipe.description}</CardDescription>
         <div className="flex flex-wrap gap-1.5 pt-2">
-          {recipe.scenes.map((scene) => (
-            <Badge key={scene} variant="secondary">
-              {scene}
+          {recipe.scenes.map((tag) => (
+            <Badge
+              key={tag}
+              variant="secondary"
+              render={<Link href={filterHrefForTag(tag)} title={`Xem các recipe ${tag}`} />}
+              className="hover:bg-foreground/15"
+            >
+              {tag}
             </Badge>
           ))}
         </div>

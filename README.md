@@ -8,7 +8,7 @@ A web app that suggests Fujifilm film simulation recipes based on the weather wh
 - **Weather where you are**: temperature, feels-like, today's high/low, rainfall, chance of rain, humidity, wind, cloud cover, UV, sunrise/sunset and golden hour
 - **Top 3 recipes for the weather**, each with the reason it was suggested
 - **12 giờ tới** tab: the hourly forecast is split into light slots (night / golden hour / day × sky), each with its own top 3; heads-ups under the weather card for sunny golden hours, incoming rain and clearing rain (`src/lib/forecast-slots.ts`)
-- Filter by shooting condition (the 8 scene categories from fujirecipes.io); both the suggestions and the random picks only use the filtered list
+- Filter by shooting condition (the 8 scene categories from fujirecipes.io) plus a **tag** row for the 14 recipe tags no category covers (Daylight, Skin tones, Warm tones, Moody…), one tag at a time, combined with the category; the suggestions, the 12-hour view and the random picks only use the filtered list. URL param: `?tag=<slug>`. Tag badges on recipes are clickable filters.
 - **Random** tab: draws 3 random recipes; press `Space` or `R` to draw again
 - **`/recipes`**: the full list of recipes with filters (search by name/film/description, scene category, film simulation); filters live in the URL
 - **`/recipes/[slug]`**: a detail page per recipe (settings, shooting tips, compatible cameras, categories, similar recipes), prerendered at build time
