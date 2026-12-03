@@ -40,6 +40,29 @@ function syncUrl(filters: RecipeFilters) {
   rememberUrl(url);
 }
 
+const LAST_RECIPE_KEY = "catalog-last-recipe";
+const recipeElementId = (slug: string) => `recipe-${slug}`;
+
+/** Bring the recipe the user opened last back into view, then forget it. */
+function restoreLastRecipe() {
+  let slug: string | null = null;
+  try {
+    slug = sessionStorage.getItem(LAST_RECIPE_KEY);
+    sessionStorage.removeItem(LAST_RECIPE_KEY);
+  } catch {
+    return;
+  }
+  const el = slug && document.getElementById(recipeElementId(slug));
+  if (!el) return;
+  const scroll = () => el.scrollIntoView({ block: "center" });
+  // Next resets the scroll position after navigating; scroll again once it has.
+  scroll();
+  requestAnimationFrame(scroll);
+  setTimeout(scroll, 150);
+  el.classList.add("ring-2", "ring-amber-500/70");
+  setTimeout(() => el.classList.remove("ring-2", "ring-amber-500/70"), 1600);
+}
+
 function rememberUrl(url: string) {
   try {
     sessionStorage.setItem(CATALOG_URL_KEY, url);
@@ -81,7 +104,11 @@ export function RecipeCatalog({
   );
 
   // Filters may also arrive via the URL (shared link, browser Back): remember those too.
-  useEffect(() => rememberUrl(window.location.pathname + window.location.search), []);
+  // Runs again when Next shows this page from its cache (Back), not only on first load.
+  useEffect(() => {
+    rememberUrl(window.location.pathname + window.location.search);
+    restoreLastRecipe();
+  }, []);
 
   function update(patch: Partial<RecipeFilters>) {
     const next = { ...filters, ...patch };
@@ -167,13 +194,21 @@ export function RecipeCatalog({
               // The title link stretches over the whole card; tag buttons sit above it.
               <li
                 key={recipe.slug}
-                className="group relative flex items-center gap-3 rounded-xl border bg-card p-4 transition-colors has-[a:focus-visible]:ring-3 has-[a:focus-visible]:ring-ring/50 hover:border-foreground/30 hover:bg-muted/40"
+                id={recipeElementId(recipe.slug)}
+                className="group relative flex items-center gap-3 rounded-xl border bg-card p-4 transition-all duration-500 has-[a:focus-visible]:ring-3 has-[a:focus-visible]:ring-ring/50 hover:border-foreground/30 hover:bg-muted/40"
               >
                 <div className="min-w-0 flex-1">
                   <div className="flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
                     <h2 className="font-semibold">
                       <Link
                         href={`/recipes/${recipe.slug}`}
+                        onClick={() => {
+                          try {
+                            sessionStorage.setItem(LAST_RECIPE_KEY, recipe.slug);
+                          } catch {
+                            // Storage blocked: Back just won't scroll to the recipe.
+                          }
+                        }}
                         className="outline-none after:absolute after:inset-0 after:rounded-xl"
                       >
                         {recipe.name}
