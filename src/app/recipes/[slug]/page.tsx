@@ -6,6 +6,7 @@ import { ChevronRight } from "lucide-react";
 
 import { BackToCatalog } from "@/components/back-to-catalog";
 import { RecipeDetail } from "@/components/recipe-detail";
+import { brandHref, brandSlugOf, findBrand } from "@/lib/brands";
 import { filmSimulationOf, findRecipe, recipes, scenes, type Recipe } from "@/lib/recipes";
 
 export function generateStaticParams() {
@@ -42,10 +43,23 @@ async function RecipeContent({ params }: { params: PageProps<"/recipes/[slug]">[
 
   const categories = scenes.filter((s) => recipe.categories.includes(s.slug));
   const similar = similarRecipes(recipe);
+  const brand = findBrand(brandSlugOf(recipe));
 
   return (
     <>
       <RecipeDetail recipe={recipe} titleAs="h1" />
+
+      {brand && (
+        <p className="text-sm text-muted-foreground">
+          Hãng film:{" "}
+          <Link
+            href={brandHref(brand.slug)}
+            className="font-medium text-foreground underline underline-offset-4"
+          >
+            {brand.name}
+          </Link>
+        </p>
+      )}
 
       {categories.length > 0 && (
         <section className="flex flex-col gap-2">

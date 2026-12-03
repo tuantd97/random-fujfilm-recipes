@@ -1,0 +1,54 @@
+"use client";
+
+import { useEffect, useRef } from "react";
+import Link from "next/link";
+
+import { brandHref, brands } from "@/lib/brands";
+import { recipes, recipesInScope } from "@/lib/recipes";
+import { cn } from "@/lib/utils";
+
+/** Row of links between the brand pages that carries the current filters along. */
+export function BrandSwitcher({ active, search }: { active?: string; search: string }) {
+  const items = [
+    { slug: undefined, name: "Tất cả", count: recipes.length },
+    ...brands.map((b) => ({
+      slug: b.slug,
+      name: b.name,
+      count: recipesInScope({ brand: b.slug }).length,
+    })),
+  ];
+
+  // On narrow screens the row scrolls sideways: keep the current brand in view.
+  const navRef = useRef<HTMLElement>(null);
+  useEffect(() => {
+    const nav = navRef.current;
+    const current = nav?.querySelector<HTMLElement>("[aria-current]");
+    if (!nav || !current) return;
+    nav.scrollLeft = current.offsetLeft - (nav.clientWidth - current.offsetWidth) / 2;
+  }, [active]);
+
+  return (
+    <nav
+      ref={navRef}
+      aria-label="Hãng film"
+      className="relative -mx-4 flex gap-1 overflow-x-auto border-b px-4 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:px-0"
+    >
+      {items.map((item) => {
+        const current = item.slug === active;
+        return (
+          <Link
+            key={item.slug ?? "all"}
+            href={`${brandHref(item.slug)}${search}`}
+            aria-current={current ? "page" : undefined}
+            className={cn(
+              "-mb-px shrink-0 border-b-2 border-transparent px-2.5 py-2 text-sm font-medium whitespace-nowrap text-muted-foreground transition-colors hover:text-foreground",
+              current && "border-foreground text-foreground",
+            )}
+          >
+            {item.name} <span className="text-xs opacity-60">{item.count}</span>
+          </Link>
+        );
+      })}
+    </nav>
+  );
+}

@@ -1,6 +1,7 @@
 import data from "@/data/recipes.json";
 import sceneData from "@/data/scenes.json";
 import tipsData from "@/data/tips.json";
+import { brandSlugOf } from "@/lib/brands";
 
 export type RecipeSetting = {
   name: string;
@@ -64,15 +65,17 @@ export type RecipeFilters = {
   /** Slug of one of `extraTags`. */
   tag?: string;
   filmSimulation?: string;
+  /** Slug from `brands`; set by the brand pages. */
+  brand?: string;
 };
 
 const normalize = (s: string) =>
   s.normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/đ/gi, "d").toLowerCase();
 
 /** Filters for the catalog page; the text query matches name, film stock and description. */
-export function filterRecipes({ query, scene, tag, filmSimulation }: RecipeFilters) {
+export function filterRecipes({ query, scene, tag, filmSimulation, brand }: RecipeFilters) {
   const q = query ? normalize(query.trim()) : "";
-  return recipesInScope({ scene, tag }).filter((r) => {
+  return recipesInScope({ scene, tag, brand }).filter((r) => {
     if (filmSimulation && filmSimulationOf(r) !== filmSimulation) return false;
     if (!q) return true;
     return normalize(`${r.name} ${r.emulates} ${r.description} ${r.scenes.join(" ")}`).includes(q);
@@ -84,11 +87,16 @@ export function recipesInScene(sceneSlug?: string) {
   return recipesInScope({ scene: sceneSlug });
 }
 
-/** Recipes matching a scene category and/or a tag; every recipe when neither is set. */
-export function recipesInScope({ scene, tag }: Pick<RecipeFilters, "scene" | "tag">) {
-  if (!scene && !tag) return recipes;
+/** Recipes matching a scene category, tag and/or brand; every recipe when none is set. */
+export function recipesInScope({
+  scene,
+  tag,
+  brand,
+}: Pick<RecipeFilters, "scene" | "tag" | "brand">) {
+  if (!scene && !tag && !brand) return recipes;
   return recipes.filter(
     (r) =>
+      (!brand || brandSlugOf(r) === brand) &&
       (!scene || r.categories.includes(scene)) &&
       (!tag || r.scenes.some((t) => tagSlug(t) === tag)),
   );

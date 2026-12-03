@@ -1,8 +1,10 @@
 import { Suspense } from "react";
 import type { Metadata } from "next";
 
+import { CatalogSkeleton } from "@/components/catalog-skeleton";
 import { RecipeCatalog } from "@/components/recipe-catalog";
-import { filmSimulations, findScene, findTag, recipes } from "@/lib/recipes";
+import { parseCatalogParams } from "@/lib/catalog-params";
+import { recipes } from "@/lib/recipes";
 
 export const metadata: Metadata = {
   title: "Tất cả recipes",
@@ -10,13 +12,7 @@ export const metadata: Metadata = {
 };
 
 async function Catalog({ searchParams }: { searchParams: PageProps<"/recipes">["searchParams"] }) {
-  const { q, scene, tag, sim } = await searchParams;
-  const initialFilters = {
-    query: typeof q === "string" ? q : undefined,
-    scene: findScene(typeof scene === "string" ? scene : undefined)?.slug,
-    tag: findTag(typeof tag === "string" ? tag : undefined)?.slug,
-    filmSimulation: typeof sim === "string" && filmSimulations.includes(sim) ? sim : undefined,
-  };
+  const initialFilters = parseCatalogParams(await searchParams);
   // Remount when a link brings new filters (e.g. a tag badge), instead of keeping old state.
   return <RecipeCatalog key={JSON.stringify(initialFilters)} initialFilters={initialFilters} />;
 }
@@ -32,15 +28,7 @@ export default function RecipesPage({ searchParams }: PageProps<"/recipes">) {
         </p>
       </div>
 
-      <Suspense
-        fallback={
-          <div className="flex flex-col gap-3">
-            {Array.from({ length: 5 }, (_, i) => (
-              <div key={i} className="h-32 animate-pulse rounded-xl bg-muted" />
-            ))}
-          </div>
-        }
-      >
+      <Suspense fallback={<CatalogSkeleton />}>
         <Catalog searchParams={searchParams} />
       </Suspense>
     </main>

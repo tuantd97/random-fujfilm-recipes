@@ -2,47 +2,77 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import { useSearchParams } from "next/navigation";
 import { ChevronRight, Search, X } from "lucide-react";
 
-import { CATALOG_QUERY_KEY } from "@/components/back-to-catalog";
+import { CATALOG_URL_KEY } from "@/components/back-to-catalog";
+import { BrandSwitcher } from "@/components/brand-switcher";
 import { ScopeFilters } from "@/components/scope-filters";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { brandSlugOf, findBrand } from "@/lib/brands";
+import { parseCatalogParams } from "@/lib/catalog-params";
 import {
   filmSimulationOf,
   filmSimulations,
   filterForTag,
   filterRecipes,
   getTips,
-  recipes,
   recipesInScope,
   type RecipeFilters,
 } from "@/lib/recipes";
 import { cn } from "@/lib/utils";
 
-function syncUrl({ query, scene, tag, filmSimulation }: RecipeFilters) {
+/** The filters as a URL query string ("" when none). The brand lives in the path instead. */
+function toSearch({ query, scene, tag, filmSimulation }: RecipeFilters) {
   const params = new URLSearchParams();
-  if (query?.trim()) params.set("q", query.trim());
+  if (query) params.set("q", query);
   if (scene) params.set("scene", scene);
   if (tag) params.set("tag", tag);
   if (filmSimulation) params.set("sim", filmSimulation);
-  const search = params.toString() ? `?${params}` : "";
-  // Keep filters in the URL (browser Back) and in the session (the detail page's back link).
-  window.history.replaceState(null, "", search || window.location.pathname);
-  rememberQuery(search);
+  return params.toString() ? `?${params}` : "";
 }
 
-function rememberQuery(search: string) {
+function syncUrl(filters: RecipeFilters) {
+  // Keep filters in the URL (browser Back) and in the session (the detail page's back link).
+  const url = `${window.location.pathname}${toSearch(filters)}`;
+  window.history.replaceState(null, "", url);
+  rememberUrl(url);
+}
+
+function rememberUrl(url: string) {
   try {
-    sessionStorage.setItem(CATALOG_QUERY_KEY, search);
+    sessionStorage.setItem(CATALOG_URL_KEY, url);
   } catch {
     // Storage blocked; the back link just opens the unfiltered list.
   }
 }
 
-export function RecipeCatalog({ initialFilters }: { initialFilters: RecipeFilters }) {
+export function RecipeCatalog({
+  initialFilters,
+  brand,
+}: {
+  initialFilters: RecipeFilters;
+  /** Set on a brand page; limits the list and every count to that brand. */
+  brand?: string;
+}) {
   const [filters, setFilters] = useState<RecipeFilters>(initialFilters);
-  const results = filterRecipes(filters).sort((a, b) => a.name.localeCompare(b.name));
+  // Next keeps visited pages alive, so follow the URL when it changes from outside
+  // (header submenu, tag badge, back link) instead of showing stale filters.
+  const searchParams = useSearchParams();
+  const urlSearch = searchParams.toString();
+  const [seenSearch, setSeenSearch] = useState(urlSearch);
+  if (urlSearch !== seenSearch) {
+    setSeenSearch(urlSearch);
+    const next = parseCatalogParams(Object.fromEntries(searchParams));
+    if (toSearch(next) !== toSearch(filters)) setFilters(next);
+  }
+  const results = filterRecipes({ ...filters, brand }).sort((a, b) => a.name.localeCompare(b.name));
+  const inBrand = recipesInScope({ brand });
+  // Only offer simulations this brand uses, plus whatever is already selected.
+  const simulations = filmSimulations.filter(
+    (sim) => sim === filters.filmSimulation || inBrand.some((r) => filmSimulationOf(r) === sim),
+  );
   const hasFilters = !!(
     filters.query?.trim() ||
     filters.scene ||
@@ -51,7 +81,7 @@ export function RecipeCatalog({ initialFilters }: { initialFilters: RecipeFilter
   );
 
   // Filters may also arrive via the URL (shared link, browser Back): remember those too.
-  useEffect(() => rememberQuery(window.location.search), []);
+  useEffect(() => rememberUrl(window.location.pathname + window.location.search), []);
 
   function update(patch: Partial<RecipeFilters>) {
     const next = { ...filters, ...patch };
@@ -65,7 +95,8 @@ export function RecipeCatalog({ initialFilters }: { initialFilters: RecipeFilter
     if (target.tag) {
       update({ tag: target.tag });
     } else {
-      const keepTag = filters.tag && recipesInScope({ scene: target.scene, tag: filters.tag }).length > 0;
+      const keepTag =
+        filters.tag && recipesInScope({ scene: target.scene, tag: filters.tag, brand }).length > 0;
       update({ scene: target.scene, tag: keepTag ? filters.tag : undefined });
     }
     window.scrollTo({ top: 0, behavior: "smooth" });
@@ -73,6 +104,8 @@ export function RecipeCatalog({ initialFilters }: { initialFilters: RecipeFilter
 
   return (
     <div className="flex flex-col gap-5">
+      <BrandSwitcher active={brand} search={toSearch(filters)} />
+
       <div className="flex flex-col gap-3">
         <div className="flex flex-col gap-2 sm:flex-row">
           <div className="relative flex-1">
@@ -93,7 +126,7 @@ export function RecipeCatalog({ initialFilters }: { initialFilters: RecipeFilter
             className="h-8 cursor-pointer rounded-lg border border-input bg-background px-2.5 text-sm outline-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 dark:bg-input/30"
           >
             <option value="">Mọi film simulation</option>
-            {filmSimulations.map((sim) => (
+            {simulations.map((sim) => (
               <option key={sim} value={sim}>
                 {sim}
               </option>
@@ -101,12 +134,12 @@ export function RecipeCatalog({ initialFilters }: { initialFilters: RecipeFilter
           </select>
         </div>
 
-        <ScopeFilters scene={filters.scene} tag={filters.tag} onChange={update} />
+        <ScopeFilters scene={filters.scene} tag={filters.tag} brand={brand} onChange={update} />
       </div>
 
       <div className="flex items-center justify-between gap-2 text-sm text-muted-foreground">
         <p aria-live="polite">
-          {results.length} / {recipes.length} recipes
+          {results.length} / {inBrand.length} recipes
         </p>
         {hasFilters && (
           <Button
@@ -147,6 +180,11 @@ export function RecipeCatalog({ initialFilters }: { initialFilters: RecipeFilter
                       </Link>
                     </h2>
                     {sim && <span className="font-mono text-xs text-muted-foreground">{sim}</span>}
+                    {!brand && (
+                      <span className="rounded border px-1.5 text-[11px] text-muted-foreground">
+                        {findBrand(brandSlugOf(recipe))?.name}
+                      </span>
+                    )}
                   </div>
                   {recipe.emulates && recipe.emulates !== recipe.name && (
                     <p className="text-xs text-muted-foreground">Emulates {recipe.emulates}</p>

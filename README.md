@@ -13,6 +13,7 @@ A web app that suggests Fujifilm film simulation recipes based on the weather wh
 - **`/recipes`**: the full list of recipes with filters (search by name/film/description, scene category, film simulation); filters live in the URL
 - **`/recipes/[slug]`**: a detail page per recipe (settings, shooting tips, compatible cameras, categories, similar recipes), prerendered at build time
 - Top header with a menu to switch between Trang chủ (Home) and Recipes
+- **Recipes submenu by film brand**: `/recipes/brand/<slug>` for `kodak`, `fujifilm`, `cine` (CineStill + Kodak Vision3), `ilford-harman`, `other` and `looks`, with the same filters as `/recipes` and a brand tab row that carries them across. The brand is derived from each recipe's `emulates` field in `src/lib/brands.ts`; after `yarn scrape`, check new recipes there (add "look" recipes to `LOOK_SLUGS`).
 - Each recipe has its own shareable link: `/?r=<slug>` (with a filter: `/?scene=<scene>&r=<slug>`)
 - Shooting tips in Vietnamese for every recipe (`src/data/tips.json`)
 
