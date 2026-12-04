@@ -51,7 +51,7 @@ const LOOK_SLUGS = new Set([
 const RULES: [brand: string, pattern: RegExp][] = [
   ["cine", /cinestill|vision3/i],
   ["kodak", /kodak|tri-x|kodachrome|portra|ektar|ektachrome/i],
-  ["fujifilm", /fujifilm|fujicolor|reala|velvia|provia|astia|superia|natura|pro 400h/i],
+  ["fujifilm", /fujifilm|fujicolor|fujichrome|fortia|reala|velvia|provia|astia|superia|natura|pro 400h/i],
   ["ilford-harman", /ilford|harman/i],
   ["other", /agfa|polaroid|lucky/i],
 ];

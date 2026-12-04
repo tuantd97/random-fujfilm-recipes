@@ -115,5 +115,43 @@
     ],
     "sourceUrl": "https://www.lomography.com/films/871910958-agfa-vista-400/photos",
     "custom": true
+  },
+  {
+    "slug": "fujichrome-fortia-sp",
+    "name": "Fujichrome Fortia SP",
+    "emulates": "Fujichrome Fortia SP (ISO 50 slide film)",
+    "description": "A Velvia-based recipe after Fujifilm's Japan-only 2005–2007 slide film: colors a step beyond Velvia 50, vivid orange-reds, pinks and lime-yellow greens, cyan-leaning skies, a warm tone and punchy contrast with highlights that clip easily.",
+    "scenes": [
+      "Daylight",
+      "Vivid color",
+      "Warm tones",
+      "Travel"
+    ],
+    "categories": [
+      "travel"
+    ],
+    "settings": [
+      { "name": "Film Simulation", "value": "Velvia" },
+      { "name": "Dynamic Range", "value": "DR400" },
+      { "name": "Highlight", "value": "+1" },
+      { "name": "Shadow", "value": "+1" },
+      { "name": "Color", "value": "+3" },
+      { "name": "White Balance", "value": "Daylight (5500K)" },
+      { "name": "WB Shift", "value": "Red +1 · Blue −2" },
+      { "name": "Color Chrome FX", "value": "Strong" },
+      { "name": "Color Chrome FX Blue", "value": "Weak" },
+      { "name": "Sharpness", "value": "+1" },
+      { "name": "Noise Reduction", "value": "−2" },
+      { "name": "Clarity", "value": "+1" },
+      { "name": "Grain Effect", "value": "Off" },
+      { "name": "ISO", "value": "Auto, ISO 500 up to ISO 6400" },
+      { "name": "Exposure Comp.", "value": "0 to +1/3" }
+    ],
+    "cameras": [
+      "X100VI", "X-T5", "X-T50", "X-E5", "X-M5", "X-H2", "X-H2S", "X-S20",
+      "X-S10", "X-E4", "X-Pro3", "X-T4", "X100V", "X-T30 II"
+    ],
+    "sourceUrl": "https://www.35mmc.com/20/02/2024/5-frames-with-fujichrome-fortia-sp-and-yashica-fx-3/",
+    "custom": true
   }
 ]
