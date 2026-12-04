@@ -349,5 +349,15 @@
       "Clarity +2 làm rõ các dãy núi ở xa."
     ],
     "avoid": "Không dùng cho chân dung vì da sẽ đỏ au. X-T3 bỏ dòng Clarity."
+  },
+  "lucky-color-200": {
+    "bestFor": "Ngoài trời nắng, phố ban ngày, cảnh có nhiều màu đỏ (biển hiệu, áo, đèn lồng).",
+    "tips": [
+      "Đỏ hồng và sạch là điểm nhấn: Color Chrome FX Strong giữ đỏ đậm mà không bị bệt.",
+      "WB Shift Red +2, Blue 0 để nghiêng đỏ nhẹ nhưng không ngả vàng như Kodak Gold hay ColorPlus.",
+      "DR100 cố ý để vùng sáng cháy sớm như film; nắng gắt thì bù −1/3 EV.",
+      "Ảnh nhạt quá thì tăng Color lên +2, rực quá thì hạ về 0."
+    ],
+    "avoid": "Trời âm u, sương mù hoặc trong nhà dễ cho màu xám, đục. Cần Classic Negative và Clarity (X-Trans IV/V). Công thức tự đề xuất từ mô tả trong các bài review, chưa đối chiếu trực tiếp với ảnh film."
   }
 }

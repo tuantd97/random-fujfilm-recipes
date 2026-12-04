@@ -24,7 +24,7 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import { Separator } from "@/components/ui/separator";
-import { filterHrefForTag, getTips, groupSettings, settingsToText, type Recipe } from "@/lib/recipes";
+import { filterHrefForTag, getTips, groupSettings, settingsToText, sourceLabel, type Recipe } from "@/lib/recipes";
 
 export function RecipeDetail({
   recipe,
@@ -133,7 +133,9 @@ export function RecipeDetail({
               rel="noopener noreferrer"
               className="mt-3 inline-flex items-center gap-1 text-xs text-muted-foreground underline underline-offset-4 hover:text-foreground"
             >
-              Đọc ghi chú &amp; hỏi đáp đầy đủ trên FujiRecipes
+              {recipe.custom
+                ? "Đọc bài review film gốc mà công thức dựa theo"
+                : "Đọc ghi chú & hỏi đáp đầy đủ trên FujiRecipes"}
               <ExternalLink className="size-3" />
             </a>
           </section>
@@ -173,7 +175,7 @@ export function RecipeDetail({
             render={<a href={recipe.sourceUrl} target="_blank" rel="noopener noreferrer" />}
             nativeButton={false}
           >
-            View on FujiRecipes
+            {sourceLabel(recipe)}
             <ExternalLink />
           </Button>
         </div>

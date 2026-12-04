@@ -90,6 +90,10 @@ Then commit the updated `recipes.json`.
 
 The **Mẹo chụp** (shooting tips) section in `src/data/tips.json` is hand-written in our own words and isn't produced by the scraper. The Notes/FAQ articles on fujirecipes.io are the author's copyrighted content and aren't copied; the app only links to the original page. When a new recipe is added, add a matching entry to `tips.json` by its `slug` (the section is hidden if there isn't one).
 
+### Custom recipes
+
+Recipes that aren't on fujirecipes.io (for example **Lucky Color 200**) live in `src/data/custom-recipes.json`, which `yarn scrape` never touches; `src/lib/recipes.ts` merges them into the same list. Each entry has the same shape as `recipes.json` plus `"custom": true`, and its `sourceUrl` points to the review the recipe was based on, so the detail page links to "Xem review film gốc" instead of FujiRecipes. Add a `tips.json` entry for it too, and check that `src/lib/brands.ts` puts its `emulates` in the right brand.
+
 ## Deploying to Vercel (Hobby/free)
 
 1. Push the repo to GitHub.
