@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { CalendarClock, CloudSun, Shuffle, Sparkles } from "lucide-react";
+import { useTranslations } from "next-intl";
 
 import { ForecastHighlights, ForecastOutlook, slotElementId } from "@/components/forecast-outlook";
 import { RecipeDetail } from "@/components/recipe-detail";
@@ -11,6 +12,7 @@ import { WeatherPanel } from "@/components/weather-panel";
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import { useRecipeText } from "@/hooks/use-recipe-text";
 import { useWeather } from "@/hooks/use-weather";
 import { findScene, findTag, pickRandomSet, recipes, recipesInScope, type Recipe } from "@/lib/recipes";
 import { forecastHighlights, forecastSlots, OUTLOOK_HOURS } from "@/lib/forecast-slots";
@@ -38,6 +40,9 @@ export function RecipeExplorer({
   initialScene?: string;
   initialTag?: string;
 }) {
+  const t = useTranslations("Home");
+  const tLight = useTranslations("Light");
+  const text = useRecipeText();
   const weather = useWeather();
   const [scope, setScope] = useState<Scope>({ scene: initialScene, tag: initialTag });
   const [mode, setMode] = useState<Mode>("now");
@@ -49,7 +54,12 @@ export function RecipeExplorer({
   const detailRef = useRef<HTMLElement>(null);
 
   const pool = recipesInScope(scope);
-  const scopeLabel = [findScene(scope.scene)?.name, findTag(scope.tag)?.name]
+  const activeScene = findScene(scope.scene);
+  const activeTag = findTag(scope.tag);
+  const scopeLabel = [
+    activeScene && text.sceneName(activeScene.slug, activeScene.name),
+    activeTag && text.tagName(activeTag.name),
+  ]
     .filter(Boolean)
     .join(" + ");
 
@@ -168,20 +178,20 @@ export function RecipeExplorer({
       />
 
       <section className="flex flex-col gap-3">
-        <h2 className="text-sm font-medium text-muted-foreground">Lọc theo điều kiện chụp</h2>
+        <h2 className="text-sm font-medium text-muted-foreground">{t("filterHeading")}</h2>
         <ScopeFilters scene={scope.scene} tag={scope.tag} onChange={changeScope} />
       </section>
 
       <Tabs value={mode} onValueChange={(value) => changeMode(value as Mode)} className="gap-4">
         <TabsList className="w-full sm:w-fit">
           <TabsTrigger value="now" className="px-3">
-            <CloudSun /> Bây giờ
+            <CloudSun /> {t("tabNow")}
           </TabsTrigger>
           <TabsTrigger value="forecast" className="px-3">
-            <CalendarClock /> {OUTLOOK_HOURS} giờ tới
+            <CalendarClock /> {t("tabForecast", { hours: OUTLOOK_HOURS })}
           </TabsTrigger>
           <TabsTrigger value="random" className="px-3">
-            <Shuffle /> Ngẫu nhiên
+            <Shuffle /> {t("tabRandom")}
           </TabsTrigger>
         </TabsList>
 
@@ -191,17 +201,22 @@ export function RecipeExplorer({
             {profile ? (
               <>
                 <span>
-                  Top {PICK_COUNT} cho{" "}
-                  <span className="font-medium text-foreground">{profile.summary}</span>
+                  {t.rich("topFor", {
+                    count: PICK_COUNT,
+                    summary: `${tLight(profile.summary.phase)} · ${tLight(profile.summary.sky)}`,
+                    b: (chunks) => <span className="font-medium text-foreground">{chunks}</span>,
+                  })}
                 </span>{" "}
                 <span>
-                  · trong {pool.length} recipes{scopeLabel ? ` của ${scopeLabel}` : ""}
+                  {scopeLabel
+                    ? t("poolCountIn", { count: pool.length, scope: scopeLabel })
+                    : t("poolCount", { count: pool.length })}
                 </span>
               </>
             ) : weather.status === "loading" ? (
-              "Đang đọc thời tiết để gợi ý…"
+              t("readingWeather")
             ) : (
-              "Cần thời tiết để gợi ý. Chọn vị trí ở trên, hoặc thử tab Ngẫu nhiên."
+              t("needWeather")
             )}
           </p>
           {recommendations.length > 0 ? (
@@ -232,10 +247,15 @@ export function RecipeExplorer({
           <p className="flex gap-2 text-sm text-muted-foreground">
             <CalendarClock className="mt-0.5 size-4 shrink-0 text-amber-500" />
             {slots.length > 0
-              ? `Ánh sáng ${OUTLOOK_HOURS} giờ tới theo dự báo, mỗi khung kèm top ${PICK_COUNT} trong ${pool.length} recipes${scopeLabel ? ` của ${scopeLabel}` : ""}.`
+              ? t(scopeLabel ? "forecastIntroIn" : "forecastIntro", {
+                  hours: OUTLOOK_HOURS,
+                  top: PICK_COUNT,
+                  count: pool.length,
+                  scope: scopeLabel,
+                })
               : weather.status === "loading"
-                ? "Đang đọc dự báo theo giờ…"
-                : "Cần thời tiết để xem dự báo. Chọn vị trí ở trên."}
+                ? t("readingForecast")
+                : t("needForecast")}
           </p>
           {slots.length > 0 ? (
             <ForecastOutlook
@@ -253,15 +273,22 @@ export function RecipeExplorer({
         <TabsContent value="random" className="flex flex-col gap-3">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <p className="text-sm text-muted-foreground">
-              {PICK_COUNT} recipe ngẫu nhiên trong {pool.length} recipes
-              {scopeLabel ? ` của ${scopeLabel}` : ""}
+              {t(scopeLabel ? "randomIntroIn" : "randomIntro", {
+                picks: PICK_COUNT,
+                count: pool.length,
+                scope: scopeLabel,
+              })}
               <span className="hidden sm:inline">
                 {" "}
-                · nhấn <kbd className="rounded border bg-muted px-1.5 py-0.5 font-mono text-xs">Space</kbd>
+                {t.rich("pressSpace", {
+                  kbd: (chunks) => (
+                    <kbd className="rounded border bg-muted px-1.5 py-0.5 font-mono text-xs">{chunks}</kbd>
+                  ),
+                })}
               </span>
             </p>
             <Button variant="outline" onClick={() => roll(scope, randomPicks.map((r) => r.slug))}>
-              <Shuffle /> Random lại
+              <Shuffle /> {t("reroll")}
             </Button>
           </div>
           <div key={rolls} className="grid gap-3 sm:grid-cols-3">
@@ -281,7 +308,7 @@ export function RecipeExplorer({
 
       {selected && (
         <section ref={detailRef} className="flex scroll-mt-20 flex-col gap-3">
-          <h2 className="text-sm font-medium text-muted-foreground">Chi tiết recipe</h2>
+          <h2 className="text-sm font-medium text-muted-foreground">{t("detailHeading")}</h2>
           <RecipeDetail key={selected.slug} recipe={selected} showPageLink />
         </section>
       )}

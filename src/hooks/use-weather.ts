@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
+import { useLocale } from "next-intl";
 
 import {
   fetchWeather,
@@ -43,6 +44,7 @@ function savePlace(place: Place | undefined) {
 }
 
 export function useWeather() {
+  const locale = useLocale();
   const [state, setState] = useState<WeatherState>({ status: "loading" });
   // Only the latest request may write state, so a slow response can't overwrite a newer one.
   const requestId = useRef(0);
@@ -80,7 +82,7 @@ export function useWeather() {
       // The place name is nice to have; weather still shows if the reverse lookup fails.
       const [weather, named] = await Promise.all([
         fetchWeather(latitude, longitude),
-        reverseGeocode(latitude, longitude).catch(() => ({
+        reverseGeocode(latitude, longitude, locale).catch(() => ({
           name: formatCoords(latitude, longitude),
           country: undefined,
         })),
@@ -89,7 +91,7 @@ export function useWeather() {
       savePlace(undefined);
       setState({
         status: "ready",
-        place: { latitude, longitude, ...named, source: "gps" },
+        place: { latitude, longitude, ...named, locale, source: "gps" },
         weather,
         updatedAt: new Date(),
       });
@@ -97,15 +99,28 @@ export function useWeather() {
       if (id !== requestId.current) return;
       setState((s) => ({ ...s, status: "error", error: "network" }));
     }
-  }, []);
+  }, [locale]);
 
   // Fetch once per page load: a city the user picked before wins over asking for location.
   useEffect(() => {
     const id = ++requestId.current;
     const saved = readSavedPlace();
-    if (saved) void fetchForPlace(saved, id);
-    else void fetchForCurrentLocation(id);
-  }, [fetchForPlace, fetchForCurrentLocation]);
+    if (!saved) {
+      void fetchForCurrentLocation(id);
+    } else if (saved.locale === locale) {
+      void fetchForPlace(saved, id);
+    } else {
+      // The place was saved in the other language: look its name up again.
+      void reverseGeocode(saved.latitude, saved.longitude, locale)
+        .then((named) => {
+          const place = { ...saved, ...named, locale };
+          savePlace(place);
+          return place;
+        })
+        .catch(() => saved)
+        .then((place) => fetchForPlace(place, id));
+    }
+  }, [locale, fetchForPlace, fetchForCurrentLocation]);
 
   const locateMe = useCallback(() => {
     const id = ++requestId.current;
@@ -134,12 +149,13 @@ export function useWeather() {
         longitude: result.longitude,
         name: [result.name, result.region].filter((p, i, a) => p && a.indexOf(p) === i).join(", "),
         country: result.country,
+        locale,
         source: "search",
       };
       savePlace(place);
       loadPlace(place);
     },
-    [loadPlace],
+    [locale, loadPlace],
   );
 
   return { ...state, refresh, choosePlace, locateMe };

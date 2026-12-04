@@ -2,6 +2,7 @@ import data from "@/data/recipes.json";
 import customData from "@/data/custom-recipes.json";
 import sceneData from "@/data/scenes.json";
 import tipsData from "@/data/tips.json";
+import viData from "@/data/recipes.vi.json";
 import { brandSlugOf } from "@/lib/brands";
 
 export type RecipeSetting = {
@@ -30,7 +31,7 @@ export type Scene = {
   name: string;
 };
 
-/** Hand-written shooting tips (our own words, not copied from the source). */
+/** Hand-written shooting tips (our own words, not copied from the source), per language. */
 export type RecipeTips = {
   bestFor: string;
   tips: string[];
@@ -41,10 +42,22 @@ export type RecipeTips = {
 export const recipes: Recipe[] = [...data, ...customData];
 export const scenes: Scene[] = sceneData;
 
-const tips: Record<string, RecipeTips> = tipsData;
+const tips: Record<string, { en: RecipeTips; vi: RecipeTips } | undefined> = tipsData;
 
-export function getTips(slug: string): RecipeTips | undefined {
-  return tips[slug];
+export function getTips(slug: string, locale: string): RecipeTips | undefined {
+  return tips[slug]?.[locale === "vi" ? "vi" : "en"];
+}
+
+// Vietnamese text for the English fields of the data files, written in our own words.
+const vi: Record<string, { description: string; emulates?: string } | undefined> = viData;
+
+export function descriptionOf(recipe: Recipe, locale: string) {
+  return (locale === "vi" && vi[recipe.slug]?.description) || recipe.description;
+}
+
+/** The film a recipe emulates; film names are shared, descriptive phrases are translated. */
+export function emulatesOf(recipe: Recipe, locale: string) {
+  return (locale === "vi" && vi[recipe.slug]?.emulates) || recipe.emulates;
 }
 
 export function findScene(slug: string | null | undefined) {
@@ -53,11 +66,6 @@ export function findScene(slug: string | null | undefined) {
 
 export function findRecipe(slug: string) {
   return recipes.find((r) => r.slug === slug);
-}
-
-/** Label for the link to `sourceUrl`. */
-export function sourceLabel(recipe: Pick<Recipe, "custom">) {
-  return recipe.custom ? "Xem review film gốc" : "View on FujiRecipes";
 }
 
 export function filmSimulationOf(recipe: Recipe) {
@@ -82,13 +90,20 @@ export type RecipeFilters = {
 const normalize = (s: string) =>
   s.normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/đ/gi, "d").toLowerCase();
 
-/** Filters for the catalog page; the text query matches name, film stock and description. */
-export function filterRecipes({ query, scene, tag, filmSimulation, brand }: RecipeFilters) {
+/**
+ * Filters for the catalog page. The text query is matched against `textOf`, so
+ * callers can search the language on screen.
+ */
+export function filterRecipes(
+  { query, scene, tag, filmSimulation, brand }: RecipeFilters,
+  textOf: (r: Recipe) => string = (r) =>
+    `${r.name} ${r.emulates} ${r.description} ${r.scenes.join(" ")}`,
+) {
   const q = query ? normalize(query.trim()) : "";
   return recipesInScope({ scene, tag, brand }).filter((r) => {
     if (filmSimulation && filmSimulationOf(r) !== filmSimulation) return false;
     if (!q) return true;
-    return normalize(`${r.name} ${r.emulates} ${r.description} ${r.scenes.join(" ")}`).includes(q);
+    return normalize(textOf(r)).includes(q);
   });
 }
 
@@ -163,13 +178,14 @@ export function filterHrefForTag(name: string) {
   return scene ? `/recipes?scene=${scene}` : `/recipes?tag=${tag}`;
 }
 
+/** `label` is a key of the `SettingGroups` messages. */
 const SETTING_GROUPS: { label: string; names: string[] }[] = [
-  { label: "Base", names: ["Film Simulation", "Dynamic Range"] },
-  { label: "Tone", names: ["Highlight", "Shadow"] },
-  { label: "Color", names: ["Color", "Color Chrome FX", "Color Chrome FX Blue"] },
-  { label: "White Balance", names: ["White Balance", "WB Shift"] },
-  { label: "Detail", names: ["Sharpness", "Noise Reduction", "Clarity", "Grain Effect"] },
-  { label: "Exposure", names: ["ISO", "Exposure Comp."] },
+  { label: "base", names: ["Film Simulation", "Dynamic Range"] },
+  { label: "tone", names: ["Highlight", "Shadow"] },
+  { label: "color", names: ["Color", "Color Chrome FX", "Color Chrome FX Blue"] },
+  { label: "white-balance", names: ["White Balance", "WB Shift"] },
+  { label: "detail", names: ["Sharpness", "Noise Reduction", "Clarity", "Grain Effect"] },
+  { label: "exposure", names: ["ISO", "Exposure Comp."] },
 ];
 
 export function groupSettings(settings: RecipeSetting[]) {
@@ -179,7 +195,7 @@ export function groupSettings(settings: RecipeSetting[]) {
   }));
   const known = new Set(SETTING_GROUPS.flatMap((g) => g.names));
   const other = settings.filter((s) => !known.has(s.name));
-  if (other.length > 0) groups.push({ label: "Other", settings: other });
+  if (other.length > 0) groups.push({ label: "other", settings: other });
   return groups.filter((g) => g.settings.length > 0);
 }
 
@@ -200,12 +216,4 @@ export function pickRandomSet(from: Recipe[], count: number, avoid: string[] = [
   const fresh = shuffled(from.filter((r) => !avoid.includes(r.slug)));
   const seen = shuffled(from.filter((r) => avoid.includes(r.slug)));
   return [...fresh, ...seen].slice(0, count);
-}
-
-export function settingsToText(recipe: Recipe) {
-  return [
-    `${recipe.name} — Fujifilm recipe`,
-    ...recipe.settings.map((s) => `${s.name}: ${s.value}`),
-    `Source: ${recipe.sourceUrl}`,
-  ].join("\n");
 }

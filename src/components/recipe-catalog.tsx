@@ -1,23 +1,24 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { ChevronRight, Search, X } from "lucide-react";
+import { useTranslations } from "next-intl";
 
 import { CATALOG_URL_KEY } from "@/components/back-to-catalog";
 import { BrandSwitcher } from "@/components/brand-switcher";
 import { ScopeFilters } from "@/components/scope-filters";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import { brandSlugOf, findBrand } from "@/lib/brands";
+import { useRecipeText } from "@/hooks/use-recipe-text";
+import { Link } from "@/i18n/navigation";
+import { brandSlugOf } from "@/lib/brands";
 import { parseCatalogParams } from "@/lib/catalog-params";
 import {
   filmSimulationOf,
   filmSimulations,
   filterForTag,
   filterRecipes,
-  getTips,
   recipesInScope,
   type RecipeFilters,
 } from "@/lib/recipes";
@@ -65,7 +66,7 @@ function restoreLastRecipe() {
 
 function rememberUrl(url: string) {
   try {
-    sessionStorage.setItem(CATALOG_URL_KEY, url);
+    sessionStorage.setItem(CATALOG_URL_KEY, url.replace(/^\/(en|vi)(?=\/|$|\?)/, ""));
   } catch {
     // Storage blocked; the back link just opens the unfiltered list.
   }
@@ -80,6 +81,10 @@ export function RecipeCatalog({
   brand?: string;
 }) {
   const [filters, setFilters] = useState<RecipeFilters>(initialFilters);
+  const t = useTranslations("Catalog");
+  const tBrands = useTranslations("Brands");
+  const tDetail = useTranslations("Detail");
+  const text = useRecipeText();
   // Next keeps visited pages alive, so follow the URL when it changes from outside
   // (header submenu, tag badge, back link) instead of showing stale filters.
   const searchParams = useSearchParams();
@@ -90,7 +95,12 @@ export function RecipeCatalog({
     const next = parseCatalogParams(Object.fromEntries(searchParams));
     if (toSearch(next) !== toSearch(filters)) setFilters(next);
   }
-  const results = filterRecipes({ ...filters, brand }).sort((a, b) => a.name.localeCompare(b.name));
+  // Search what's on screen: the translated description and tag names.
+  const results = filterRecipes(
+    { ...filters, brand },
+    (r) =>
+      `${r.name} ${text.emulates(r)} ${r.emulates} ${text.description(r)} ${r.scenes.map(text.tagName).join(" ")}`,
+  ).sort((a, b) => a.name.localeCompare(b.name));
   const inBrand = recipesInScope({ brand });
   // Only offer simulations this brand uses, plus whatever is already selected.
   const simulations = filmSimulations.filter(
@@ -141,18 +151,18 @@ export function RecipeCatalog({
               type="search"
               value={filters.query ?? ""}
               onChange={(e) => update({ query: e.target.value })}
-              placeholder="Tìm theo tên, film, mô tả…"
-              aria-label="Tìm recipe"
+              placeholder={t("searchPlaceholder")}
+              aria-label={t("searchLabel")}
               className="pl-8"
             />
           </div>
           <select
             value={filters.filmSimulation ?? ""}
             onChange={(e) => update({ filmSimulation: e.target.value || undefined })}
-            aria-label="Lọc theo film simulation"
+            aria-label={t("simLabel")}
             className="h-8 cursor-pointer rounded-lg border border-input bg-background px-2.5 text-sm outline-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 dark:bg-input/30"
           >
-            <option value="">Mọi film simulation</option>
+            <option value="">{t("allSims")}</option>
             {simulations.map((sim) => (
               <option key={sim} value={sim}>
                 {sim}
@@ -166,7 +176,7 @@ export function RecipeCatalog({
 
       <div className="flex items-center justify-between gap-2 text-sm text-muted-foreground">
         <p aria-live="polite">
-          {results.length} / {inBrand.length} recipes
+          {t("resultCount", { shown: results.length, total: inBrand.length })}
         </p>
         {hasFilters && (
           <Button
@@ -176,20 +186,21 @@ export function RecipeCatalog({
               update({ query: "", scene: undefined, tag: undefined, filmSimulation: undefined })
             }
           >
-            <X /> Xoá bộ lọc
+            <X /> {t("clear")}
           </Button>
         )}
       </div>
 
       {results.length === 0 ? (
         <p className="rounded-xl border border-dashed px-4 py-10 text-center text-sm text-muted-foreground">
-          Không có recipe nào khớp bộ lọc.
+          {t("empty")}
         </p>
       ) : (
         <ul className="flex flex-col gap-3">
           {results.map((recipe) => {
             const sim = filmSimulationOf(recipe);
-            const tips = getTips(recipe.slug);
+            const tips = text.tips(recipe.slug);
+            const emulates = text.emulates(recipe);
             return (
               // The title link stretches over the whole card; tag buttons sit above it.
               <li
@@ -217,19 +228,21 @@ export function RecipeCatalog({
                     {sim && <span className="font-mono text-xs text-muted-foreground">{sim}</span>}
                     {!brand && (
                       <span className="rounded border px-1.5 text-[11px] text-muted-foreground">
-                        {findBrand(brandSlugOf(recipe))?.name}
+                        {tBrands(`${brandSlugOf(recipe)}.name`)}
                       </span>
                     )}
                   </div>
-                  {recipe.emulates && recipe.emulates !== recipe.name && (
-                    <p className="text-xs text-muted-foreground">Emulates {recipe.emulates}</p>
+                  {emulates && emulates !== recipe.name && (
+                    <p className="text-xs text-muted-foreground">
+                      {tDetail("emulates", { film: emulates })}
+                    </p>
                   )}
                   <p className="mt-1.5 line-clamp-2 text-sm text-muted-foreground">
-                    {recipe.description}
+                    {text.description(recipe)}
                   </p>
                   {tips && (
                     <p className="mt-1.5 line-clamp-1 text-sm">
-                      <span className="font-medium">Ánh sáng hợp: </span>
+                      <span className="font-medium">{t("bestFor")} </span>
                       <span className="text-muted-foreground">{tips.bestFor}</span>
                     </p>
                   )}
@@ -244,13 +257,13 @@ export function RecipeCatalog({
                           key={tag}
                           type="button"
                           onClick={() => filterByBadge(tag)}
-                          title={`Lọc theo ${tag}`}
+                          title={t("filterBy", { tag: text.tagName(tag) })}
                           className={cn(
                             "relative z-10 rounded-md bg-secondary px-2 py-0.5 text-xs text-secondary-foreground transition-colors hover:bg-foreground/15",
                             active && "bg-primary text-primary-foreground hover:bg-primary/80",
                           )}
                         >
-                          {tag}
+                          {text.tagName(tag)}
                         </button>
                       );
                     })}

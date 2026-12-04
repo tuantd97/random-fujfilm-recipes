@@ -1,3 +1,6 @@
+import { useTranslations } from "next-intl";
+
+import { useRecipeText } from "@/hooks/use-recipe-text";
 import { cn } from "@/lib/utils";
 import type { Recipe } from "@/lib/recipes";
 
@@ -11,13 +14,20 @@ export function RecipePickCard({
 }: {
   recipe: Recipe;
   rank: number;
-  /** Why it was suggested; falls back to the recipe's own tags. */
+  /** Keys of the `Reasons` messages; falls back to the recipe's own tags. */
   reasons?: string[];
   selected: boolean;
   onSelect: () => void;
 }) {
   const filmSimulation = recipe.settings.find((s) => s.name === "Film Simulation")?.value;
-  const chips = reasons && reasons.length > 0 ? reasons : recipe.scenes;
+  const t = useTranslations("Detail");
+  const tReasons = useTranslations("Reasons");
+  const text = useRecipeText();
+  const emulates = text.emulates(recipe);
+  const chips =
+    reasons && reasons.length > 0
+      ? reasons.map((key) => tReasons(key))
+      : recipe.scenes.map(text.tagName);
 
   return (
     <button
@@ -44,9 +54,9 @@ export function RecipePickCard({
       </div>
       <div>
         <p className="leading-snug font-semibold">{recipe.name}</p>
-        {recipe.emulates && recipe.emulates !== recipe.name && (
+        {emulates && emulates !== recipe.name && (
           <p className="mt-0.5 line-clamp-1 text-xs text-muted-foreground">
-            Emulates {recipe.emulates}
+            {t("emulates", { film: emulates })}
           </p>
         )}
       </div>

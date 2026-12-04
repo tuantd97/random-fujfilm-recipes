@@ -1,394 +1,872 @@
 {
   "acros-street-documentary": {
-    "bestFor": "Phố trưa nắng gắt, tương phản mạnh, tường gạch, biển hiệu, mặt đường ướt.",
-    "tips": [
-      "Đo sáng theo vùng sáng, để EV âm giữ trung tông thấp và bóng đổ sâu.",
-      "Kính lọc R làm trời xanh tối lại, tách bầu trời khỏi toà nhà rõ hơn.",
-      "Clarity +3 tạo độ gắt ở viền mà không bị quầng như khi đẩy Sharpness."
-    ],
-    "avoid": "X-T3 không có Clarity nên không áp dụng nguyên bản được. Trên máy 40MP, hạt Large sẽ lộ rõ hơn."
+    "en": {
+      "bestFor": "Harsh midday streets with strong contrast, brick walls, signage, wet pavement.",
+      "tips": [
+        "Meter for the highlights and let negative EV keep midtones low and shadows deep.",
+        "The red filter darkens blue skies and separates the sky from buildings.",
+        "Clarity +3 bites into edges without the halos you get from pushing Sharpness."
+      ],
+      "avoid": "The X-T3 has no Clarity, so it can't be used as is. Large grain is more obvious on 40MP bodies."
+    },
+    "vi": {
+      "bestFor": "Phố trưa nắng gắt, tương phản mạnh, tường gạch, biển hiệu, mặt đường ướt.",
+      "tips": [
+        "Đo sáng theo vùng sáng, để EV âm giữ trung tông thấp và bóng đổ sâu.",
+        "Kính lọc R làm trời xanh tối lại, tách bầu trời khỏi toà nhà rõ hơn.",
+        "Clarity +3 tạo độ gắt ở viền mà không bị quầng như khi đẩy Sharpness."
+      ],
+      "avoid": "X-T3 không có Clarity nên không áp dụng nguyên bản được. Trên máy 40MP, hạt Large sẽ lộ rõ hơn."
+    }
   },
   "agfa-vista-200": {
-    "bestFor": "Ngày nắng thoáng hoặc trời sáng có mây, cảnh nhiều màu đỏ, sơn tường, đồ kim loại.",
-    "tips": [
-      "Hạt Strong/Large là cố ý, tạo cảm giác film rẻ tiền hơi sần.",
-      "Shift đỏ +4 được cân lại bằng xanh −3, nên da vẫn ấm chứ không cam.",
-      "Classic Negative cho tương phản giòn hơn hẳn Classic Chrome."
-    ],
-    "avoid": "Cần máy có Classic Negative (X-Trans IV/V), X-T3 không dùng được."
+    "en": {
+      "bestFor": "Open sunny days or bright cloud, scenes full of red, painted walls, metal.",
+      "tips": [
+        "Strong, Large grain is deliberate: it gives that slightly rough cheap-film feel.",
+        "The +4 red shift is balanced by −3 blue, so skin stays warm rather than orange.",
+        "Classic Negative gives much crisper contrast than Classic Chrome."
+      ],
+      "avoid": "Needs a body with Classic Negative (X-Trans IV/V); not available on the X-T3."
+    },
+    "vi": {
+      "bestFor": "Ngày nắng thoáng hoặc trời sáng có mây, cảnh nhiều màu đỏ, sơn tường, đồ kim loại.",
+      "tips": [
+        "Hạt Strong/Large là cố ý, tạo cảm giác film rẻ tiền hơi sần.",
+        "WB Shift đỏ +4 được cân lại bằng xanh −3, nên da vẫn ấm chứ không cam.",
+        "Classic Negative cho tương phản giòn hơn hẳn Classic Chrome."
+      ],
+      "avoid": "Cần máy có Classic Negative (X-Trans IV/V), X-T3 không dùng được."
+    }
   },
   "astia-100f-slide-film": {
-    "bestFor": "Ánh sáng mềm, đều: bóng râm buổi sáng, chân dung trời âm u, cạnh cửa sổ.",
-    "tips": [
-      "DR200 + Shadow +1 giữ độ 'nảy' trung tông kiểu phim dương bản.",
-      "Highlight 0 để da sáng và nền pastel không cháy trắng.",
-      "Khác bản Astia Soft Portrait: bản này giữ tương phản hơn, không làm mịn da."
-    ],
-    "avoid": "Trên X-T3 bỏ dòng Clarity, các thông số còn lại giữ nguyên."
+    "en": {
+      "bestFor": "Soft, even light: morning shade, overcast portraits, window light.",
+      "tips": [
+        "DR200 with Shadow +1 keeps the midtone snap of slide film.",
+        "Highlight 0 stops bright skin and pastel backgrounds from blowing out.",
+        "Unlike Astia Soft Portrait, it keeps more contrast and doesn't smooth skin."
+      ],
+      "avoid": "On the X-T3 skip Clarity; keep the other values."
+    },
+    "vi": {
+      "bestFor": "Ánh sáng mềm, đều: bóng râm buổi sáng, chân dung trời âm u, cạnh cửa sổ.",
+      "tips": [
+        "DR200 + Shadow +1 giữ độ 'nảy' trung tông kiểu phim dương bản.",
+        "Highlight 0 để da sáng và nền pastel không cháy trắng.",
+        "Khác bản Astia Soft Portrait: bản này giữ tương phản hơn, không làm mịn da."
+      ],
+      "avoid": "Trên X-T3 bỏ dòng Clarity, các thông số còn lại giữ nguyên."
+    }
   },
   "astia-soft-skin-portrait": {
-    "bestFor": "Chân dung ở ánh sáng cửa sổ, phòng hướng bắc, bóng râm buổi chiều.",
-    "tips": [
-      "Clarity −3 là điểm chính: da mịn nhẹ như phủ phấn mà không bị nhựa.",
-      "Sharpness −2 vẫn giữ mi và tóc đủ nét để khuôn mặt có điểm tựa.",
-      "Đo sáng cho da; DR200 lo phần cửa sổ sáng phía sau."
-    ],
-    "avoid": "Không hợp nắng gắt giữa trưa vì ảnh sẽ bị bệt. X-T3 không có Clarity."
+    "en": {
+      "bestFor": "Portraits in window light, north-facing rooms, afternoon shade.",
+      "tips": [
+        "Clarity −3 is the key move: gently powdered skin without a plastic look.",
+        "Sharpness −2 still keeps lashes and hair defined enough to anchor the face.",
+        "Meter for skin; DR200 handles a bright window behind."
+      ],
+      "avoid": "Not for harsh midday sun, where it turns flat. The X-T3 has no Clarity."
+    },
+    "vi": {
+      "bestFor": "Chân dung ở ánh sáng cửa sổ, phòng hướng bắc, bóng râm buổi chiều.",
+      "tips": [
+        "Clarity −3 là điểm chính: da mịn nhẹ như phủ phấn mà không bị nhựa.",
+        "Sharpness −2 vẫn giữ mi và tóc đủ nét để khuôn mặt có điểm tựa.",
+        "Đo sáng cho da; DR200 lo phần cửa sổ sáng phía sau."
+      ],
+      "avoid": "Không hợp nắng gắt giữa trưa vì ảnh sẽ bị bệt. X-T3 không có Clarity."
+    }
   },
   "cinestill-400d-daylight-cinema": {
-    "bestFor": "Ngày nắng và giờ vàng, chân dung ngoài trời.",
-    "tips": [
-      "Bù +1/3 đến +2/3 EV để mặt người sáng, mềm.",
-      "DR400 + Highlight −1 giữ trời và vùng da dính nắng không cháy.",
-      "Clarity −2, Sharpness −1 tạo lớp 'haze' nhẹ kiểu phim điện ảnh."
-    ],
-    "avoid": "Không tái tạo được quầng đỏ (halation) thật của CineStill. Ban đêm thì nên dùng 800T."
+    "en": {
+      "bestFor": "Sunny days and golden hour, outdoor portraits.",
+      "tips": [
+        "Add +1/3 to +2/3 EV for bright, soft faces.",
+        "DR400 with Highlight −1 keeps skies and sunlit skin from clipping.",
+        "Clarity −2 and Sharpness −1 add a light cinema haze."
+      ],
+      "avoid": "It can't reproduce CineStill's real red halation. Use 800T at night."
+    },
+    "vi": {
+      "bestFor": "Ngày nắng và giờ vàng, chân dung ngoài trời.",
+      "tips": [
+        "Bù +1/3 đến +2/3 EV để mặt người sáng, mềm.",
+        "DR400 + Highlight −1 giữ trời và vùng da dính nắng không cháy.",
+        "Clarity −2, Sharpness −1 tạo lớp 'haze' nhẹ kiểu phim điện ảnh."
+      ],
+      "avoid": "Không tái tạo được quầng đỏ (halation) thật của CineStill. Ban đêm thì nên dùng 800T."
+    }
   },
   "cinestill-50d-fine-grain": {
-    "bestFor": "Ánh sáng bên giờ vàng, chân dung ngược sáng, chiều có sương mù nhẹ.",
-    "tips": [
-      "Phơi sáng dư một chút (+1/3 đến +2/3 EV) cho vùng sáng thoáng.",
-      "Hạt Weak/Small + NR −3 giữ chi tiết sạch, đặc trưng 50D.",
-      "Sạch và lạnh hơn bản 400D."
-    ],
-    "avoid": "X-T3 không có Clarity; nếu dùng thì bỏ dòng đó."
+    "en": {
+      "bestFor": "Golden-hour side light, backlit portraits, hazy afternoons.",
+      "tips": [
+        "Expose a touch bright (+1/3 to +2/3 EV) for airy highlights.",
+        "Weak, Small grain with NR −3 keeps detail clean, the 50D signature.",
+        "Cleaner and cooler than the 400D version."
+      ],
+      "avoid": "The X-T3 has no Clarity; drop that line if you use it."
+    },
+    "vi": {
+      "bestFor": "Ánh sáng bên giờ vàng, chân dung ngược sáng, chiều có sương mù nhẹ.",
+      "tips": [
+        "Phơi sáng dư một chút (+1/3 đến +2/3 EV) cho vùng sáng thoáng.",
+        "Hạt Weak/Small + NR −3 giữ chi tiết sạch, đặc trưng 50D.",
+        "Sạch và lạnh hơn bản 400D."
+      ],
+      "avoid": "X-T3 không có Clarity; nếu dùng thì bỏ dòng đó."
+    }
   },
   "cinestill-800t": {
-    "bestFor": "Phố đêm nhiều đèn: cửa hàng, biển neon, đèn xe, mặt đường ướt.",
-    "tips": [
-      "Phơi sáng theo vùng tối (0 đến +2/3 EV) để đèn được 'nở'.",
-      "Cảnh càng nhiều đèn nhân tạo thì sắc teal và cam càng tách bạch.",
-      "WB gần tungsten giữ đèn trung tính đến ấm, phần còn lại ngả lạnh."
-    ],
-    "avoid": "Ban ngày ảnh sẽ xanh lè, nên đổi sang recipe ấm hơn."
+    "en": {
+      "bestFor": "Night streets full of lights: shop fronts, neon, headlights, wet roads.",
+      "tips": [
+        "Expose for the shadows (0 to +2/3 EV) and let the lights bloom.",
+        "The more artificial light, the stronger the teal and orange separation.",
+        "Near-tungsten WB keeps lamps neutral-to-warm while the rest turns cool."
+      ],
+      "avoid": "Very blue in daylight, so switch to a warmer recipe."
+    },
+    "vi": {
+      "bestFor": "Phố đêm nhiều đèn: cửa hàng, biển neon, đèn xe, mặt đường ướt.",
+      "tips": [
+        "Phơi sáng theo vùng tối (0 đến +2/3 EV) để đèn được 'nở'.",
+        "Cảnh càng nhiều đèn nhân tạo thì sắc teal và cam càng tách bạch.",
+        "WB gần tungsten giữ đèn trung tính đến ấm, phần còn lại ngả lạnh."
+      ],
+      "avoid": "Ban ngày ảnh sẽ xanh lè, nên đổi sang công thức ấm hơn."
+    }
   },
   "classic-chrome-overcast-moody": {
-    "bestFor": "Trời âm u, ánh sáng phẳng, đi bộ chụp phố kiểu tài liệu.",
-    "tips": [
-      "Bù −2/3 đến −1/3 EV, nếu không máy sẽ kéo cảnh về xám trung tính và mất mood.",
-      "Shadow +2 / Highlight +1 cho màu đen đặc và bầu trời trầm.",
-      "Khoá WB Daylight để cả buổi chụp có cùng một tông lạnh."
-    ],
-    "avoid": "Tránh nắng gắt và giờ vàng, ánh sáng ấm sẽ trông nhợt. X-T3 không có Clarity."
+    "en": {
+      "bestFor": "Grey skies, flat light, documentary street walks.",
+      "tips": [
+        "Use −2/3 to −1/3 EV or the camera lifts the scene to mid grey and loses the mood.",
+        "Shadow +2 with Highlight +1 gives dense blacks and a heavy sky.",
+        "Lock Daylight WB so the whole walk shares one cool tone."
+      ],
+      "avoid": "Avoid harsh sun and golden hour, where warm light looks washed out. The X-T3 has no Clarity."
+    },
+    "vi": {
+      "bestFor": "Trời âm u, ánh sáng phẳng, đi bộ chụp phố kiểu tài liệu.",
+      "tips": [
+        "Bù −2/3 đến −1/3 EV, nếu không máy sẽ kéo cảnh về xám trung tính và mất không khí.",
+        "Shadow +2 / Highlight +1 cho màu đen đặc và bầu trời trầm.",
+        "Khoá WB Daylight để cả buổi chụp có cùng một tông lạnh."
+      ],
+      "avoid": "Tránh nắng gắt và giờ vàng, ánh sáng ấm sẽ trông nhợt. X-T3 không có Clarity."
+    }
   },
   "eterna-bleach-bypass-gritty-cinematic": {
-    "bestFor": "Cảnh phố gai góc, mặt đường ướt, kính cửa, cả ngày lẫn đêm.",
-    "tips": [
-      "Phơi sáng hơi thiếu (−2/3 đến −1/3 EV) để vùng sáng có ánh kim loại.",
-      "Color −2 đẩy màu về gần đơn sắc, kiểu phim giữ bạc.",
-      "Clarity +3 cắn vào chi tiết, hợp kết cấu thô."
-    ],
-    "avoid": "Không hợp chân dung nhẹ nhàng. Cần máy có giả lập Eterna Bleach Bypass."
+    "en": {
+      "bestFor": "Gritty streets, wet pavement, glass, day or night.",
+      "tips": [
+        "Underexpose slightly (−2/3 to −1/3 EV) for a metallic sheen in highlights.",
+        "Color −2 pushes toward near-monochrome silver retention.",
+        "Clarity +3 bites into detail and rough textures."
+      ],
+      "avoid": "Not for gentle portraits. Needs a body with Eterna Bleach Bypass."
+    },
+    "vi": {
+      "bestFor": "Cảnh phố gai góc, mặt đường ướt, kính cửa, cả ngày lẫn đêm.",
+      "tips": [
+        "Phơi sáng hơi thiếu (−2/3 đến −1/3 EV) để vùng sáng có ánh kim loại.",
+        "Color −2 đẩy màu về gần đơn sắc, kiểu phim giữ bạc.",
+        "Clarity +3 cắn vào chi tiết, hợp kết cấu thô."
+      ],
+      "avoid": "Không hợp chân dung nhẹ nhàng. Cần máy có giả lập Eterna Bleach Bypass."
+    }
   },
   "eterna-overcast-rain": {
-    "bestFor": "Ngày mưa, trời xám, phố ướt.",
-    "tips": [
-      "Bù +1/3 đến +2/3 EV vì trời xám dễ làm máy đo thiếu sáng.",
-      "ISO cao 1600–6400 vẫn ổn, hạt nhỏ còn giúp mặt đường ướt có chất.",
-      "Clarity −3 và NR −4 cho cảm giác điện ảnh hơn là sắc lạnh."
-    ],
-    "avoid": "X-T3 thiếu Clarity và Color Chrome FX Blue nên chỉ làm gần đúng được."
+    "en": {
+      "bestFor": "Rainy days, grey skies, wet streets.",
+      "tips": [
+        "Add +1/3 to +2/3 EV because grey skies make the meter underexpose.",
+        "High ISO 1600–6400 is fine; small grain even adds texture to wet roads.",
+        "Clarity −3 and NR −4 feel cinematic rather than clinical."
+      ],
+      "avoid": "The X-T3 lacks Clarity and Color Chrome FX Blue, so it can only be approximated."
+    },
+    "vi": {
+      "bestFor": "Ngày mưa, trời xám, phố ướt.",
+      "tips": [
+        "Bù +1/3 đến +2/3 EV vì trời xám dễ làm máy đo thiếu sáng.",
+        "ISO cao 1600–6400 vẫn ổn, hạt nhỏ còn giúp mặt đường ướt có chất.",
+        "Clarity −3 và NR −4 cho cảm giác điện ảnh hơn là sắc lạnh."
+      ],
+      "avoid": "X-T3 thiếu Clarity và Color Chrome FX Blue nên chỉ làm gần đúng được."
+    }
   },
   "fuji-superia-xtra-400": {
-    "bestFor": "Ban ngày từ phẳng đến sáng: bóng râm, trưa trời mây, phố có nắng.",
-    "tips": [
-      "Sắc lạnh: lá cây ngả teal, vùng tối hơi ánh tím hồng.",
-      "Hạt Strong/Large mô phỏng film 400 bình dân, nên để ISO tương đối thấp.",
-      "Lạnh hơn rõ rệt so với các recipe Kodak."
-    ],
-    "avoid": "Cần Classic Negative, X-T3 không dùng được."
+    "en": {
+      "bestFor": "Flat to bright daylight: shade, cloudy noon, sunlit streets.",
+      "tips": [
+        "Cool palette: teal-leaning greens and a faint magenta in the shadows.",
+        "Strong, Large grain imitates budget 400 film, so keep ISO fairly low.",
+        "Noticeably cooler than the Kodak recipes."
+      ],
+      "avoid": "Needs Classic Negative; not on the X-T3."
+    },
+    "vi": {
+      "bestFor": "Ban ngày từ phẳng đến sáng: bóng râm, trưa trời mây, phố có nắng.",
+      "tips": [
+        "Sắc lạnh: lá cây ngả teal, vùng tối hơi ánh tím hồng.",
+        "Hạt Strong/Large mô phỏng film 400 bình dân, nên để ISO tương đối thấp.",
+        "Lạnh hơn rõ rệt so với các công thức Kodak."
+      ],
+      "avoid": "Cần Classic Negative, X-T3 không dùng được."
+    }
   },
   "fujicolor-c200": {
-    "bestFor": "Ánh sáng ngày đều: trời âm u, bóng râm, phố buổi trưa.",
-    "tips": [
-      "Tông lạnh nhẹ, trông tự nhiên chứ không lạnh lẽo.",
-      "Color −1 vì C200 vốn không rực, lá cây giữ đúng màu.",
-      "Sạch hơn Superia: ít teal hơn, không có ánh tím ở vùng tối."
-    ],
-    "avoid": "Cần Classic Negative (X-Trans IV/V)."
+    "en": {
+      "bestFor": "Even daylight: overcast, shade, midday streets.",
+      "tips": [
+        "A slightly cool cast that reads natural, not cold.",
+        "Color −1 because C200 isn't vivid; greens stay honest.",
+        "Cleaner than Superia: less teal and no magenta shadows."
+      ],
+      "avoid": "Needs Classic Negative (X-Trans IV/V)."
+    },
+    "vi": {
+      "bestFor": "Ánh sáng ngày đều: trời âm u, bóng râm, phố buổi trưa.",
+      "tips": [
+        "Tông lạnh nhẹ, trông tự nhiên chứ không lạnh lẽo.",
+        "Color −1 vì C200 vốn không rực, lá cây giữ đúng màu.",
+        "Sạch hơn Superia: ít teal hơn, không có ánh tím ở vùng tối."
+      ],
+      "avoid": "Cần Classic Negative (X-Trans IV/V)."
+    }
   },
   "harman-phoenix-200-experimental": {
-    "bestFor": "Chụp hướng về cửa sổ sáng, mặt trời thấp, biển hiệu. Hợp ai thích ảnh 'thử nghiệm'.",
-    "tips": [
-      "Phơi sáng hơi thiếu (−1/3 đến 0 EV) và hướng máy về nguồn sáng để viền sáng loé.",
-      "Để ISO tự động tới 6400, ở recipe này hạt chính là nhân vật chính.",
-      "Bleach Bypass + Color +2 cho tương phản bạc mà vẫn giữ màu đỏ."
-    ],
-    "avoid": "Không dành cho ảnh cần sạch, chính xác. Cần máy có Eterna Bleach Bypass."
+    "en": {
+      "bestFor": "Toward bright windows, low sun and signs. For people who like experimental frames.",
+      "tips": [
+        "Underexpose a little (−1/3 to 0 EV) and aim at light sources so edges bloom.",
+        "Let Auto ISO go to 6400; grain is the star here.",
+        "Bleach Bypass with Color +2 keeps silvery contrast while holding reds."
+      ],
+      "avoid": "Not for clean, accurate work. Needs Eterna Bleach Bypass."
+    },
+    "vi": {
+      "bestFor": "Chụp hướng về cửa sổ sáng, mặt trời thấp, biển hiệu. Hợp ai thích ảnh 'thử nghiệm'.",
+      "tips": [
+        "Phơi sáng hơi thiếu (−1/3 đến 0 EV) và hướng máy về nguồn sáng để viền sáng loé.",
+        "Để ISO tự động tới 6400, ở công thức này hạt chính là nhân vật chính.",
+        "Bleach Bypass + Color +2 cho tương phản bạc mà vẫn giữ màu đỏ."
+      ],
+      "avoid": "Không dành cho ảnh cần sạch, chính xác. Cần máy có Eterna Bleach Bypass."
+    }
   },
   "ilford-delta-3200-night-bw": {
-    "bestFor": "Đen trắng trong phòng tối, sân khấu, quán bar, đêm.",
-    "tips": [
-      "ISO tự động tới 12800, tối càng sâu thì hạt càng dày, đúng chất Delta 3200.",
-      "Bù +1/3 đến +2/3 EV để mặt người không chìm vào bóng tối.",
-      "Sharpness −2 để hạt, chứ không phải độ nét, định hình bức ảnh."
-    ],
-    "avoid": "Không phải kiểu Tri-X tương phản gắt; màu đen ở đây được mở ra. Chạy được cả trên X-T3."
+    "en": {
+      "bestFor": "Black and white in dark rooms, stages, bars and at night.",
+      "tips": [
+        "Auto ISO up to 12800: the darker it is, the heavier the grain, true to Delta 3200.",
+        "Add +1/3 to +2/3 EV so faces don't sink into shadow.",
+        "Sharpness −2 lets grain, not acutance, shape the picture."
+      ],
+      "avoid": "Not a punchy Tri-X look; blacks are opened up. Works on the X-T3 too."
+    },
+    "vi": {
+      "bestFor": "Đen trắng trong phòng tối, sân khấu, quán bar, đêm.",
+      "tips": [
+        "ISO tự động tới 12800, tối càng sâu thì hạt càng dày, đúng chất Delta 3200.",
+        "Bù +1/3 đến +2/3 EV để mặt người không chìm vào bóng tối.",
+        "Sharpness −2 để hạt, chứ không phải độ nét, định hình bức ảnh."
+      ],
+      "avoid": "Không phải kiểu Tri-X tương phản gắt; màu đen ở đây được mở ra. Chạy được cả trên X-T3."
+    }
   },
   "ilford-hp5-plus-400-acros": {
-    "bestFor": "Đen trắng buổi sáng mát trời âm u, bóng râm, phố trời xám.",
-    "tips": [
-      "Shadow −2 mở vùng trung tông thấp vốn dễ bị đục khi ánh sáng phẳng.",
-      "Bù 0 đến +2/3 EV để da và mặt đường nằm ở vùng xám sáng.",
-      "Kính lọc vàng (Ye) tách trung tông nhẹ, da không bị phẳng."
-    ],
-    "avoid": "Muốn tương phản mạnh và hạt thô thì chọn recipe Tri-X. X-T3 không có Clarity."
+    "en": {
+      "bestFor": "Cool overcast mornings, open shade, grey-sky streets.",
+      "tips": [
+        "Shadow −2 opens the low midtones that flat light tends to muddy.",
+        "Use 0 to +2/3 EV so skin and pavement sit in the upper grey.",
+        "The yellow (Ye) filter adds gentle midtone separation for skin."
+      ],
+      "avoid": "For punchy contrast and coarse grain pick a Tri-X recipe. The X-T3 has no Clarity."
+    },
+    "vi": {
+      "bestFor": "Đen trắng buổi sáng mát trời âm u, bóng râm, phố trời xám.",
+      "tips": [
+        "Shadow −2 mở vùng trung tông thấp vốn dễ bị đục khi ánh sáng phẳng.",
+        "Bù 0 đến +2/3 EV để da và mặt đường nằm ở vùng xám sáng.",
+        "Kính lọc vàng (Ye) tách trung tông nhẹ, da không bị phẳng."
+      ],
+      "avoid": "Muốn tương phản mạnh và hạt thô thì chọn công thức Tri-X. X-T3 không có Clarity."
+    }
   },
   "kodachrome-64": {
-    "bestFor": "Nắng trong, trời xanh, cảnh nhiều màu mạnh: cờ, tường sơn, chợ, phong cảnh.",
-    "tips": [
-      "Phơi sáng hơi thiếu (−1/3 đến 0 EV) để màu đặc, trời sâu.",
-      "Đây là recipe cho khung hình sáng và nhiều năng lượng.",
-      "Đỏ và xanh dương rực, tương phản giòn."
-    ],
-    "avoid": "Ánh sáng phẳng hoặc yếu thì chuyển sang recipe mềm hơn."
+    "en": {
+      "bestFor": "Clean sun, blue skies, strong colour: flags, painted walls, markets, landscapes.",
+      "tips": [
+        "Underexpose slightly (−1/3 to 0 EV) for dense colour and deep skies.",
+        "This one is for bright, high-energy frames.",
+        "Rich reds, deep blues, crisp contrast."
+      ],
+      "avoid": "In flat or dim light switch to a softer recipe."
+    },
+    "vi": {
+      "bestFor": "Nắng trong, trời xanh, cảnh nhiều màu mạnh: cờ, tường sơn, chợ, phong cảnh.",
+      "tips": [
+        "Phơi sáng hơi thiếu (−1/3 đến 0 EV) để màu đặc, trời sâu.",
+        "Đây là công thức cho khung hình sáng và nhiều năng lượng.",
+        "Đỏ và xanh dương rực, tương phản giòn."
+      ],
+      "avoid": "Ánh sáng phẳng hoặc yếu thì chuyển sang công thức mềm hơn."
+    }
   },
   "kodak-colorplus-200": {
-    "bestFor": "Ảnh đời thường ban ngày: phố trời mây, chiều ngoại ô, chụp kỷ niệm.",
-    "tips": [
-      "Shadow −1 làm vùng đen hơi 'đục sữa' như film rẻ.",
-      "Bù +1/3 EV cho ảnh sáng, thoáng.",
-      "Ấm nhưng không vàng óng như Kodak Gold."
-    ],
-    "avoid": "X-T3 không có Classic Negative lẫn Clarity."
+    "en": {
+      "bestFor": "Everyday daylight: cloudy streets, suburban afternoons, snapshots.",
+      "tips": [
+        "Shadow −1 gives the milky blacks of cheap film.",
+        "Add +1/3 EV for bright, airy frames.",
+        "Warm, but not golden like Kodak Gold."
+      ],
+      "avoid": "The X-T3 has neither Classic Negative nor Clarity."
+    },
+    "vi": {
+      "bestFor": "Ảnh đời thường ban ngày: phố trời mây, chiều ngoại ô, chụp kỷ niệm.",
+      "tips": [
+        "Shadow −1 làm vùng đen hơi 'đục sữa' như film rẻ.",
+        "Bù +1/3 EV cho ảnh sáng, thoáng.",
+        "Ấm nhưng không vàng óng như Kodak Gold."
+      ],
+      "avoid": "X-T3 không có Classic Negative lẫn Clarity."
+    }
   },
   "kodak-ektachrome-e100-slide": {
-    "bestFor": "Ngày nắng, du lịch, kiến trúc, phong cảnh cần màu tách bạch.",
-    "tips": [
-      "Highlight −1 làm vùng sáng tắt dần mượt thay vì cháy đột ngột.",
-      "Shadow +1 giữ tương phản chặt kiểu phim dương bản.",
-      "Tắt grain vì E100 vốn hạt rất mịn."
-    ],
-    "avoid": "Trên X-T3 bỏ dòng Clarity, phần còn lại chạy bình thường."
+    "en": {
+      "bestFor": "Sunny days, travel, architecture, landscapes needing clean colour separation.",
+      "tips": [
+        "Highlight −1 rolls highlights off smoothly instead of clipping.",
+        "Shadow +1 keeps the tight contrast of slide film.",
+        "Grain off because E100 is extremely fine."
+      ],
+      "avoid": "On the X-T3 skip Clarity; the rest works."
+    },
+    "vi": {
+      "bestFor": "Ngày nắng, du lịch, kiến trúc, phong cảnh cần màu tách bạch.",
+      "tips": [
+        "Highlight −1 làm vùng sáng tắt dần mượt thay vì cháy đột ngột.",
+        "Shadow +1 giữ tương phản chặt kiểu phim dương bản.",
+        "Tắt hạt vì E100 vốn hạt rất mịn."
+      ],
+      "avoid": "Trên X-T3 bỏ dòng Clarity, phần còn lại chạy bình thường."
+    }
   },
   "kodak-ektar-100": {
-    "bestFor": "Ánh sáng tốt: nắng trưa trong, trời sáng mây, buổi sáng đi du lịch.",
-    "tips": [
-      "Velvia làm nền vì Ektar khá rực; Color −2 kéo lại cho vừa.",
-      "Shift đỏ +2 làm ấm các tông đỏ như Ektar.",
-      "Phơi sáng hơi dè dặt để giữ trời và kiến trúc trắng."
-    ],
-    "avoid": "Không hợp chân dung cận vì da dễ đỏ. X-T3 bỏ dòng Clarity."
+    "en": {
+      "bestFor": "Good light: clean midday sun, bright cloud, travel mornings.",
+      "tips": [
+        "Velvia is the base because Ektar is saturated; Color −2 reins it in.",
+        "The +2 red shift warms reds the Ektar way.",
+        "Expose conservatively to hold skies and white buildings."
+      ],
+      "avoid": "Not for close portraits, where skin can turn red. Skip Clarity on the X-T3."
+    },
+    "vi": {
+      "bestFor": "Ánh sáng tốt: nắng trưa trong, trời sáng mây, buổi sáng đi du lịch.",
+      "tips": [
+        "Velvia làm nền vì Ektar khá rực; Color −2 kéo lại cho vừa.",
+        "WB Shift đỏ +2 làm ấm các tông đỏ như Ektar.",
+        "Phơi sáng hơi dè dặt để giữ trời và kiến trúc trắng."
+      ],
+      "avoid": "Không hợp chân dung cận vì da dễ đỏ. X-T3 bỏ dòng Clarity."
+    }
   },
   "kodak-gold-200": {
-    "bestFor": "Nắng chiều dịu, buổi sáng, trời có mây, chân dung và du lịch.",
-    "tips": [
-      "Bù +1/3 đến +2/3 EV vì Classic Negative hay bị thiếu sáng.",
-      "DR400 + Highlight −1 giữ trời và áo trắng.",
-      "WB Daylight cố định giữ tông vàng ấm đồng đều cả buổi."
-    ],
-    "avoid": "Nắng gắt giữa trưa không lý tưởng. X-T3 không dùng được."
+    "en": {
+      "bestFor": "Soft afternoon sun, mornings, light cloud, portraits and travel.",
+      "tips": [
+        "Add +1/3 to +2/3 EV because Classic Negative tends to underexpose.",
+        "DR400 with Highlight −1 protects skies and white shirts.",
+        "A fixed Daylight WB keeps the golden warmth consistent."
+      ],
+      "avoid": "Harsh midday sun isn't ideal. Not available on the X-T3."
+    },
+    "vi": {
+      "bestFor": "Nắng chiều dịu, buổi sáng, trời có mây, chân dung và du lịch.",
+      "tips": [
+        "Bù +1/3 đến +2/3 EV vì Classic Negative hay bị thiếu sáng.",
+        "DR400 + Highlight −1 giữ trời và áo trắng.",
+        "WB Daylight cố định giữ tông vàng ấm đồng đều cả buổi."
+      ],
+      "avoid": "Nắng gắt giữa trưa không lý tưởng. X-T3 không dùng được."
+    }
   },
   "kodak-portra-160-pro-neg-std": {
-    "bestFor": "Ánh sáng đều, sáng: cửa sổ hướng bắc, trưa trời mây, đèn studio.",
-    "tips": [
-      "Highlight −1 / Shadow −1 làm da chuyển tông mượt.",
-      "Giữ ISO gần mức gốc cho da mịn, vùng tối sạch.",
-      "Màu trung tính hơi lạnh, nhẹ nhàng hơn Portra 400."
-    ],
-    "avoid": "Trên X-T3 bỏ Clarity −2, tương phản sẽ hơi cao hơn một chút."
+    "en": {
+      "bestFor": "Even bright light: north windows, cloudy noon, studio flash.",
+      "tips": [
+        "Highlight −1 and Shadow −1 give smooth skin transitions.",
+        "Stay near base ISO for smooth skin and clean shadows.",
+        "Neutral-cool and gentler than Portra 400."
+      ],
+      "avoid": "On the X-T3 drop Clarity −2; contrast will be a touch higher."
+    },
+    "vi": {
+      "bestFor": "Ánh sáng đều, sáng: cửa sổ hướng bắc, trưa trời mây, đèn studio.",
+      "tips": [
+        "Highlight −1 / Shadow −1 làm da chuyển tông mượt.",
+        "Giữ ISO gần mức gốc cho da mịn, vùng tối sạch.",
+        "Màu trung tính hơi lạnh, nhẹ nhàng hơn Portra 400."
+      ],
+      "avoid": "Trên X-T3 bỏ Clarity −2, tương phản sẽ hơi cao hơn một chút."
+    }
   },
   "kodak-portra-400": {
-    "bestFor": "Ánh sáng mềm có hướng: bóng râm, trời mây, một giờ trước hoàng hôn.",
-    "tips": [
-      "Phơi sáng dư một chút (+1/3 đến +2/3 EV) cho da sáng, có hồn.",
-      "WB Daylight cố định giúp màu da ổn định giữa các tấm.",
-      "Ấm nhẹ, tương phản thấp, rất 'dễ chịu' với người."
-    ],
-    "avoid": "Tránh nắng gắt giữa trưa vì ảnh dễ bị đục. Cần Classic Negative."
+    "en": {
+      "bestFor": "Soft directional light: shade, overcast, the hour before sunset.",
+      "tips": [
+        "Expose a little bright (+1/3 to +2/3 EV) for luminous skin.",
+        "A fixed Daylight WB keeps skin stable from frame to frame.",
+        "Gently warm, low contrast, very kind to people."
+      ],
+      "avoid": "Avoid harsh midday sun, which can look muddy. Needs Classic Negative."
+    },
+    "vi": {
+      "bestFor": "Ánh sáng mềm có hướng: bóng râm, trời mây, một giờ trước hoàng hôn.",
+      "tips": [
+        "Phơi sáng dư một chút (+1/3 đến +2/3 EV) cho da sáng, có hồn.",
+        "WB Daylight cố định giúp màu da ổn định giữa các tấm.",
+        "Ấm nhẹ, tương phản thấp, rất 'dễ chịu' với người."
+      ],
+      "avoid": "Tránh nắng gắt giữa trưa vì ảnh dễ bị đục. Cần Classic Negative."
+    }
   },
   "kodak-portra-800-low-light": {
-    "bestFor": "Chân dung trong nhà, phố lúc chạng vạng, bàn ăn nhà hàng.",
-    "tips": [
-      "Để ISO tự động tới 12800; DR400 cần từ ISO 640, cảnh tối sẽ tự đạt.",
-      "Bù quanh −1/3 đến +1/3 EV, giảm một chút khi có đèn sáng trong khung.",
-      "Ấm hơn và hạt dày hơn Portra 400."
-    ],
-    "avoid": "X-T3 không có Classic Negative."
+    "en": {
+      "bestFor": "Indoor portraits, dusk streets, restaurant tables.",
+      "tips": [
+        "Let Auto ISO reach 12800; DR400 needs ISO 640 or more, which dim scenes reach anyway.",
+        "Use about −1/3 to +1/3 EV, lower when bright lamps are in frame.",
+        "Warmer and grainier than Portra 400."
+      ],
+      "avoid": "The X-T3 has no Classic Negative."
+    },
+    "vi": {
+      "bestFor": "Chân dung trong nhà, phố lúc chạng vạng, bàn ăn nhà hàng.",
+      "tips": [
+        "Để ISO tự động tới 12800; DR400 cần từ ISO 640, cảnh tối sẽ tự đạt.",
+        "Bù quanh −1/3 đến +1/3 EV, giảm một chút khi có đèn sáng trong khung.",
+        "Ấm hơn và hạt dày hơn Portra 400."
+      ],
+      "avoid": "X-T3 không có Classic Negative."
+    }
   },
   "kodak-proimage-100": {
-    "bestFor": "Ánh sáng ngày dịu: chụp cưới, ảnh gia đình, chân dung ngoài trời.",
-    "tips": [
-      "Đo sáng cho da, DR200 lo nền sáng và váy trắng.",
-      "Shadow +1 cho ảnh có độ đặc như bản in.",
-      "Ấm và rực hơn Portra 160 một chút."
-    ],
-    "avoid": "Trên X-T3 bỏ dòng Clarity."
+    "en": {
+      "bestFor": "Gentle daylight: weddings, family photos, outdoor portraits.",
+      "tips": [
+        "Meter for skin; DR200 handles bright backgrounds and white dresses.",
+        "Shadow +1 gives the density of a print.",
+        "A bit warmer and richer than Portra 160."
+      ],
+      "avoid": "On the X-T3 skip Clarity."
+    },
+    "vi": {
+      "bestFor": "Ánh sáng ngày dịu: chụp cưới, ảnh gia đình, chân dung ngoài trời.",
+      "tips": [
+        "Đo sáng cho da, DR200 lo nền sáng và váy trắng.",
+        "Shadow +1 cho ảnh có độ đặc như bản in.",
+        "Ấm và rực hơn Portra 160 một chút."
+      ],
+      "avoid": "Trên X-T3 bỏ dòng Clarity."
+    }
   },
   "kodak-tmax-400-mono": {
-    "bestFor": "Đen trắng ở ánh sáng phẳng đến vừa: phố trời mây, bảo tàng, ảnh tài liệu.",
-    "tips": [
-      "Sharpness +2, Clarity +2 cho kết cấu sắc, viền rõ.",
-      "NR −2 giữ hạt mịn thay vì xoá mất.",
-      "Lạnh và chính xác, ngược với Tri-X ấm và lỏng."
-    ],
-    "avoid": "X-T3 không có Clarity."
+    "en": {
+      "bestFor": "Black and white in flat to moderate light: cloudy streets, museums, documentary.",
+      "tips": [
+        "Sharpness +2 and Clarity +2 give crisp texture and clear edges.",
+        "NR −2 keeps the fine grain instead of wiping it.",
+        "Cool and precise, the opposite of warm, loose Tri-X."
+      ],
+      "avoid": "The X-T3 has no Clarity."
+    },
+    "vi": {
+      "bestFor": "Đen trắng ở ánh sáng phẳng đến vừa: phố trời mây, bảo tàng, ảnh tài liệu.",
+      "tips": [
+        "Sharpness +2, Clarity +2 cho kết cấu sắc, viền rõ.",
+        "NR −2 giữ hạt mịn thay vì xoá mất.",
+        "Lạnh và chính xác, ngược với Tri-X ấm và lỏng."
+      ],
+      "avoid": "X-T3 không có Clarity."
+    }
   },
   "kodak-tri-x-400-box-speed": {
-    "bestFor": "Đen trắng phóng sự, ánh sáng cửa sổ, trời mây.",
-    "tips": [
-      "Phơi sáng theo vùng sáng, để vùng tối tự rơi.",
-      "Clarity +1 tạo chất cho vải, gạch, da.",
-      "Đây là Tri-X không push: tương phản vừa phải, dễ dùng."
-    ],
-    "avoid": "Muốn tương phản gắt kiểu push thì dùng recipe Acros Street."
+    "en": {
+      "bestFor": "Black-and-white reportage, window light, cloudy days.",
+      "tips": [
+        "Expose for the highlights and let the shadows fall.",
+        "Clarity +1 adds texture to fabric, brick and skin.",
+        "This is unpushed Tri-X: moderate contrast, easy to use."
+      ],
+      "avoid": "For gritty pushed contrast use the Acros Street recipe."
+    },
+    "vi": {
+      "bestFor": "Đen trắng phóng sự, ánh sáng cửa sổ, trời mây.",
+      "tips": [
+        "Phơi sáng theo vùng sáng, để vùng tối tự rơi.",
+        "Clarity +1 tạo chất cho vải, gạch, da.",
+        "Đây là Tri-X không push: tương phản vừa phải, dễ dùng."
+      ],
+      "avoid": "Muốn tương phản gắt kiểu push thì dùng công thức Acros Street."
+    }
   },
   "kodak-ultramax-400": {
-    "bestFor": "Bóng râm, ánh sáng hỗn hợp trong nhà, ảnh đời thường.",
-    "tips": [
-      "Bù +1/3 đến +2/3 EV, đúng kiểu Ultramax hay được chụp dư sáng.",
-      "Shift xanh −5 là thứ tạo nên độ ấm kiểu bản scan in ảnh.",
-      "Hạt Strong/Large + Sharpness −2 cho cảm giác film bình dân mềm."
-    ],
-    "avoid": "X-T3 không có Classic Negative lẫn Clarity."
+    "en": {
+      "bestFor": "Shade, mixed indoor light, everyday photos.",
+      "tips": [
+        "Add +1/3 to +2/3 EV; Ultramax was usually shot a bit hot.",
+        "The −5 blue shift creates the warmth of a print scan.",
+        "Strong, Large grain with Sharpness −2 gives a soft consumer-film feel."
+      ],
+      "avoid": "The X-T3 has neither Classic Negative nor Clarity."
+    },
+    "vi": {
+      "bestFor": "Bóng râm, ánh sáng hỗn hợp trong nhà, ảnh đời thường.",
+      "tips": [
+        "Bù +1/3 đến +2/3 EV, đúng kiểu Ultramax hay được chụp dư sáng.",
+        "WB Shift xanh −5 là thứ tạo nên độ ấm kiểu bản scan in ảnh.",
+        "Hạt Strong/Large + Sharpness −2 cho cảm giác film bình dân mềm."
+      ],
+      "avoid": "X-T3 không có Classic Negative lẫn Clarity."
+    }
   },
   "kodak-vision3-250d-cinema": {
-    "bestFor": "Ánh sáng ban ngày mềm, có hướng: trưa trời mây, bóng râm, chân dung ngược sáng.",
-    "tips": [
-      "Phơi sáng theo vùng sáng, để DR400 giữ mây và cửa sổ.",
-      "Shadow −1 giữ vùng tối mở, có chất điện ảnh.",
-      "Sạch và 'chuyên nghiệp' hơn CineStill 400D, không có hiệu ứng loé."
-    ],
-    "avoid": "X-T3 không có Clarity."
+    "en": {
+      "bestFor": "Soft directional daylight: cloudy noon, shade, backlit portraits.",
+      "tips": [
+        "Expose for the highlights and let DR400 hold clouds and windows.",
+        "Shadow −1 keeps shadows open and cinematic.",
+        "Cleaner and more professional than CineStill 400D, with no halation."
+      ],
+      "avoid": "The X-T3 has no Clarity."
+    },
+    "vi": {
+      "bestFor": "Ánh sáng ban ngày mềm, có hướng: trưa trời mây, bóng râm, chân dung ngược sáng.",
+      "tips": [
+        "Phơi sáng theo vùng sáng, để DR400 giữ mây và cửa sổ.",
+        "Shadow −1 giữ vùng tối mở, có chất điện ảnh.",
+        "Sạch và 'chuyên nghiệp' hơn CineStill 400D, không có hiệu ứng loé."
+      ],
+      "avoid": "X-T3 không có Clarity."
+    }
   },
   "kodak-vision3-500t-cinema-night": {
-    "bestFor": "Đêm có đèn hỗn hợp: đường ướt, tủ kính đèn vàng, đèn đường, neon.",
-    "tips": [
-      "WB 4300K (lạnh hơn tungsten) để đèn ngả cam, không khí xung quanh ngả teal.",
-      "Đo sáng theo nguồn sáng, bù −1/3 đến 0 EV để biển hiệu không cháy.",
-      "Phẳng và tinh tế hơn bản CineStill 800T."
-    ],
-    "avoid": "X-T3 không có Clarity; nếu dùng thì bỏ dòng đó."
+    "en": {
+      "bestFor": "Mixed light at night: wet roads, tungsten windows, street lamps, neon.",
+      "tips": [
+        "WB 4300K (cooler than tungsten) turns lamps orange and the air teal.",
+        "Meter for the light sources, −1/3 to 0 EV, so signs don't clip.",
+        "Flatter and subtler than CineStill 800T."
+      ],
+      "avoid": "The X-T3 has no Clarity; drop that line if you use it."
+    },
+    "vi": {
+      "bestFor": "Đêm có đèn hỗn hợp: đường ướt, tủ kính đèn vàng, đèn đường, neon.",
+      "tips": [
+        "WB 4300K (lạnh hơn tungsten) để đèn ngả cam, không khí xung quanh ngả teal.",
+        "Đo sáng theo nguồn sáng, bù −1/3 đến 0 EV để biển hiệu không cháy.",
+        "Phẳng và tinh tế hơn bản CineStill 800T."
+      ],
+      "avoid": "X-T3 không có Clarity; nếu dùng thì bỏ dòng đó."
+    }
   },
   "natura-1600-night-snapshot": {
-    "bestFor": "Chụp đêm cầm tay không flash, trong quán, tiệc, phòng tối.",
-    "tips": [
-      "Để ISO 1600–6400 cho cảm biến góp thêm chất hạt.",
-      "Bù +1/3 đến +2/3 EV trong phòng tối để mặt người sáng.",
-      "Shadow −2 mở góc tối thành màu xám mềm."
-    ],
-    "avoid": "Muốn sạch, trung tính hơn thì dùng Portra 800. X-T3 không dùng được."
+    "en": {
+      "bestFor": "Handheld night shots without flash, in bars, parties and dim rooms.",
+      "tips": [
+        "Use ISO 1600–6400 so the sensor adds its own texture.",
+        "Add +1/3 to +2/3 EV in dim rooms to keep faces bright.",
+        "Shadow −2 opens dark corners into soft grey."
+      ],
+      "avoid": "For a cleaner, more neutral look use Portra 800. Not on the X-T3."
+    },
+    "vi": {
+      "bestFor": "Chụp đêm cầm tay không flash, trong quán, tiệc, phòng tối.",
+      "tips": [
+        "Để ISO 1600–6400 cho cảm biến góp thêm chất hạt.",
+        "Bù +1/3 đến +2/3 EV trong phòng tối để mặt người sáng.",
+        "Shadow −2 mở góc tối thành màu xám mềm."
+      ],
+      "avoid": "Muốn sạch, trung tính hơn thì dùng Portra 800. X-T3 không dùng được."
+    }
   },
   "nostalgic-neg-70s-golden-hour": {
-    "bestFor": "Nắng thấp, ấm, bóng đổ dài, giờ vàng.",
-    "tips": [
-      "Chụp hướng về mặt trời thấp; shift đỏ +4 / xanh −4 đẩy vùng sáng về màu hổ phách.",
-      "Shadow +1 giữ vùng tối nâu đặc chứ không đen trống.",
-      "Clarity −2, Sharpness −1 tạo độ mềm như ảnh in."
-    ],
-    "avoid": "Trưa phẳng sẽ hơi đục. Chỉ dùng được trên máy có Nostalgic Neg (X-Trans V)."
+    "en": {
+      "bestFor": "Low warm sun, long shadows, golden hour.",
+      "tips": [
+        "Shoot toward the low sun; the +4 red / −4 blue shift turns highlights amber.",
+        "Shadow +1 keeps dark areas a dense brown rather than empty black.",
+        "Clarity −2 and Sharpness −1 give a soft print feel."
+      ],
+      "avoid": "Flat midday light can look muddy. Only for bodies with Nostalgic Neg (X-Trans V)."
+    },
+    "vi": {
+      "bestFor": "Nắng thấp, ấm, bóng đổ dài, giờ vàng.",
+      "tips": [
+        "Chụp hướng về mặt trời thấp; WB Shift đỏ +4 / xanh −4 đẩy vùng sáng về màu hổ phách.",
+        "Shadow +1 giữ vùng tối nâu đặc chứ không đen trống.",
+        "Clarity −2, Sharpness −1 tạo độ mềm như ảnh in."
+      ],
+      "avoid": "Trưa phẳng sẽ hơi đục. Chỉ dùng được trên máy có Nostalgic Neg (X-Trans V)."
+    }
   },
   "polaroid-600-instant-fade": {
-    "bestFor": "Ảnh đời thường mang cảm giác ảnh lấy liền đã phai màu.",
-    "tips": [
-      "Bù sáng +1/3 đến +1 EV cho vùng sáng mềm, vùng tối nhạt.",
-      "Shadow −2 tạo màu đen 'đục sữa' của ảnh lấy liền cũ.",
-      "Muốn phai hơn: đẩy EV lên +1 và giảm Color xuống −3."
-    ],
-    "avoid": "Đừng dùng DR400 vì nó sẽ cứu lại vùng sáng bạn muốn để cháy. Cần máy có Nostalgic Neg."
+    "en": {
+      "bestFor": "Everyday scenes with the feel of a faded instant photo.",
+      "tips": [
+        "Add +1/3 to +1 EV for soft highlights and pale shadows.",
+        "Shadow −2 creates the milky blacks of old instant prints.",
+        "For more fade push EV to +1 and drop Color to −3."
+      ],
+      "avoid": "Don't use DR400, which rescues the highlights you want blown. Needs Nostalgic Neg."
+    },
+    "vi": {
+      "bestFor": "Ảnh đời thường mang cảm giác ảnh lấy liền đã phai màu.",
+      "tips": [
+        "Bù sáng +1/3 đến +1 EV cho vùng sáng mềm, vùng tối nhạt.",
+        "Shadow −2 tạo màu đen 'đục sữa' của ảnh lấy liền cũ.",
+        "Muốn phai hơn: đẩy EV lên +1 và giảm Color xuống −3."
+      ],
+      "avoid": "Đừng dùng DR400 vì nó sẽ cứu lại vùng sáng bạn muốn để cháy. Cần máy có Nostalgic Neg."
+    }
   },
   "pro-400h-pastel-wedding": {
-    "bestFor": "Ánh sáng mềm, khuếch tán: cửa sổ, bóng râm, sáng sớm trời mây. Hợp ảnh cưới.",
-    "tips": [
-      "Phơi sáng dư hẳn (+2/3 đến +1 EV), đây là bắt buộc với kiểu ảnh này.",
-      "Highlight −2 / Shadow −1 cho ảnh phẳng và mềm như kem.",
-      "Clarity −2, Sharpness −2 làm mềm da."
-    ],
-    "avoid": "Trên X-T3 bỏ Clarity, ảnh sẽ hơi sắc hơn."
+    "en": {
+      "bestFor": "Soft diffused light: windows, shade, cloudy mornings. Great for weddings.",
+      "tips": [
+        "Overexpose clearly (+2/3 to +1 EV); this look depends on it.",
+        "Highlight −2 and Shadow −1 give a flat, creamy frame.",
+        "Clarity −2 and Sharpness −2 soften skin."
+      ],
+      "avoid": "On the X-T3 drop Clarity; results will be a bit crisper."
+    },
+    "vi": {
+      "bestFor": "Ánh sáng mềm, khuếch tán: cửa sổ, bóng râm, sáng sớm trời mây. Hợp ảnh cưới.",
+      "tips": [
+        "Phơi sáng dư hẳn (+2/3 đến +1 EV), đây là bắt buộc với kiểu ảnh này.",
+        "Highlight −2 / Shadow −1 cho ảnh phẳng và mềm như kem.",
+        "Clarity −2, Sharpness −2 làm mềm da."
+      ],
+      "avoid": "Trên X-T3 bỏ Clarity, ảnh sẽ hơi sắc hơn."
+    }
   },
   "pro-neg-hi-editorial-portrait": {
-    "bestFor": "Chân dung có dàn dựng, lookbook, ánh sáng kiểm soát được hoặc trời mây.",
-    "tips": [
-      "Đo sáng cho da, bù 0 đến +1/3 EV để tương phản không làm gắt má và cằm.",
-      "DR200 giữ vùng sáng trên trán và catchlight trong mắt.",
-      "Sắc nét và có lực hơn Pro Neg Std."
-    ],
-    "avoid": "Nắng gắt giữa trưa thì cần thêm vùng sáng dự phòng. X-T3 không có Clarity."
+    "en": {
+      "bestFor": "Directed portraits, lookbooks, controlled light or overcast.",
+      "tips": [
+        "Meter for skin, 0 to +1/3 EV, so contrast doesn't harden cheeks and jaw.",
+        "DR200 holds forehead highlights and catchlights.",
+        "Crisper and punchier than Pro Neg Std."
+      ],
+      "avoid": "Harsh midday sun needs more highlight headroom. The X-T3 has no Clarity."
+    },
+    "vi": {
+      "bestFor": "Chân dung có dàn dựng, lookbook, ánh sáng kiểm soát được hoặc trời mây.",
+      "tips": [
+        "Đo sáng cho da, bù 0 đến +1/3 EV để tương phản không làm gắt má và cằm.",
+        "DR200 giữ vùng sáng trên trán và catchlight trong mắt.",
+        "Sắc nét và có lực hơn Pro Neg Std."
+      ],
+      "avoid": "Nắng gắt giữa trưa thì cần thêm vùng sáng dự phòng. X-T3 không có Clarity."
+    }
   },
   "provia-100f-slide-film": {
-    "bestFor": "Nắng trong có hướng: trời trưa, kiến trúc sơn màu, du lịch nhiều màu cơ bản.",
-    "tips": [
-      "Đo sáng hơi dè dặt (−1/3 đến 0 EV) để vùng sáng giữ độ đặc.",
-      "Highlight +2 / Shadow +2 cho tương phản kiểu phim dương bản.",
-      "Không thêm grain vì Provia 100F gần như không có hạt."
-    ],
-    "avoid": "X-T3 không có Clarity."
+    "en": {
+      "bestFor": "Clean directional sun: midday skies, painted architecture, colourful travel.",
+      "tips": [
+        "Meter protectively (−1/3 to 0 EV) so highlights keep density.",
+        "Highlight +2 and Shadow +2 give slide-film contrast.",
+        "No grain: Provia 100F is practically grainless."
+      ],
+      "avoid": "The X-T3 has no Clarity."
+    },
+    "vi": {
+      "bestFor": "Nắng trong có hướng: trời trưa, kiến trúc sơn màu, du lịch nhiều màu cơ bản.",
+      "tips": [
+        "Đo sáng hơi dè dặt (−1/3 đến 0 EV) để vùng sáng giữ độ đặc.",
+        "Highlight +2 / Shadow +2 cho tương phản kiểu phim dương bản.",
+        "Không thêm hạt vì Provia 100F gần như không có hạt."
+      ],
+      "avoid": "X-T3 không có Clarity."
+    }
   },
   "provia-honest-daylight": {
-    "bestFor": "Trưa và ánh sáng ban ngày thông thường. Recipe 'mặc định' dễ dùng.",
-    "tips": [
-      "DR200 giữ trời và áo sáng khi nắng cao.",
-      "Đo sáng bình thường, bù 0 đến +1/3 EV cho mặt người sáng.",
-      "Đừng tăng Color lên cao, giữ màu trời và lá tin được."
-    ],
-    "avoid": "Chạy được trên mọi máy trong danh sách, kể cả X-T3."
+    "en": {
+      "bestFor": "Midday and ordinary daylight. An easy default recipe.",
+      "tips": [
+        "DR200 protects skies and bright shirts when the sun is high.",
+        "Meter normally, 0 to +1/3 EV for bright faces.",
+        "Don't push Color high; keep skies and leaves believable."
+      ],
+      "avoid": "Works on every listed body, including the X-T3."
+    },
+    "vi": {
+      "bestFor": "Trưa và ánh sáng ban ngày thông thường. Công thức 'mặc định' dễ dùng.",
+      "tips": [
+        "DR200 giữ trời và áo sáng khi nắng cao.",
+        "Đo sáng bình thường, bù 0 đến +1/3 EV cho mặt người sáng.",
+        "Đừng tăng Color lên cao, giữ màu trời và lá tin được."
+      ],
+      "avoid": "Chạy được trên mọi máy trong danh sách, kể cả X-T3."
+    }
   },
   "reala-ace-cinematic-daylight": {
-    "bestFor": "Ánh sáng chiều, chụp trong nhà ra ngoài trời không cần đổi setting.",
-    "tips": [
-      "Đo sáng cho da và bù +1/3 đến +2/3 EV; Highlight −1 cho bạn khoảng an toàn.",
-      "Shift đỏ +1 / xanh −2 ấm nhẹ mà không bị cam.",
-      "DR400 giữ cửa sổ sáng khi nắng chiếu vào phòng tối."
-    ],
-    "avoid": "Cần máy có Reala Ace (X100VI, X-T50, X-E5, X-M5, hoặc X-T5/X-H2 sau khi cập nhật firmware)."
+    "en": {
+      "bestFor": "Afternoon light, moving between indoors and outdoors without changing settings.",
+      "tips": [
+        "Meter for skin and add +1/3 to +2/3 EV; Highlight −1 gives headroom.",
+        "The +1 red / −2 blue shift is quietly warm without turning orange.",
+        "DR400 holds bright windows when sun pours into a dark room."
+      ],
+      "avoid": "Needs Reala Ace (X100VI, X-T50, X-E5, X-M5, or X-T5/X-H2 after a firmware update)."
+    },
+    "vi": {
+      "bestFor": "Ánh sáng chiều, chụp trong nhà ra ngoài trời không cần đổi setting.",
+      "tips": [
+        "Đo sáng cho da và bù +1/3 đến +2/3 EV; Highlight −1 cho bạn khoảng an toàn.",
+        "WB Shift đỏ +1 / xanh −2 ấm nhẹ mà không bị cam.",
+        "DR400 giữ cửa sổ sáng khi nắng chiếu vào phòng tối."
+      ],
+      "avoid": "Cần máy có Reala Ace (X100VI, X-T50, X-E5, X-M5, hoặc X-T5/X-H2 sau khi cập nhật firmware)."
+    }
   },
   "velvia-50-slide-original": {
-    "bestFor": "Phong cảnh dưới nắng trực tiếp hoặc giờ vàng thấp.",
-    "tips": [
-      "ISO gốc, phơi sáng theo vùng sáng; bù −2/3 đến −1/3 EV là bắt buộc.",
-      "DR100 không có vùng dự phòng, trời sáng cháy là mất.",
-      "Shadow +2 cho màu đen sâu, để lá tối và đá đặc lại."
-    ],
-    "avoid": "Rất khó tính; muốn dễ dùng hơn thì chọn Velvia Vivid Landscape. X-T3 không có Clarity."
+    "en": {
+      "bestFor": "Landscapes in direct or low golden-hour sun.",
+      "tips": [
+        "Base ISO, expose for highlights; −2/3 to −1/3 EV is a must.",
+        "DR100 has no headroom: a clipped sky is gone.",
+        "Shadow +2 gives deep blacks, so let dark leaves and rock go dense."
+      ],
+      "avoid": "Very demanding; Velvia Vivid Landscape is easier. The X-T3 has no Clarity."
+    },
+    "vi": {
+      "bestFor": "Phong cảnh dưới nắng trực tiếp hoặc giờ vàng thấp.",
+      "tips": [
+        "ISO gốc, phơi sáng theo vùng sáng; bù −2/3 đến −1/3 EV là bắt buộc.",
+        "DR100 không có vùng dự phòng, trời sáng cháy là mất.",
+        "Shadow +2 cho màu đen sâu, để lá tối và đá đặc lại."
+      ],
+      "avoid": "Rất khó tính; muốn dễ dùng hơn thì chọn Velvia Vivid Landscape. X-T3 không có Clarity."
+    }
   },
   "velvia-vivid-landscape": {
-    "bestFor": "Phong cảnh giờ vàng hoặc nắng trưa trong.",
-    "tips": [
-      "DR400 giữ trời và mặt nước sáng (ISO gốc khoảng 640).",
-      "Bù −1/3 EV để màu xanh dương không bị gắt.",
-      "Clarity +2 làm rõ các dãy núi ở xa."
-    ],
-    "avoid": "Không dùng cho chân dung vì da sẽ đỏ au. X-T3 bỏ dòng Clarity."
+    "en": {
+      "bestFor": "Golden-hour landscapes or clean midday sun.",
+      "tips": [
+        "DR400 holds bright skies and water (base ISO around 640).",
+        "−1/3 EV keeps saturated blues honest.",
+        "Clarity +2 brings out distant ridgelines."
+      ],
+      "avoid": "Not for portraits, as skin turns red. Skip Clarity on the X-T3."
+    },
+    "vi": {
+      "bestFor": "Phong cảnh giờ vàng hoặc nắng trưa trong.",
+      "tips": [
+        "DR400 giữ trời và mặt nước sáng (ISO gốc khoảng 640).",
+        "Bù −1/3 EV để màu xanh dương không bị gắt.",
+        "Clarity +2 làm rõ các dãy núi ở xa."
+      ],
+      "avoid": "Không dùng cho chân dung vì da sẽ đỏ au. X-T3 bỏ dòng Clarity."
+    }
   },
   "lucky-color-200": {
-    "bestFor": "Ngoài trời nắng, phố ban ngày, cảnh có nhiều màu đỏ (biển hiệu, áo, đèn lồng).",
-    "tips": [
-      "Đỏ hồng và sạch là điểm nhấn: Color Chrome FX Strong giữ đỏ đậm mà không bị bệt.",
-      "WB Shift Red +2, Blue 0 để nghiêng đỏ nhẹ nhưng không ngả vàng như Kodak Gold hay ColorPlus.",
-      "DR200 giữ thêm chi tiết vùng sáng khi nắng gắt (X-T5 cần ISO 250 trở lên, ISO Auto tự lo); Highlight +1 bù lại độ tương phản cho ảnh vẫn punchy.",
-      "Ảnh nhạt quá thì tăng Color lên +2, rực quá thì hạ về 0."
-    ],
-    "avoid": "Trời âm u, sương mù hoặc trong nhà dễ cho màu xám, đục. Cần Classic Negative và Clarity (X-Trans IV/V). Công thức tự đề xuất từ mô tả trong các bài review, chưa đối chiếu trực tiếp với ảnh film."
+    "en": {
+      "bestFor": "Sunny outdoors, daytime streets, scenes with lots of red (signs, clothes, lanterns).",
+      "tips": [
+        "Clean rosy red is the highlight: Color Chrome FX Strong keeps it deep without clumping.",
+        "WB Shift Red +2, Blue 0 leans slightly red without the yellow of Kodak Gold or ColorPlus.",
+        "DR200 keeps more highlight detail in harsh sun (the X-T5 needs ISO 250 or more; Auto ISO handles it); Highlight +1 restores punch.",
+        "If it looks pale raise Color to +2; if too strong drop it to 0."
+      ],
+      "avoid": "Overcast, fog or indoors can look grey and muddy. Needs Classic Negative and Clarity (X-Trans IV/V). A proposed recipe based on review descriptions, not compared directly with film scans."
+    },
+    "vi": {
+      "bestFor": "Ngoài trời nắng, phố ban ngày, cảnh có nhiều màu đỏ (biển hiệu, áo, đèn lồng).",
+      "tips": [
+        "Đỏ hồng và sạch là điểm nhấn: Color Chrome FX Strong giữ đỏ đậm mà không bị bệt.",
+        "WB Shift Red +2, Blue 0 để nghiêng đỏ nhẹ nhưng không ngả vàng như Kodak Gold hay ColorPlus.",
+        "DR200 giữ thêm chi tiết vùng sáng khi nắng gắt (X-T5 cần ISO 250 trở lên, ISO Auto tự lo); Highlight +1 bù lại độ tương phản cho ảnh vẫn punchy.",
+        "Ảnh nhạt quá thì tăng Color lên +2, rực quá thì hạ về 0."
+      ],
+      "avoid": "Trời âm u, sương mù hoặc trong nhà dễ cho màu xám, đục. Cần Classic Negative và Clarity (X-Trans IV/V). Công thức tự đề xuất từ mô tả trong các bài review, chưa đối chiếu trực tiếp với ảnh film."
+    }
   },
   "agfa-vista-100": {
-    "bestFor": "Nắng gắt, trời xanh, mặt nước, cây cỏ và hoa mùa hè.",
-    "tips": [
-      "Color +3 cùng Color Chrome FX và FX Blue Strong cho trời và nước xanh dương đậm, hoa vàng rực như trong ảnh mẫu.",
-      "WB Shift Red +1, Blue −2 làm vàng và cỏ ngả ấm, trời gần chân trời hơi ửng tím hồng.",
-      "Grain Strong, Small (mịn hơn Agfa Vista 200 một bậc) cùng Sharpness −1 và Clarity 0 cho ảnh mềm, hạt rõ như film scan.",
-      "Ngược sáng lúc hoàng hôn thì để bóng tối đậm, không cần cứu vùng tối."
-    ],
-    "avoid": "Trời âm u hoặc trong nhà dễ ra màu nặng, bệt. Cần Classic Negative và Clarity (X-Trans IV/V). Công thức tự đề xuất từ ảnh mẫu trên Lomography (nhiều ảnh chụp bằng máy lomo nên tương phản và độ mềm có thể một phần do máy), chưa thử trên máy thật."
+    "en": {
+      "bestFor": "Strong sun, blue skies, water, greenery and summer flowers.",
+      "tips": [
+        "Color +3 with Color Chrome FX and FX Blue Strong gives deep blue sky and water and glowing yellow flowers as in the samples.",
+        "WB Shift Red +1, Blue −2 warms yellows and grass, with a faint pink-purple near the horizon.",
+        "Grain Strong, Small (one step finer than Agfa Vista 200) with Sharpness −1 and Clarity 0 gives a soft frame with visible grain like a film scan.",
+        "Backlit at sunset, let the shadows stay dark; no need to rescue them."
+      ],
+      "avoid": "Overcast or indoors can look heavy and flat. Needs Classic Negative and Clarity (X-Trans IV/V). A proposed recipe from Lomography samples (many shot on lomo cameras, so some contrast and softness may come from the camera), not tested on a real body."
+    },
+    "vi": {
+      "bestFor": "Nắng gắt, trời xanh, mặt nước, cây cỏ và hoa mùa hè.",
+      "tips": [
+        "Color +3 cùng Color Chrome FX và FX Blue Strong cho trời và nước xanh dương đậm, hoa vàng rực như trong ảnh mẫu.",
+        "WB Shift Red +1, Blue −2 làm vàng và cỏ ngả ấm, trời gần chân trời hơi ửng tím hồng.",
+        "Grain Strong, Small (mịn hơn Agfa Vista 200 một bậc) cùng Sharpness −1 và Clarity 0 cho ảnh mềm, hạt rõ như film scan.",
+        "Ngược sáng lúc hoàng hôn thì để bóng tối đậm, không cần cứu vùng tối."
+      ],
+      "avoid": "Trời âm u hoặc trong nhà dễ ra màu nặng, bệt. Cần Classic Negative và Clarity (X-Trans IV/V). Công thức tự đề xuất từ ảnh mẫu trên Lomography (nhiều ảnh chụp bằng máy lomo nên tương phản và độ mềm có thể một phần do máy), chưa thử trên máy thật."
+    }
   },
   "agfa-vista-400": {
-    "bestFor": "Phố, cảnh đô thị, trời nhiều mây; hoa và biển hiệu đỏ, hồng.",
-    "tips": [
-      "DR400 và Highlight −1 giữ vùng sáng mềm, tương phản nhẹ như film.",
-      "Color +1 và WB Shift Red +1, Blue −1 cho tông trung tính, hơi lạnh: trời cyan, lá xanh tự nhiên, hồng vẫn nổi bật.",
-      "Bù +1/3 EV vì film này đẹp hơn khi phơi sáng dư một chút.",
-      "Muốn trời xanh đậm hơn thì đổi Color Chrome FX Blue lên Strong."
-    ],
-    "avoid": "Không hợp chân dung vì da dễ lệch màu. Cần Classic Negative và Clarity (X-Trans IV/V). Công thức tự đề xuất từ ảnh mẫu trên Lomography và review của Casual Photophile; ảnh mẫu nhỏ nên mức grain (Strong, Large như Agfa Vista 200) dựa theo review, chưa thử trên máy thật."
+    "en": {
+      "bestFor": "Streets, city scenes, cloudy skies; red and pink flowers and signs.",
+      "tips": [
+        "DR400 with Highlight −1 keeps highlights soft and contrast gentle, like film.",
+        "Color +1 with WB Shift Red +1, Blue −1 gives a neutral, slightly cool tone: cyan skies, natural greens, pinks that still stand out.",
+        "Add +1/3 EV; this film looks better slightly overexposed.",
+        "For deeper blue skies set Color Chrome FX Blue to Strong."
+      ],
+      "avoid": "Not for portraits, as skin can shift. Needs Classic Negative and Clarity (X-Trans IV/V). A proposed recipe from Lomography samples and a Casual Photophile review; the samples are small, so the grain level (Strong, Large like Agfa Vista 200) follows the review and isn't tested on a real body."
+    },
+    "vi": {
+      "bestFor": "Phố, cảnh đô thị, trời nhiều mây; hoa và biển hiệu đỏ, hồng.",
+      "tips": [
+        "DR400 và Highlight −1 giữ vùng sáng mềm, tương phản nhẹ như film.",
+        "Color +1 và WB Shift Red +1, Blue −1 cho tông trung tính, hơi lạnh: trời cyan, lá xanh tự nhiên, hồng vẫn nổi bật.",
+        "Bù +1/3 EV vì film này đẹp hơn khi phơi sáng dư một chút.",
+        "Muốn trời xanh đậm hơn thì đổi Color Chrome FX Blue lên Strong."
+      ],
+      "avoid": "Không hợp chân dung vì da dễ lệch màu. Cần Classic Negative và Clarity (X-Trans IV/V). Công thức tự đề xuất từ ảnh mẫu trên Lomography và review của Casual Photophile; ảnh mẫu nhỏ nên mức grain (Strong, Large như Agfa Vista 200) dựa theo review, chưa thử trên máy thật."
+    }
   },
   "fujichrome-fortia-sp": {
-    "bestFor": "Hoa, lá xanh, lá mùa thu, đền chùa và cảnh nhiều màu đỏ cam dưới nắng; cả ngày âm u cần thêm độ tương phản.",
-    "tips": [
-      "Color +3 cùng Color Chrome FX Strong cho màu đậm hơn Velvia một bậc. Nếu hoa đỏ bị bệt, mất chi tiết thì hạ về +2.",
-      "WB Shift Red +1, Blue −2 cho tông ấm nhẹ và trời ngả cyan như ảnh mẫu; đỏ đến từ độ bão hòa chứ không phải ám màu.",
-      "DR400 giữ màu ở vùng sáng (X-T5 cần ISO 500 trở lên); Highlight và Shadow +1 trả lại độ gắt của film dương bản.",
-      "Đo sáng theo vùng sáng, chỉ bù 0 đến +1/3 EV vì vùng sáng rất dễ cháy.",
-      "WB để Daylight cố định nên trong nhà hay lúc hoàng hôn ảnh tự ấm lên giống film."
-    ],
-    "avoid": "Không hợp chân dung vì da ra cam rõ. Cần Clarity và Color Chrome FX Blue (X-Trans IV/V). Công thức tự đề xuất từ ảnh mẫu (35mmc, film hết hạn 2008, và một bộ ảnh scan khác) cùng mô tả của Japan Exposures, Ken Rockwell và Photrio; chưa thử trên máy thật."
+    "en": {
+      "bestFor": "Flowers, green and autumn leaves, temples and red-orange scenes in sun; grey days need more contrast.",
+      "tips": [
+        "Color +3 with Color Chrome FX Strong goes one step richer than Velvia. If red flowers clump and lose detail, drop to +2.",
+        "WB Shift Red +1, Blue −2 gives a slightly warm tone with cyan-leaning skies like the samples; the reds come from saturation, not a colour cast.",
+        "DR400 keeps colour in highlights (the X-T5 needs ISO 500 or more); Highlight and Shadow +1 restore the bite of slide film.",
+        "Meter for highlights and add only 0 to +1/3 EV, since highlights clip easily.",
+        "With WB fixed to Daylight, indoor and sunset shots warm up like film."
+      ],
+      "avoid": "Not for portraits: skin turns clearly orange. Needs Clarity and Color Chrome FX Blue (X-Trans IV/V). A proposed recipe from samples (35mmc, film expired in 2008, and another scan set) and descriptions by Japan Exposures, Ken Rockwell and Photrio; not tested on a real body."
+    },
+    "vi": {
+      "bestFor": "Hoa, lá xanh, lá mùa thu, đền chùa và cảnh nhiều màu đỏ cam dưới nắng; cả ngày âm u cần thêm độ tương phản.",
+      "tips": [
+        "Color +3 cùng Color Chrome FX Strong cho màu đậm hơn Velvia một bậc. Nếu hoa đỏ bị bệt, mất chi tiết thì hạ về +2.",
+        "WB Shift Red +1, Blue −2 cho tông ấm nhẹ và trời ngả cyan như ảnh mẫu; đỏ đến từ độ bão hòa chứ không phải ám màu.",
+        "DR400 giữ màu ở vùng sáng (X-T5 cần ISO 500 trở lên); Highlight và Shadow +1 trả lại độ gắt của film dương bản.",
+        "Đo sáng theo vùng sáng, chỉ bù 0 đến +1/3 EV vì vùng sáng rất dễ cháy.",
+        "WB để Daylight cố định nên trong nhà hay lúc hoàng hôn ảnh tự ấm lên giống film."
+      ],
+      "avoid": "Không hợp chân dung vì da ra cam rõ. Cần Clarity và Color Chrome FX Blue (X-Trans IV/V). Công thức tự đề xuất từ ảnh mẫu (35mmc, film hết hạn 2008, và một bộ ảnh scan khác) cùng mô tả của Japan Exposures, Ken Rockwell và Photrio; chưa thử trên máy thật."
+    }
   }
 }

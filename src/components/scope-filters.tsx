@@ -1,6 +1,9 @@
 "use client";
 
+import { useTranslations } from "next-intl";
+
 import { FilterChip } from "@/components/filter-chip";
+import { useRecipeText } from "@/hooks/use-recipe-text";
 import { extraTags, recipesInScope, scenes } from "@/lib/recipes";
 
 export type Scope = { scene?: string; tag?: string };
@@ -19,6 +22,9 @@ export function ScopeFilters({
   brand?: string;
   onChange: (next: Scope) => void;
 }) {
+  const t = useTranslations("Filters");
+  const text = useRecipeText();
+
   function pickScene(next?: string) {
     const keepTag = tag && recipesInScope({ scene: next, tag, brand }).length > 0;
     onChange({ scene: next, tag: keepTag ? tag : undefined });
@@ -26,9 +32,9 @@ export function ScopeFilters({
 
   return (
     <div className="flex flex-col gap-3">
-      <div role="radiogroup" aria-label="Lọc theo điều kiện chụp" className="flex flex-wrap gap-2">
+      <div role="radiogroup" aria-label={t("scenes")} className="flex flex-wrap gap-2">
         <FilterChip active={!scene} onClick={() => pickScene(undefined)}>
-          Tất cả <span className="opacity-60">{recipesInScope({ brand }).length}</span>
+          {t("all")} <span className="opacity-60">{recipesInScope({ brand }).length}</span>
         </FilterChip>
         {scenes.map((s) => {
           const count = recipesInScope({ scene: s.slug, brand }).length;
@@ -40,27 +46,27 @@ export function ScopeFilters({
               disabled={count === 0 && !active}
               onClick={() => pickScene(s.slug)}
             >
-              {s.name} <span className="opacity-60">{count}</span>
+              {text.sceneName(s.slug, s.name)} <span className="opacity-60">{count}</span>
             </FilterChip>
           );
         })}
       </div>
 
       <div className="flex flex-wrap items-center gap-1.5">
-        <span className="mr-1 text-xs font-medium text-muted-foreground">Tag</span>
-        <div role="radiogroup" aria-label="Lọc theo tag" className="contents">
-          {extraTags.map((t) => {
-            const count = recipesInScope({ scene, tag: t.slug, brand }).length;
-            const active = tag === t.slug;
+        <span className="mr-1 text-xs font-medium text-muted-foreground">{t("tagLabel")}</span>
+        <div role="radiogroup" aria-label={t("tags")} className="contents">
+          {extraTags.map((item) => {
+            const count = recipesInScope({ scene, tag: item.slug, brand }).length;
+            const active = tag === item.slug;
             return (
               <FilterChip
-                key={t.slug}
+                key={item.slug}
                 size="xs"
                 active={active}
                 disabled={count === 0 && !active}
-                onClick={() => onChange({ scene, tag: active ? undefined : t.slug })}
+                onClick={() => onChange({ scene, tag: active ? undefined : item.slug })}
               >
-                {t.name} <span className="opacity-60">{count}</span>
+                {text.tagName(item.name)} <span className="opacity-60">{count}</span>
               </FilterChip>
             );
           })}

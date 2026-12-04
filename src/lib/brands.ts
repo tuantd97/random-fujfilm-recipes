@@ -2,40 +2,12 @@
 // "Recipes" submenu. Derived from `emulates`, so scraped data needs no changes.
 import type { Recipe } from "@/lib/recipes";
 
-export type Brand = { slug: string; name: string; description: string };
+/** Names and descriptions live in the `Brands` messages, keyed by slug. */
+export type Brand = { slug: string };
 
-export const brands: Brand[] = [
-  {
-    slug: "kodak",
-    name: "Kodak",
-    description: "Mô phỏng các film Kodak: Portra, Gold, Ektar, Tri-X, Kodachrome…",
-  },
-  {
-    slug: "fujifilm",
-    name: "Fujifilm",
-    description: "Mô phỏng các film của chính Fujifilm: Provia, Velvia, Superia, Pro 400H…",
-  },
-  {
-    slug: "cine",
-    name: "Cine",
-    description: "Film điện ảnh: CineStill và Kodak Vision3.",
-  },
-  {
-    slug: "ilford-harman",
-    name: "Ilford & Harman",
-    description: "Mô phỏng film Ilford và Harman.",
-  },
-  {
-    slug: "other",
-    name: "Hãng khác",
-    description: "Các film khác như Agfa, Polaroid, Lucky.",
-  },
-  {
-    slug: "looks",
-    name: "Looks",
-    description: "Recipe theo phong cách, không mô phỏng một cuộn film cụ thể.",
-  },
-];
+export const brands: Brand[] = ["kodak", "fujifilm", "cine", "ilford-harman", "other", "looks"].map(
+  (slug) => ({ slug }),
+);
 
 // Recipes that describe a look rather than a film stock.
 const LOOK_SLUGS = new Set([

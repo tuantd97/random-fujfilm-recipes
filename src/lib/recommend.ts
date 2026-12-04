@@ -4,7 +4,8 @@ import { lightPhase, skyFromCode, type LightPhase, type Sky, type Weather } from
 /**
  * A signal matches a recipe by scene category ("cat:night"), free-form tag
  * ("tag:low light") or slug ("slug:eterna-overcast-rain") and adds `weight`
- * to its score. Positive signals double as the "why" shown to the user.
+ * to its score. Positive signals double as the "why" shown to the user:
+ * `reason` is a key of the `Reasons` messages.
  */
 type Signal = { match: string; weight: number; reason: string };
 
@@ -12,8 +13,8 @@ export type WeatherProfile = {
   phase: LightPhase;
   sky: Sky;
   harshSun: boolean;
-  /** Short description of the conditions, e.g. "Ban đêm · Mưa". */
-  summary: string;
+  /** Keys of the `Light` messages describing the conditions. */
+  summary: { phase: string; sky: string };
   signals: Signal[];
 };
 
@@ -23,81 +24,65 @@ export type Recommendation = {
   reasons: string[];
 };
 
-const PHASE_LABEL: Record<LightPhase, string> = {
-  night: "Ban đêm",
-  golden: "Giờ vàng",
-  day: "Ban ngày",
-};
-
-const SKY_LABEL: Record<Sky, string> = {
-  clear: "Trời nắng",
-  partly: "Mây rải rác",
-  overcast: "Trời âm u",
-  fog: "Sương mù",
-  rain: "Trời mưa",
-  storm: "Có dông",
-  snow: "Có tuyết",
-};
-
 function skySignals(sky: Sky, phase: LightPhase, harshSun: boolean): Signal[] {
   switch (sky) {
     case "clear":
       if (phase === "night") return [];
       return [
-        { match: "tag:daylight", weight: 3, reason: "Hợp trời nắng" },
-        { match: "tag:vivid color", weight: 3, reason: "Màu rực dưới nắng" },
-        { match: "tag:midday sun", weight: harshSun ? 5 : 3, reason: "Chịu được nắng gắt" },
-        { match: "cat:travel", weight: 2, reason: "Hợp đi chơi ngày nắng" },
+        { match: "tag:daylight", weight: 3, reason: "sunny" },
+        { match: "tag:vivid color", weight: 3, reason: "vividSun" },
+        { match: "tag:midday sun", weight: harshSun ? 5 : 3, reason: "harshSun" },
+        { match: "cat:travel", weight: 2, reason: "sunnyOuting" },
         ...(harshSun
-          ? [{ match: "cat:black-and-white", weight: 1, reason: "Đen trắng hợp nắng gắt" }]
+          ? [{ match: "cat:black-and-white", weight: 1, reason: "bwHarsh" }]
           : []),
         { match: "cat:overcast", weight: -2, reason: "" },
       ];
     case "partly":
       if (phase === "night") return [];
       return [
-        { match: "tag:daylight", weight: 3, reason: "Hợp ánh sáng ban ngày" },
-        { match: "cat:street-photography", weight: 2, reason: "Hợp chụp phố" },
-        { match: "tag:everyday", weight: 2, reason: "Recipe dùng hằng ngày" },
-        { match: "cat:travel", weight: 2, reason: "Hợp đi chơi" },
-        { match: "cat:portraits", weight: 1, reason: "Mây làm ánh sáng dịu cho chân dung" },
+        { match: "tag:daylight", weight: 3, reason: "daylight" },
+        { match: "cat:street-photography", weight: 2, reason: "street" },
+        { match: "tag:everyday", weight: 2, reason: "everyday" },
+        { match: "cat:travel", weight: 2, reason: "outing" },
+        { match: "cat:portraits", weight: 1, reason: "cloudPortrait" },
       ];
     case "overcast":
       return [
-        { match: "cat:overcast", weight: 5, reason: "Làm cho trời âm u" },
-        { match: "cat:black-and-white", weight: 2, reason: "Đen trắng hợp ánh sáng phẳng" },
-        { match: "tag:moody", weight: 2, reason: "Hợp không khí trầm" },
-        { match: "cat:cinematic", weight: 1, reason: "Tông điện ảnh" },
-        { match: "cat:portraits", weight: phase === "night" ? 0 : 1, reason: "Ánh sáng mềm cho chân dung" },
+        { match: "cat:overcast", weight: 5, reason: "madeOvercast" },
+        { match: "cat:black-and-white", weight: 2, reason: "bwFlat" },
+        { match: "tag:moody", weight: 2, reason: "moody" },
+        { match: "cat:cinematic", weight: 1, reason: "cinematic" },
+        { match: "cat:portraits", weight: phase === "night" ? 0 : 1, reason: "softPortrait" },
         { match: "tag:midday sun", weight: -3, reason: "" },
         { match: "tag:vivid color", weight: -2, reason: "" },
       ];
     case "fog":
       return [
-        { match: "cat:cinematic", weight: 3, reason: "Sương mù lên phim đẹp" },
-        { match: "tag:moody", weight: 3, reason: "Hợp không khí trầm" },
-        { match: "cat:overcast", weight: 3, reason: "Làm cho ánh sáng khuếch tán" },
-        { match: "cat:black-and-white", weight: 2, reason: "Đen trắng hợp sương mù" },
+        { match: "cat:cinematic", weight: 3, reason: "fogFilm" },
+        { match: "tag:moody", weight: 3, reason: "moody" },
+        { match: "cat:overcast", weight: 3, reason: "diffused" },
+        { match: "cat:black-and-white", weight: 2, reason: "bwFog" },
         { match: "tag:vivid color", weight: -2, reason: "" },
       ];
     case "rain":
     case "storm":
       return [
-        { match: "slug:eterna-overcast-rain", weight: 4, reason: "Làm riêng cho ngày mưa" },
-        { match: "cat:overcast", weight: 4, reason: "Hợp trời mưa, u ám" },
-        { match: "cat:cinematic", weight: 2, reason: "Phố mưa lên tông điện ảnh" },
-        { match: "tag:moody", weight: sky === "storm" ? 4 : 2, reason: "Hợp không khí trầm" },
-        { match: "cat:black-and-white", weight: 1, reason: "Đen trắng hợp trời mưa" },
-        { match: "cat:street-photography", weight: 1, reason: "Hợp chụp phố" },
+        { match: "slug:eterna-overcast-rain", weight: 4, reason: "rainyDay" },
+        { match: "cat:overcast", weight: 4, reason: "rainGrey" },
+        { match: "cat:cinematic", weight: 2, reason: "rainStreet" },
+        { match: "tag:moody", weight: sky === "storm" ? 4 : 2, reason: "moody" },
+        { match: "cat:black-and-white", weight: 1, reason: "bwRain" },
+        { match: "cat:street-photography", weight: 1, reason: "street" },
         { match: "tag:midday sun", weight: -3, reason: "" },
         { match: "tag:vivid color", weight: -2, reason: "" },
         { match: "tag:daylight", weight: -1, reason: "" },
       ];
     case "snow":
       return [
-        { match: "cat:black-and-white", weight: 3, reason: "Đen trắng hợp tuyết" },
-        { match: "cat:overcast", weight: 2, reason: "Hợp ánh sáng tuyết phẳng" },
-        { match: "cat:cinematic", weight: 1, reason: "Tông điện ảnh" },
+        { match: "cat:black-and-white", weight: 3, reason: "bwSnow" },
+        { match: "cat:overcast", weight: 2, reason: "snowFlat" },
+        { match: "cat:cinematic", weight: 1, reason: "cinematic" },
         { match: "tag:vivid color", weight: -1, reason: "" },
       ];
   }
@@ -108,10 +93,10 @@ function phaseSignals(phase: LightPhase, sky: Sky): Signal[] {
   switch (phase) {
     case "night":
       return [
-        { match: "cat:night", weight: 5, reason: "Làm cho chụp đêm" },
-        { match: "tag:low light", weight: 3, reason: "Hợp ánh sáng yếu" },
-        { match: "tag:neon & city lights", weight: 2, reason: "Hợp đèn phố, neon" },
-        { match: "tag:indoor portraits", weight: 1, reason: "Hợp chân dung trong nhà" },
+        { match: "cat:night", weight: 5, reason: "night" },
+        { match: "tag:low light", weight: 3, reason: "lowLight" },
+        { match: "tag:neon & city lights", weight: 2, reason: "neon" },
+        { match: "tag:indoor portraits", weight: 1, reason: "indoorPortrait" },
         { match: "tag:daylight", weight: -4, reason: "" },
         { match: "tag:midday sun", weight: -4, reason: "" },
         { match: "tag:vivid color", weight: -2, reason: "" },
@@ -119,8 +104,8 @@ function phaseSignals(phase: LightPhase, sky: Sky): Signal[] {
       ];
     case "golden":
       return [
-        { match: "cat:golden-hour", weight: sunVisible ? 5 : 2, reason: "Đang giờ vàng" },
-        { match: "tag:warm tones", weight: sunVisible ? 2 : 1, reason: "Tông ấm hợp giờ vàng" },
+        { match: "cat:golden-hour", weight: sunVisible ? 5 : 2, reason: "goldenNow" },
+        { match: "tag:warm tones", weight: sunVisible ? 2 : 1, reason: "warmGolden" },
         { match: "cat:night", weight: -2, reason: "" },
       ];
     case "day":
@@ -135,13 +120,12 @@ export type LightConditions = Pick<WeatherProfile, "phase" | "sky" | "harshSun">
 
 /** Weighted signals for a light situation: now, or any slot of the hourly outlook. */
 export function profileFor({ phase, sky, harshSun }: LightConditions): WeatherProfile {
-  const skyLabel =
-    harshSun ? "Nắng gắt" : sky === "clear" && phase === "night" ? "Trời quang" : SKY_LABEL[sky];
+  const skyKey = harshSun ? "harsh" : sky === "clear" && phase === "night" ? "clearNight" : sky;
   return {
     phase,
     sky,
     harshSun,
-    summary: `${PHASE_LABEL[phase]} · ${skyLabel}`,
+    summary: { phase: `phase.${phase}`, sky: `sky.${skyKey}` },
     signals: [...phaseSignals(phase, sky), ...skySignals(sky, phase, harshSun)],
   };
 }

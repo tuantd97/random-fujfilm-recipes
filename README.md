@@ -7,15 +7,24 @@ A web app that suggests Fujifilm film simulation recipes based on the weather wh
 - Light / Dark / System theme (next-themes)
 - **Weather where you are**: temperature, feels-like, today's high/low, rainfall, chance of rain, humidity, wind, cloud cover, UV, sunrise/sunset and golden hour
 - **Top 3 recipes for the weather**, each with the reason it was suggested
-- **12 giờ tới** tab: the hourly forecast is split into light slots (night / golden hour / day × sky), each with its own top 3; heads-ups under the weather card for sunny golden hours, incoming rain and clearing rain (`src/lib/forecast-slots.ts`)
+- **Next 12 h** tab: the hourly forecast is split into light slots (night / golden hour / day × sky), each with its own top 3; heads-ups under the weather card for sunny golden hours, incoming rain and clearing rain (`src/lib/forecast-slots.ts`)
 - Filter by shooting condition (the 8 scene categories from fujirecipes.io) plus a **tag** row for the 14 recipe tags no category covers (Daylight, Skin tones, Warm tones, Moody…), one tag at a time, combined with the category; the suggestions, the 12-hour view and the random picks only use the filtered list. URL param: `?tag=<slug>`. Tag badges on recipes are clickable filters.
 - **Random** tab: draws 3 random recipes; press `Space` or `R` to draw again
 - **`/recipes`**: the full list of recipes with filters (search by name/film/description, scene category, film simulation); filters live in the URL
 - **`/recipes/[slug]`**: a detail page per recipe (settings, shooting tips, compatible cameras, categories, similar recipes), prerendered at build time
-- Top header with a menu to switch between Trang chủ (Home) and Recipes
+- Top header with a menu to switch between Home and Recipes, and an **EN | VI** language switcher
 - **Recipes submenu by film brand**: `/recipes/brand/<slug>` for `kodak`, `fujifilm`, `cine` (CineStill + Kodak Vision3), `ilford-harman`, `other` and `looks`, with the same filters as `/recipes` and a brand tab row that carries them across. The brand is derived from each recipe's `emulates` field in `src/lib/brands.ts`; after `yarn scrape`, check new recipes there (add "look" recipes to `LOOK_SLUGS`).
-- Each recipe has its own shareable link: `/?r=<slug>` (with a filter: `/?scene=<scene>&r=<slug>`)
-- Shooting tips in Vietnamese for every recipe (`src/data/tips.json`)
+- Each recipe has its own shareable link: `/<locale>?r=<slug>` (with a filter: `/<locale>?scene=<scene>&r=<slug>`)
+- English and Vietnamese throughout, including shooting tips, recipe descriptions and setting names
+
+## Languages (next-intl)
+
+- Every URL has a locale prefix: `/en/...` or `/vi/...`. `src/proxy.ts` redirects other URLs using the saved choice (`NEXT_LOCALE` cookie), then the browser language, falling back to English. It also sends `hreflang` links.
+- Config is in `src/i18n/`. The locale comes from the `[locale]` segment through `next/root-params`, which works with Cache Components.
+- UI strings are in `messages/en.json` and `messages/vi.json`; keep both files with the same keys. Use `Link`, `useRouter` and `usePathname` from `@/i18n/navigation`, not from `next/*`.
+- Library code returns message keys (reasons, sky and light labels, weather codes, setting groups), never display text.
+- Data translations: `src/data/tips.json` (`{ slug: { en, vi } }`), `src/data/recipes.vi.json` (Vietnamese description, and `emulates` when it is a phrase), and `src/lib/setting-values.ts` (Vietnamese words inside setting values). Film simulation names, recipe names and camera models stay as they are.
+- To add a recipe: add its `tips.json` entry in both languages and its `recipes.vi.json` description. A new tag, scene or setting name needs a message under `Tags`, `Scenes` or `SettingNames`; without one the English name is shown. Without a Vietnamese description the English one is shown.
 
 ## Weather and location
 
@@ -28,8 +37,8 @@ Everything runs in the browser and needs no API key:
 | City name → coordinates (manual search) | [Open-Meteo Geocoding API](https://open-meteo.com/en/docs/geocoding-api) |
 
 - Open-Meteo only works with coordinates, so the city name comes from BigDataCloud's reverse geocoding. If that service fails, the app shows the coordinates and the weather still loads.
-- Weather is fetched when the page loads and when you press **Làm mới**.
-- If location access is denied, a city search box appears. The city you pick is remembered in `localStorage` and used next time; press **Vị trí của tôi** to switch back to GPS.
+- Weather is fetched when the page loads and when you press **Refresh**.
+- If location access is denied, a city search box appears. The city you pick is remembered in `localStorage` and used next time; press **My location** to switch back to GPS.
 - The browser only allows location access on HTTPS or `localhost`. That's fine on Vercel.
 - Recommendation logic: `src/lib/recommend.ts` (weather → weighted signals that match recipe categories and tags).
 
@@ -88,11 +97,11 @@ yarn scrape
 
 Then commit the updated `recipes.json`.
 
-The **Mẹo chụp** (shooting tips) section in `src/data/tips.json` is hand-written in our own words and isn't produced by the scraper. The Notes/FAQ articles on fujirecipes.io are the author's copyrighted content and aren't copied; the app only links to the original page. When a new recipe is added, add a matching entry to `tips.json` by its `slug` (the section is hidden if there isn't one).
+The shooting tips in `src/data/tips.json` and the Vietnamese descriptions in `src/data/recipes.vi.json` are hand-written in our own words and aren't produced by the scraper. The Notes/FAQ articles on fujirecipes.io are the author's copyrighted content and aren't copied; the app only links to the original page. For a new recipe, see **Languages** above (the tips section is hidden if there is no entry).
 
 ### Custom recipes
 
-Recipes that aren't on fujirecipes.io (for example **Lucky Color 200**) live in `src/data/custom-recipes.json`, which `yarn scrape` never touches; `src/lib/recipes.ts` merges them into the same list. Each entry has the same shape as `recipes.json` plus `"custom": true`, and its `sourceUrl` points to the review the recipe was based on, so the detail page links to "Xem review film gốc" instead of FujiRecipes. Add a `tips.json` entry for it too, and check that `src/lib/brands.ts` puts its `emulates` in the right brand.
+Recipes that aren't on fujirecipes.io (for example **Lucky Color 200**) live in `src/data/custom-recipes.json`, which `yarn scrape` never touches; `src/lib/recipes.ts` merges them into the same list. Each entry has the same shape as `recipes.json` plus `"custom": true`, and its `sourceUrl` points to the review the recipe was based on, so the detail page links to the film review instead of FujiRecipes. Add its translations too (see **Languages**), and check that `src/lib/brands.ts` puts its `emulates` in the right brand.
 
 ## Deploying to Vercel (Hobby/free)
 

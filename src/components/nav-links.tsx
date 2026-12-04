@@ -1,8 +1,7 @@
 "use client";
 
-import Link from "next/link";
-import { usePathname } from "next/navigation";
 import { ChevronDown, House, LibraryBig } from "lucide-react";
+import { useTranslations } from "next-intl";
 
 import {
   DropdownMenu,
@@ -11,6 +10,7 @@ import {
   DropdownMenuSeparator,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
+import { Link, usePathname } from "@/i18n/navigation";
 import { brandHref, brands } from "@/lib/brands";
 import { recipes, recipesInScope } from "@/lib/recipes";
 import { cn } from "@/lib/utils";
@@ -20,6 +20,7 @@ const itemClass =
 const activeClass = "bg-muted text-foreground";
 
 function HomeLink({ active }: { active: boolean }) {
+  const t = useTranslations("Nav");
   return (
     <Link
       href="/"
@@ -27,18 +28,21 @@ function HomeLink({ active }: { active: boolean }) {
       className={cn(itemClass, active && activeClass)}
     >
       <House className="size-4" />
-      Trang chủ
+      <span className="hidden min-[420px]:inline">{t("home")}</span>
+      <span className="sr-only min-[420px]:hidden">{t("home")}</span>
     </Link>
   );
 }
 
 function RecipesMenu({ pathname }: { pathname: string }) {
+  const t = useTranslations("Nav");
+  const tBrands = useTranslations("Brands");
   const active = pathname.startsWith("/recipes");
   const entries = [
-    { href: brandHref(), name: "Tất cả recipes", count: recipes.length },
+    { href: brandHref(), name: t("allRecipes"), count: recipes.length },
     ...brands.map((b) => ({
       href: brandHref(b.slug),
-      name: b.name,
+      name: tBrands(`${b.slug}.name`),
       count: recipesInScope({ brand: b.slug }).length,
     })),
   ];
@@ -49,7 +53,7 @@ function RecipesMenu({ pathname }: { pathname: string }) {
         className={cn(itemClass, "outline-none focus-visible:ring-3 focus-visible:ring-ring/50", active && activeClass)}
       >
         <LibraryBig className="size-4" />
-        Recipes
+        {t("recipes")}
         <ChevronDown className="size-3.5 opacity-60" />
       </DropdownMenuTrigger>
       <DropdownMenuContent align="start" className="w-52">
@@ -72,9 +76,10 @@ function RecipesMenu({ pathname }: { pathname: string }) {
 }
 
 export function NavLinks() {
+  const t = useTranslations("Nav");
   const pathname = usePathname();
   return (
-    <nav aria-label="Điều hướng chính" className="flex items-center gap-1">
+    <nav aria-label={t("main")} className="flex items-center gap-1">
       <HomeLink active={pathname === "/"} />
       <RecipesMenu pathname={pathname} />
     </nav>
@@ -83,12 +88,13 @@ export function NavLinks() {
 
 /** Plain links without active state, shown while the pathname is unknown. */
 export function NavLinksFallback() {
+  const t = useTranslations("Nav");
   return (
-    <nav aria-label="Điều hướng chính" className="flex items-center gap-1">
+    <nav aria-label={t("main")} className="flex items-center gap-1">
       <HomeLink active={false} />
       <Link href="/recipes" className={itemClass}>
         <LibraryBig className="size-4" />
-        Recipes
+        {t("recipes")}
       </Link>
     </nav>
   );

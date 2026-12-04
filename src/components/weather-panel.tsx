@@ -22,6 +22,7 @@ import {
   X,
   type LucideIcon,
 } from "lucide-react";
+import { useLocale, useTranslations } from "next-intl";
 
 import { CitySearch } from "@/components/city-search";
 import { Button } from "@/components/ui/button";
@@ -33,7 +34,7 @@ import {
   formatClock,
   goldenHours,
   skyFromCode,
-  weatherLabel,
+  weatherCodeKey,
   type Sky,
   type Weather,
 } from "@/lib/weather";
@@ -62,12 +63,6 @@ export function SkyIcon({ sky, isDay, className }: { sky: Sky; isDay: boolean; c
 
 const round = (n: number) => Math.round(n);
 
-const ERROR_TEXT = {
-  denied: "Bạn chưa cho phép truy cập vị trí. Hãy tìm thành phố bên dưới, hoặc bật quyền vị trí rồi bấm Làm mới.",
-  "location-unavailable": "Không lấy được vị trí của bạn. Hãy tìm thành phố bên dưới.",
-  network: "Không tải được dữ liệu thời tiết. Kiểm tra kết nối rồi bấm Làm mới.",
-};
-
 function Stat({
   icon: Icon,
   label,
@@ -92,6 +87,8 @@ function Stat({
 }
 
 function WeatherDetails({ weather }: { weather: Weather }) {
+  const t = useTranslations("Weather");
+  const tCodes = useTranslations("WeatherCodes");
   const sky = skyFromCode(weather.weatherCode, weather.cloudCover);
   const { today } = weather;
   const golden = goldenHours(weather);
@@ -109,12 +106,13 @@ function WeatherDetails({ weather }: { weather: Weather }) {
             {round(weather.temperature)}°C
           </p>
           <p className="text-sm text-muted-foreground">
-            {weatherLabel(weather.weatherCode)} · Cảm giác {round(weather.apparentTemperature)}°
+            {tCodes(weatherCodeKey(weather.weatherCode))} ·{" "}
+            {t("feelsLike", { temp: round(weather.apparentTemperature) })}
           </p>
         </div>
         <div className="ml-auto text-right text-sm">
-          <p className="text-muted-foreground">Hôm nay</p>
-          <p className="font-medium">{weatherLabel(today.weatherCode)}</p>
+          <p className="text-muted-foreground">{t("today")}</p>
+          <p className="font-medium">{tCodes(weatherCodeKey(today.weatherCode))}</p>
           <p className="text-muted-foreground">
             {round(today.temperatureMin)}° / {round(today.temperatureMax)}°
           </p>
@@ -124,30 +122,30 @@ function WeatherDetails({ weather }: { weather: Weather }) {
       <div className="grid grid-cols-2 gap-2 text-sm sm:grid-cols-4">
         <Stat
           icon={Umbrella}
-          label="Lượng mưa"
+          label={t("rainfall")}
           value={`${today.precipitationSum.toFixed(1)} mm`}
-          sub={`Hiện tại ${weather.precipitation.toFixed(1)} mm`}
+          sub={t("rainNow", { value: weather.precipitation.toFixed(1) })}
         />
         <Stat
           icon={CloudRain}
-          label="Khả năng mưa"
+          label={t("rainChance")}
           value={today.precipitationProbability === null ? "—" : `${today.precipitationProbability}%`}
-          sub={`Mây che ${weather.cloudCover}%`}
+          sub={t("cloudCover", { value: weather.cloudCover })}
         />
         <Stat
           icon={Droplets}
-          label="Độ ẩm"
+          label={t("humidity")}
           value={`${weather.humidity}%`}
-          sub={`UV ${weather.uvIndex.toFixed(0)} (max ${today.uvIndexMax.toFixed(0)})`}
+          sub={t("uv", { now: weather.uvIndex.toFixed(0), max: today.uvIndexMax.toFixed(0) })}
         />
-        <Stat icon={Wind} label="Gió" value={`${round(weather.windSpeed)} km/h`} />
-        <Stat icon={Sunrise} label="Bình minh" value={formatClock(today.sunrise)} />
-        <Stat icon={Sunset} label="Hoàng hôn" value={formatClock(today.sunset)} />
+        <Stat icon={Wind} label={t("wind")} value={`${round(weather.windSpeed)} km/h`} />
+        <Stat icon={Sunrise} label={t("sunrise")} value={formatClock(today.sunrise)} />
+        <Stat icon={Sunset} label={t("sunset")} value={formatClock(today.sunset)} />
         <Stat
           icon={Sun}
-          label="Giờ vàng"
+          label={t("goldenHour")}
           value={golden.evening}
-          sub={`Sáng ${golden.morning}`}
+          sub={t("goldenMorning", { range: golden.morning })}
         />
       </div>
     </>
@@ -155,6 +153,8 @@ function WeatherDetails({ weather }: { weather: Weather }) {
 }
 
 export function WeatherPanel({ weather }: { weather: WeatherHook }) {
+  const t = useTranslations("Weather");
+  const locale = useLocale();
   const [searchOpen, setSearchOpen] = useState(false);
   const loading = weather.status === "loading";
   const needsManualPlace =
@@ -180,20 +180,25 @@ export function WeatherPanel({ weather }: { weather: WeatherHook }) {
             ) : loading ? (
               <Skeleton className="h-5 w-40" />
             ) : (
-              <p className="font-semibold">Chưa có vị trí</p>
+              <p className="font-semibold">{t("noLocation")}</p>
             )}
             <p className="text-xs text-muted-foreground">
               {loading
-                ? "Đang lấy thời tiết…"
+                ? t("loading")
                 : weather.updatedAt
-                  ? `Cập nhật lúc ${weather.updatedAt.toLocaleTimeString("vi-VN", { hour: "2-digit", minute: "2-digit" })} · Open-Meteo`
-                  : "Thời tiết từ Open-Meteo"}
+                  ? t("updatedAt", {
+                      time: weather.updatedAt.toLocaleTimeString(locale === "vi" ? "vi-VN" : "en-GB", {
+                        hour: "2-digit",
+                        minute: "2-digit",
+                      }),
+                    })
+                  : t("source")}
             </p>
           </div>
           <div className="flex shrink-0 gap-1.5">
             <Button variant="outline" size="sm" onClick={weather.refresh} disabled={loading}>
               <RotateCw className={cn(loading && "animate-spin")} />
-              <span className="hidden sm:inline">Làm mới</span>
+              <span className="sr-only sm:not-sr-only">{t("refresh")}</span>
             </Button>
             <Button
               variant={showSearch ? "secondary" : "outline"}
@@ -202,7 +207,7 @@ export function WeatherPanel({ weather }: { weather: WeatherHook }) {
               aria-expanded={showSearch}
             >
               {searchOpen ? <X /> : <Search />}
-              <span className="hidden sm:inline">Đổi vị trí</span>
+              <span className="sr-only sm:not-sr-only">{t("changeLocation")}</span>
             </Button>
           </div>
         </div>
@@ -222,7 +227,7 @@ export function WeatherPanel({ weather }: { weather: WeatherHook }) {
 
         {weather.status === "error" && weather.error && (
           <p className="rounded-lg bg-destructive/10 px-3 py-2 text-sm text-destructive">
-            {ERROR_TEXT[weather.error]}
+            {t(`errors.${weather.error}`)}
           </p>
         )}
 

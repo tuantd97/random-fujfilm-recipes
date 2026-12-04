@@ -1,9 +1,14 @@
 import { Suspense } from "react";
+import { useTranslations } from "next-intl";
 
 import { RecipeExplorer } from "@/components/recipe-explorer";
 import { findScene, findTag, recipes } from "@/lib/recipes";
 
-async function Explorer({ searchParams }: { searchParams: PageProps<"/">["searchParams"] }) {
+async function Explorer({
+  searchParams,
+}: {
+  searchParams: PageProps<"/[locale]">["searchParams"];
+}) {
   const { r, scene, tag } = await searchParams;
   const initialScene = findScene(typeof scene === "string" ? scene : undefined);
   const initialRecipe = typeof r === "string" ? recipes.find((x) => x.slug === r) : undefined;
@@ -26,14 +31,14 @@ function ExplorerSkeleton() {
   );
 }
 
-export default function Home({ searchParams }: PageProps<"/">) {
+export default function Home({ searchParams }: PageProps<"/[locale]">) {
+  const t = useTranslations("Home");
   return (
     <main className="mx-auto flex w-full max-w-3xl flex-1 flex-col gap-6 px-4 py-6 sm:py-8">
       <div>
-        <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">Hôm nay chụp recipe nào?</h1>
+        <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">{t("title")}</h1>
         <p className="mt-1 text-muted-foreground">
-          Gợi ý 3 trong {recipes.length} Fujifilm film simulation recipes theo thời tiết nơi bạn
-          đang đứng, hoặc bốc ngẫu nhiên.
+          {t("subtitle", { count: recipes.length })}
         </p>
       </div>
 

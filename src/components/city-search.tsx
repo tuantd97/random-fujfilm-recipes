@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { LoaderCircle, LocateFixed, MapPin, Search } from "lucide-react";
+import { useLocale, useTranslations } from "next-intl";
 
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -20,6 +21,8 @@ export function CitySearch({
   onPick: (place: PlaceResult) => void;
   onLocateMe: () => void;
 }) {
+  const t = useTranslations("Weather");
+  const locale = useLocale();
   const [query, setQuery] = useState("");
   const [search, setSearch] = useState<SearchState>({ status: "idle" });
   const trimmed = query.trim();
@@ -30,7 +33,7 @@ export function CitySearch({
     const controller = new AbortController();
     const timer = setTimeout(() => {
       setSearch({ status: "loading" });
-      searchPlaces(trimmed, controller.signal)
+      searchPlaces(trimmed, locale, controller.signal)
         .then((results) => setSearch({ status: "done", results }))
         .catch((err: unknown) => {
           if ((err as Error).name !== "AbortError") setSearch({ status: "error" });
@@ -40,7 +43,7 @@ export function CitySearch({
       clearTimeout(timer);
       controller.abort();
     };
-  }, [trimmed]);
+  }, [trimmed, locale]);
 
   const visible = trimmed.length >= 2 ? search : { status: "idle" as const };
 
@@ -53,28 +56,28 @@ export function CitySearch({
             autoFocus
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="Tìm thành phố, vd. Đà Lạt"
-            aria-label="Tìm thành phố"
+            placeholder={t("searchPlaceholder")}
+            aria-label={t("searchLabel")}
             className="pl-8"
           />
         </div>
         <Button variant="outline" onClick={onLocateMe}>
           <LocateFixed />
-          <span className="hidden sm:inline">Vị trí của tôi</span>
+          <span className="sr-only sm:not-sr-only">{t("myLocation")}</span>
         </Button>
       </div>
 
       {visible.status === "loading" && (
         <p className="flex items-center gap-2 px-1 text-sm text-muted-foreground">
-          <LoaderCircle className="size-4 animate-spin" /> Đang tìm…
+          <LoaderCircle className="size-4 animate-spin" /> {t("searching")}
         </p>
       )}
       {visible.status === "error" && (
-        <p className="px-1 text-sm text-destructive">Không tìm được, thử lại sau nhé.</p>
+        <p className="px-1 text-sm text-destructive">{t("searchError")}</p>
       )}
       {visible.status === "done" &&
         (visible.results.length === 0 ? (
-          <p className="px-1 text-sm text-muted-foreground">Không thấy thành phố nào khớp.</p>
+          <p className="px-1 text-sm text-muted-foreground">{t("searchEmpty")}</p>
         ) : (
           <ul className="divide-y overflow-hidden rounded-lg border">
             {visible.results.map((place) => (

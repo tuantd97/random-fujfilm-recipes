@@ -1,6 +1,7 @@
 "use client";
 
 import { ChevronRight, CloudRain, Droplets, Sun, Sunset } from "lucide-react";
+import { useTranslations } from "next-intl";
 
 import { SkyIcon } from "@/components/weather-panel";
 import {
@@ -14,18 +15,6 @@ import type { Recommendation } from "@/lib/recommend";
 import { cn } from "@/lib/utils";
 
 export const slotElementId = (index: number) => `forecast-slot-${index}`;
-
-function slotRange(slot: ForecastSlot, reference: number) {
-  const range = `${formatSlotTime(slot.start)}–${formatSlotTime(slot.end)}`;
-  return isNextDay(slot.start, reference) ? `${range} · mai` : range;
-}
-
-function formatWait(minutes: number) {
-  const h = Math.floor(minutes / 60);
-  const m = minutes % 60;
-  if (h === 0) return `${m} phút`;
-  return m === 0 ? `${h} giờ` : `${h} giờ ${m} phút`;
-}
 
 function temperatureRange(slot: ForecastSlot) {
   const [min, max] = [Math.round(slot.temperatureMin), Math.round(slot.temperatureMax)];
@@ -45,6 +34,7 @@ function RecipeRow({
   selected: boolean;
   onSelect: () => void;
 }) {
+  const tReasons = useTranslations("Reasons");
   return (
     <button
       type="button"
@@ -66,14 +56,14 @@ function RecipeRow({
       <span className="min-w-0 flex-1">
         <span className="block truncate text-sm font-medium">{recipe.name}</span>
         <span className="block truncate text-xs text-muted-foreground">
-          {reason ?? filmSimulationOf(recipe)}
+          {reason ? tReasons(reason) : filmSimulationOf(recipe)}
         </span>
       </span>
     </button>
   );
 }
 
-/** The "12 giờ tới" tab: every slot of the outlook with its own top picks. */
+/** The forecast tab: every slot of the outlook with its own top picks. */
 export function ForecastOutlook({
   slots,
   recommendations,
@@ -88,7 +78,13 @@ export function ForecastOutlook({
   flashIndex?: number;
   onSelect: (recipe: Recipe) => void;
 }) {
+  const t = useTranslations("Forecast");
+  const tLight = useTranslations("Light");
   const reference = slots[0]?.start ?? 0;
+  const slotRange = (slot: ForecastSlot) => {
+    const range = `${formatSlotTime(slot.start)}–${formatSlotTime(slot.end)}`;
+    return isNextDay(slot.start, reference) ? t("tomorrow", { range }) : range;
+  };
 
   return (
     <ol className="relative flex flex-col gap-5 border-l pl-5">
@@ -115,13 +111,15 @@ export function ForecastOutlook({
               isDay={slot.phase !== "night"}
               className={cn("size-5", slot.phase === "golden" ? "text-amber-500" : "text-muted-foreground")}
             />
-            <span className="font-mono text-sm font-medium">{slotRange(slot, reference)}</span>
+            <span className="font-mono text-sm font-medium">{slotRange(slot)}</span>
             {slot.isNow && (
               <span className="rounded-full bg-primary px-2 py-0.5 text-[11px] font-medium text-primary-foreground">
-                Bây giờ
+                {t("now")}
               </span>
             )}
-            <span className="text-sm text-muted-foreground">{slot.profile.summary}</span>
+            <span className="text-sm text-muted-foreground">
+              {tLight(slot.profile.summary.phase)} · {tLight(slot.profile.summary.sky)}
+            </span>
             <span className="ml-auto flex items-center gap-3 text-xs text-muted-foreground">
               <span>{temperatureRange(slot)}</span>
               {slot.rainChance !== null && slot.rainChance >= 20 && (
@@ -152,18 +150,32 @@ export function ForecastOutlook({
 
 const HIGHLIGHT_ICON = { golden: Sunset, rain: CloudRain, clearing: Sun } as const;
 
-function highlightText(h: ForecastHighlight, slot: ForecastSlot, reference: number) {
-  const when = `${formatSlotTime(slot.start)}${isNextDay(slot.start, reference) ? " mai" : ""}`;
-  switch (h.kind) {
-    case "golden":
-      return h.inMinutes === 0
-        ? `Đang giờ vàng đến ${formatSlotTime(slot.end)}, trời có nắng`
-        : `Còn ${formatWait(h.inMinutes)} nữa là giờ vàng (${when}), trời có nắng`;
-    case "rain":
-      return `Có thể mưa từ ${when}${slot.rainChance ? ` (${slot.rainChance}%)` : ""}`;
-    case "clearing":
-      return `Tạnh mưa khoảng ${when}`;
-  }
+function useHighlightText(reference: number) {
+  const t = useTranslations("Forecast");
+
+  const wait = (minutes: number) => {
+    const h = Math.floor(minutes / 60);
+    const m = minutes % 60;
+    if (h === 0) return t("minutes", { m });
+    return m === 0 ? t("hours", { h }) : t("hoursMinutes", { h, m });
+  };
+
+  return (highlight: ForecastHighlight, slot: ForecastSlot) => {
+    const clock = formatSlotTime(slot.start);
+    const time = isNextDay(slot.start, reference) ? t("timeTomorrow", { time: clock }) : clock;
+    switch (highlight.kind) {
+      case "golden":
+        return highlight.inMinutes === 0
+          ? t("goldenNow", { time: formatSlotTime(slot.end) })
+          : t("goldenSoon", { wait: wait(highlight.inMinutes), time });
+      case "rain":
+        return slot.rainChance
+          ? t("rainChance", { time, chance: slot.rainChance })
+          : t("rain", { time });
+      case "clearing":
+        return t("clearing", { time });
+    }
+  };
 }
 
 /** One-line heads-ups under the weather card; each jumps to its slot. */
@@ -178,11 +190,13 @@ export function ForecastHighlights({
   recommendations: Recommendation[][];
   onOpen: (slotIndex: number) => void;
 }) {
-  if (highlights.length === 0) return null;
+  const t = useTranslations("Forecast");
   const reference = slots[0]?.start ?? 0;
+  const highlightText = useHighlightText(reference);
+  if (highlights.length === 0) return null;
 
   return (
-    <ul className="flex flex-col gap-2" aria-label="Báo trước">
+    <ul className="flex flex-col gap-2" aria-label={t("alerts")}>
       {highlights.map((h) => {
         const slot = slots[h.slotIndex];
         const top = recommendations[h.slotIndex]?.[0]?.recipe;
@@ -205,11 +219,14 @@ export function ForecastHighlights({
                 )}
               />
               <span className="min-w-0 flex-1">
-                <span className="font-medium">{highlightText(h, slot, reference)}</span>
+                <span className="font-medium">{highlightText(h, slot)}</span>
                 {top && (
                   <span className="text-muted-foreground">
                     {" "}
-                    → nên dùng <span className="text-foreground">{top.name}</span>
+                    {t.rich("use", {
+                      recipe: top.name,
+                      b: (chunks) => <span className="text-foreground">{chunks}</span>,
+                    })}
                   </span>
                 )}
               </span>

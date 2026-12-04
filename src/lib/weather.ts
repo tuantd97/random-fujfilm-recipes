@@ -8,6 +8,8 @@ export type Place = {
   /** Display name, e.g. "Hoàn Kiếm, Hà Nội". */
   name: string;
   country?: string;
+  /** Language `name` and `country` are in. */
+  locale?: string;
   /** "gps" = from the browser's location, "search" = picked by the user. */
   source: "gps" | "search";
 };
@@ -158,12 +160,13 @@ export async function fetchWeather(
 export async function reverseGeocode(
   latitude: number,
   longitude: number,
+  locale: string,
   signal?: AbortSignal,
 ): Promise<Pick<Place, "name" | "country">> {
   const params = new URLSearchParams({
     latitude: String(latitude),
     longitude: String(longitude),
-    localityLanguage: "vi",
+    localityLanguage: locale,
   });
   const data = await getJson<{
     city?: string;
@@ -183,8 +186,12 @@ export async function reverseGeocode(
 
 export type PlaceResult = Omit<Place, "source"> & { id: number; region?: string };
 
-export async function searchPlaces(query: string, signal?: AbortSignal): Promise<PlaceResult[]> {
-  const params = new URLSearchParams({ name: query, count: "6", language: "vi", format: "json" });
+export async function searchPlaces(
+  query: string,
+  locale: string,
+  signal?: AbortSignal,
+): Promise<PlaceResult[]> {
+  const params = new URLSearchParams({ name: query, count: "6", language: locale, format: "json" });
   const data = await getJson<{
     results?: {
       id: number;
@@ -223,40 +230,14 @@ export function formatCoords(latitude: number, longitude: number) {
   return `${latitude.toFixed(2)}°, ${longitude.toFixed(2)}°`;
 }
 
-// WMO weather interpretation codes, see https://open-meteo.com/en/docs
-const WEATHER_LABELS: Record<number, string> = {
-  0: "Trời quang",
-  1: "Gần như quang",
-  2: "Có mây rải rác",
-  3: "Nhiều mây, u ám",
-  45: "Sương mù",
-  48: "Sương mù đóng băng",
-  51: "Mưa phùn nhẹ",
-  53: "Mưa phùn",
-  55: "Mưa phùn dày",
-  56: "Mưa phùn băng giá",
-  57: "Mưa phùn băng giá dày",
-  61: "Mưa nhỏ",
-  63: "Mưa vừa",
-  65: "Mưa to",
-  66: "Mưa băng giá",
-  67: "Mưa băng giá to",
-  71: "Tuyết nhẹ",
-  73: "Tuyết vừa",
-  75: "Tuyết dày",
-  77: "Mưa tuyết hạt",
-  80: "Mưa rào nhẹ",
-  81: "Mưa rào",
-  82: "Mưa rào rất to",
-  85: "Tuyết rào nhẹ",
-  86: "Tuyết rào dày",
-  95: "Dông",
-  96: "Dông kèm mưa đá",
-  99: "Dông kèm mưa đá lớn",
-};
+// WMO weather interpretation codes with a `WeatherCodes` message, see https://open-meteo.com/en/docs
+const KNOWN_CODES = new Set([
+  0, 1, 2, 3, 45, 48, 51, 53, 55, 56, 57, 61, 63, 65, 66, 67, 71, 73, 75, 77, 80, 81, 82, 85, 86,
+  95, 96, 99,
+]);
 
-export function weatherLabel(code: number) {
-  return WEATHER_LABELS[code] ?? "Không rõ";
+export function weatherCodeKey(code: number) {
+  return KNOWN_CODES.has(code) ? String(code) : "unknown";
 }
 
 export type Sky = "clear" | "partly" | "overcast" | "fog" | "rain" | "storm" | "snow";

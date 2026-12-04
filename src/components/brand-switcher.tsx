@@ -1,19 +1,23 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import Link from "next/link";
+import { useTranslations } from "next-intl";
 
+import { Link } from "@/i18n/navigation";
 import { brandHref, brands } from "@/lib/brands";
 import { recipes, recipesInScope } from "@/lib/recipes";
 import { cn } from "@/lib/utils";
 
 /** Row of links between the brand pages that carries the current filters along. */
 export function BrandSwitcher({ active, search }: { active?: string; search: string }) {
+  const t = useTranslations("Catalog");
+  const tFilters = useTranslations("Filters");
+  const tBrands = useTranslations("Brands");
   const items = [
-    { slug: undefined, name: "Tất cả", count: recipes.length },
+    { slug: undefined, name: tFilters("all"), count: recipes.length },
     ...brands.map((b) => ({
       slug: b.slug,
-      name: b.name,
+      name: tBrands(`${b.slug}.name`),
       count: recipesInScope({ brand: b.slug }).length,
     })),
   ];
@@ -30,7 +34,7 @@ export function BrandSwitcher({ active, search }: { active?: string; search: str
   return (
     <nav
       ref={navRef}
-      aria-label="Hãng film"
+      aria-label={t("brandNav")}
       className="relative -mx-4 flex gap-1 overflow-x-auto border-b px-4 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:px-0"
     >
       {items.map((item) => {
