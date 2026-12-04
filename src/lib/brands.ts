@@ -28,7 +28,7 @@ export const brands: Brand[] = [
   {
     slug: "other",
     name: "Hãng khác",
-    description: "Các film khác như Agfa, Polaroid.",
+    description: "Các film khác như Agfa, Polaroid, Lucky.",
   },
   {
     slug: "looks",
@@ -53,7 +53,7 @@ const RULES: [brand: string, pattern: RegExp][] = [
   ["kodak", /kodak|tri-x|kodachrome|portra|ektar|ektachrome/i],
   ["fujifilm", /fujifilm|fujicolor|reala|velvia|provia|astia|superia|natura|pro 400h/i],
   ["ilford-harman", /ilford|harman/i],
-  ["other", /agfa|polaroid/i],
+  ["other", /agfa|polaroid|lucky/i],
 ];
 
 export function brandSlugOf(recipe: Pick<Recipe, "slug" | "emulates">) {

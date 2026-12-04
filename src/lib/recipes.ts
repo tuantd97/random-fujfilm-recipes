@@ -1,4 +1,5 @@
 import data from "@/data/recipes.json";
+import customData from "@/data/custom-recipes.json";
 import sceneData from "@/data/scenes.json";
 import tipsData from "@/data/tips.json";
 import { brandSlugOf } from "@/lib/brands";
@@ -18,7 +19,10 @@ export type Recipe = {
   categories: string[];
   settings: RecipeSetting[];
   cameras: string[];
+  /** fujirecipes.io page, or for a custom recipe the review it was based on. */
   sourceUrl: string;
+  /** Hand-made recipe from `custom-recipes.json`, not scraped from fujirecipes.io. */
+  custom?: boolean;
 };
 
 export type Scene = {
@@ -33,7 +37,8 @@ export type RecipeTips = {
   avoid?: string;
 };
 
-export const recipes: Recipe[] = data;
+// Custom recipes live in their own file because `yarn scrape` overwrites recipes.json.
+export const recipes: Recipe[] = [...data, ...customData];
 export const scenes: Scene[] = sceneData;
 
 const tips: Record<string, RecipeTips> = tipsData;
@@ -48,6 +53,11 @@ export function findScene(slug: string | null | undefined) {
 
 export function findRecipe(slug: string) {
   return recipes.find((r) => r.slug === slug);
+}
+
+/** Label for the link to `sourceUrl`. */
+export function sourceLabel(recipe: Pick<Recipe, "custom">) {
+  return recipe.custom ? "Xem review film gốc" : "View on FujiRecipes";
 }
 
 export function filmSimulationOf(recipe: Recipe) {
