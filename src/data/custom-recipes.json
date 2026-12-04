@@ -65,7 +65,7 @@
       { "name": "Sharpness", "value": "−1" },
       { "name": "Noise Reduction", "value": "−4" },
       { "name": "Clarity", "value": "0" },
-      { "name": "Grain Effect", "value": "Strong, Large" },
+      { "name": "Grain Effect", "value": "Strong, Small" },
       { "name": "ISO", "value": "Auto, up to ISO 3200" },
       { "name": "Exposure Comp.", "value": "0 to +1/3" }
     ],
