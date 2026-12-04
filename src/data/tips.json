@@ -868,5 +868,51 @@
       ],
       "avoid": "Không hợp chân dung vì da ra cam rõ. Cần Clarity và Color Chrome FX Blue (X-Trans IV/V). Công thức tự đề xuất từ ảnh mẫu (35mmc, film hết hạn 2008, và một bộ ảnh scan khác) cùng mô tả của Japan Exposures, Ken Rockwell và Photrio; chưa thử trên máy thật."
     }
+  },
+  "yesstar-supreme-200": {
+    "en": {
+      "bestFor": "Sunny outdoors, daytime streets, sunsets and colorful scenes (lanterns, signs).",
+      "tips": [
+        "Reds lean orange and run deep: Color +2 with Color Chrome FX Strong.",
+        "WB Shift Red +1, Blue −2 warms slightly while whites stay clean, not yellow.",
+        "Highlight −1 with +1/3 to +2/3 EV gives the bright, airy look of the samples.",
+        "Greens lean yellow rather than teal."
+      ],
+      "avoid": "Forests and foliage-heavy scenes read pale. Needs Classic Negative and Clarity (X-Trans IV/V). A proposed recipe based on a few small sample photos, not compared directly with film scans; Detail settings follow the repo's Fuji recipes."
+    },
+    "vi": {
+      "bestFor": "Ngoài trời nắng, phố ban ngày, hoàng hôn và cảnh nhiều màu (đèn lồng, biển hiệu).",
+      "tips": [
+        "Đỏ ngả cam và đậm: Color +2 cùng Color Chrome FX Strong.",
+        "WB Shift Red +1, Blue −2 ấm nhẹ mà màu trắng vẫn sạch, không ám vàng.",
+        "Highlight −1 cùng bù sáng +1/3 đến +2/3 EV cho ảnh sáng thoáng như ảnh mẫu.",
+        "Xanh lá ngả vàng chứ không ngả teal."
+      ],
+      "avoid": "Rừng cây, cảnh nhiều lá dễ bị nhạt. Cần Classic Negative và Clarity (X-Trans IV/V). Công thức tự đề xuất từ vài ảnh mẫu nhỏ, chưa đối chiếu trực tiếp với ảnh film; phần Detail theo các công thức Fuji trong repo."
+    }
+  },
+  "yesstar-supreme-400": {
+    "en": {
+      "bestFor": "Sunny streets, clear blue skies, travel, markets, and warm indoor or night light.",
+      "tips": [
+        "Daylight looks slightly cool and cyan; Red −1, Blue +1 gets there.",
+        "Color Chrome FX Blue Strong deepens blue skies.",
+        "Shadow +1 gives teal-leaning greens in shade, like Superia.",
+        "Fixed Daylight WB lets tungsten light go warm orange, as in the night samples.",
+        "Strong, Large grain: keep ISO moderate."
+      ],
+      "avoid": "Overcast skies look flatter and paler. Needs Classic Negative and Clarity (X-Trans IV/V). A proposed recipe based on a few small sample photos, not compared directly with film scans; Detail settings follow the repo's Fuji recipes."
+    },
+    "vi": {
+      "bestFor": "Phố có nắng, trời xanh, du lịch, chợ, và ánh đèn vàng trong nhà hoặc ban đêm.",
+      "tips": [
+        "Ngoài nắng hơi lạnh ngả cyan; Red −1, Blue +1 tạo được cảm giác đó.",
+        "Color Chrome FX Blue Strong làm trời xanh đậm hơn.",
+        "Shadow +1 cho xanh lá ngả teal trong bóng râm, giống Superia.",
+        "WB Daylight cố định để đèn vàng lên cam ấm như ảnh mẫu ban đêm.",
+        "Hạt Strong/Large: nên giữ ISO vừa phải."
+      ],
+      "avoid": "Trời âm u ảnh phẳng và nhạt hơn. Cần Classic Negative và Clarity (X-Trans IV/V). Công thức tự đề xuất từ vài ảnh mẫu nhỏ, chưa đối chiếu trực tiếp với ảnh film; phần Detail theo các công thức Fuji trong repo."
+    }
   }
 }
