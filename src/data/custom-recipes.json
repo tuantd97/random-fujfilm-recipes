@@ -131,7 +131,7 @@
       "travel"
     ],
     "settings": [
-      { "name": "Film Simulation", "value": "Velvia" },
+      { "name": "Film Simulation", "value": "Velvia / Vivid" },
       { "name": "Dynamic Range", "value": "DR400" },
       { "name": "Highlight", "value": "+1" },
       { "name": "Shadow", "value": "+1" },
