@@ -25,7 +25,7 @@ const RULES: [brand: string, pattern: RegExp][] = [
   ["kodak", /kodak|tri-x|kodachrome|portra|ektar|ektachrome/i],
   ["fujifilm", /fujifilm|fujicolor|fujichrome|fortia|reala|velvia|provia|astia|superia|natura|pro 400h/i],
   ["ilford-harman", /ilford|harman/i],
-  ["other", /agfa|polaroid|lucky/i],
+  ["other", /agfa|polaroid|lucky|yes!star/i],
 ];
 
 export function brandSlugOf(recipe: Pick<Recipe, "slug" | "emulates">) {

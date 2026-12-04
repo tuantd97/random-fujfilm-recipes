@@ -139,5 +139,11 @@
   "fujichrome-fortia-sp": {
     "description": "Phỏng theo phim dương bản chỉ bán ở Nhật (2005–2007): màu đậm hơn Velvia 50, đỏ cam rực, trời ngả cyan, tông ấm, tương phản mạnh và vùng sáng dễ cháy.",
     "emulates": "Fujichrome Fortia SP (phim dương bản ISO 50)"
+  },
+  "yesstar-supreme-200": {
+    "description": "Phỏng theo Yes!Star Supreme 200 (film C200 sản xuất lại ở Trung Quốc) qua ảnh mẫu: đỏ đậm ngả cam, trắng sạch không ám vàng kiểu Kodak, tương phản mềm, hạt mịn."
+  },
+  "yesstar-supreme-400": {
+    "description": "Phỏng theo Yes!Star Supreme 400 (nhiều khả năng cùng họ Superia) qua ảnh mẫu: ngoài nắng hơi lạnh ngả cyan, trời xanh đậm, đỏ mạnh, xanh lá ngả teal trong bóng râm, hạt rõ."
   }
 }
