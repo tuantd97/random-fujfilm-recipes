@@ -135,7 +135,7 @@
       { "name": "Dynamic Range", "value": "DR400" },
       { "name": "Highlight", "value": "+1" },
       { "name": "Shadow", "value": "+1" },
-      { "name": "Color", "value": "+3" },
+      { "name": "Color", "value": "+2" },
       { "name": "White Balance", "value": "Daylight (5500K)" },
       { "name": "WB Shift", "value": "Red +1 · Blue −2" },
       { "name": "Color Chrome FX", "value": "Strong" },
