@@ -559,7 +559,7 @@
     "slug": "kodak-portra-400-v2",
     "name": "Kodak Portra 400 v2",
     "emulates": "Kodak Portra 400",
-    "description": "A Classic Negative recipe after 193 Kodak Portra 400 scans: soft, low-contrast highlights, restrained natural colour (less saturated than Fujicolor 200 and Kodak Gold 200 scans), yellow warmth in the mid-tones with slightly green shadows, near-neutral whites, natural skin, olive-teal greens and cyan-leaning skies and water, with fine grain.",
+    "description": "A Classic Negative recipe after 193 Kodak Portra 400 scans, checked against real Classic Negative samples: soft blacks and highlights, restrained natural colour, yellow warmth in the mid-tones with slightly green shadows, near-neutral whites, natural golden skin, olive-teal greens and pale, cyan-leaning skies and water, with fine grain.",
     "scenes": [
       "Portraits",
       "Skin tones",
@@ -588,11 +588,11 @@
       },
       {
         "name": "Shadow",
-        "value": "−1"
+        "value": "−2"
       },
       {
         "name": "Color",
-        "value": "+1"
+        "value": "−1"
       },
       {
         "name": "White Balance",
@@ -600,11 +600,11 @@
       },
       {
         "name": "WB Shift",
-        "value": "Red 0 · Blue −2"
+        "value": "Red −1 · Blue −4"
       },
       {
         "name": "Color Chrome FX",
-        "value": "Weak"
+        "value": "Off"
       },
       {
         "name": "Color Chrome FX Blue",
