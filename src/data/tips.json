@@ -1114,5 +1114,31 @@
       ],
       "avoid": "Cảnh ban ngày với WB 3200K, ảnh sẽ xanh lam rất nặng. Chỉnh theo số đo ảnh scan và mô tả của The Darkroom, chưa thử trên máy thật. Ảnh scan chỉ khoảng 1000 px, quá nhỏ để đánh giá hạt, nên Grain Strong, Large chỉ là điểm khởi đầu. Clarity làm máy lưu ảnh chậm hơn."
     }
+  },
+  "fujicolor-100": {
+    "en": {
+      "bestFor": "Bright daylight: travel, beaches, gardens and flowers, everyday snapshots and outdoor portraits in good light.",
+      "tips": [
+        "Expose +1/3 to +2/3 EV: most sample scans are bright (median L* around 70–80), and the film handles overexposure well while underexposed areas go black.",
+        "Reala Ace: Fujifilm describes it as taming the most saturated colours, which matches a film reviewers call 'bright but not particularly saturated'. Color 0 keeps that restraint.",
+        "Highlight −1 with DR200: Reala Ace has hard highlights, and Fujicolor 100 has a generous highlight roll-off and medium-low contrast.",
+        "WB Shift Blue −1 is a small yellow nudge: neutral highlights measure almost neutral (b* +1.8), midtones and shadows lean yellow (b* +4 to +5) and slightly green (a* about −2).",
+        "Color Chrome FX Weak keeps depth in reds (the strongest colour in the scans, chroma about 41); FX Blue Off because skies in the scans are pale, not deep blue.",
+        "Grain Weak, Small: it is a fine-grain ISO 100 film. The scans are about 1000 px, too small to judge grain, so adjust to taste."
+      ],
+      "avoid": "Low light and indoor tungsten, since the real film is ISO 100 and daylight balanced. Tuned from scan measurements and reviews, not yet tested on a real body. Needs Reala Ace (X-T5 firmware 4.00 or later)."
+    },
+    "vi": {
+      "bestFor": "Trời nắng đẹp: du lịch, biển, vườn và hoa, ảnh đời thường và chân dung ngoài trời khi đủ sáng.",
+      "tips": [
+        "Bù sáng +1/3 đến +2/3 EV: phần lớn ảnh scan mẫu sáng (L* trung vị khoảng 70–80), film chịu dư sáng tốt còn vùng thiếu sáng thì đen hẳn.",
+        "Reala Ace: Fujifilm mô tả giả lập này làm dịu những màu bão hòa nhất, khớp với nhận xét film 'tươi nhưng không quá bão hòa'. Color 0 để giữ sự tiết chế đó.",
+        "Highlight −1 cùng DR200: Reala Ace có vùng sáng cứng, còn Fujicolor 100 chuyển vùng sáng rất mềm và tương phản vừa–thấp.",
+        "WB Shift Blue −1 chỉ đẩy vàng nhẹ: vùng sáng trung tính đo gần trung tính (b* +1,8), trung tông và vùng tối ngả vàng (b* +4 đến +5) và hơi lục (a* khoảng −2).",
+        "Color Chrome FX Weak giữ độ sâu cho màu đỏ (màu mạnh nhất trong ảnh scan, chroma khoảng 41); FX Blue Off vì trời trong ảnh scan nhạt, không xanh đậm.",
+        "Grain Weak, Small: đây là film ISO 100 hạt mịn. Ảnh scan chỉ khoảng 1000 px, quá nhỏ để đánh giá hạt, nên chỉnh theo ý thích."
+      ],
+      "avoid": "Thiếu sáng và đèn sợi đốt trong nhà, vì film thật ISO 100 và cân bằng cho ánh sáng ngày. Chỉnh theo số đo ảnh scan và các bài review, chưa thử trên máy thật. Cần Reala Ace (X-T5 firmware 4.00 trở lên)."
+    }
   }
 }
