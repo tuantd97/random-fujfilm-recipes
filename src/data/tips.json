@@ -962,5 +962,29 @@
       ],
       "avoid": "Ánh sáng hỗn hợp (chủ thể trong bóng râm, nền ngoài nắng; đèn huỳnh quang lẫn ánh sáng cửa sổ) và cảnh tối. Không hợp nếu muốn trời xanh đậm. Cần Classic Negative và Clarity (X-Trans IV/V). Công thức chỉnh theo ảnh scan C400 thật và mô tả trong các bài review, chưa thử trên máy thật."
     }
+  },
+  "fuji-superia-premium-400": {
+    "en": {
+      "bestFor": "Bright overcast or open shade, green landscapes, travel and everyday snaps in daylight; expose on the bright side.",
+      "tips": [
+        "WB Shift Red −1, Blue −2 leans yellow-green, not orange: in the scans whites stay neutral while shadows turn green (shadow G about 12 to 15 points above R and B on every daylight frame). For skin, use Red 0, Blue −1.",
+        "DR400, Highlight −1, Shadow 0 for the soft, low-contrast negative; +1/3 to +2/3 EV gives the bright look reviewers mention. Blown white skies in the Hawaii scans come from the scan, so don't chase them.",
+        "Color +1 with Color Chrome FX Weak: greens and yellow-greens are fresh but not neon, reds and oranges moderate. FX Blue Off, since skies are pale cyan (low saturation in every sample).",
+        "Grain Weak, Small: Fujifilm rates the film RMS 4, fine for ISO 400. The uploaded scans are too small to judge grain.",
+        "Classic Negative already gives the cyan skies and cool shadows of a Fuji negative; this recipe pushes them toward green rather than the cool, magenta-shadowed Superia X-Tra 400 recipe."
+      ],
+      "avoid": "Night and mixed artificial light (the film loses its daylight balance there) and scenes where you want deep blue skies or warm orange tones. Needs Classic Negative and Clarity (X-Trans IV/V). Tuned from measured film scans and reviews, not tested on a real body."
+    },
+    "vi": {
+      "bestFor": "Trời âm u sáng hoặc bóng râm, phong cảnh cây cỏ, du lịch và ảnh đời thường ban ngày; nên chụp dư sáng nhẹ.",
+      "tips": [
+        "WB Shift Red −1, Blue −2 ngả vàng-xanh lá, không ngả cam: trong ảnh scan màu trắng trung tính còn bóng tối ngả xanh lá (kênh G cao hơn R và B khoảng 12 đến 15 điểm ở mọi ảnh ban ngày). Chụp người thì dùng Red 0, Blue −1.",
+        "DR400, Highlight −1, Shadow 0 cho tương phản thấp, mềm như film negative; bù +1/3 đến +2/3 EV cho vẻ sáng mà các review nhắc tới. Trời trắng cháy trong các ảnh Hawaii là do khâu scan, không cần bắt chước.",
+        "Color +1 với Color Chrome FX Weak: xanh lá và vàng-xanh tươi nhưng không gắt, đỏ và cam vừa phải. Tắt FX Blue vì trời chỉ là cyan nhạt (độ bão hoà thấp ở mọi ảnh mẫu).",
+        "Grain Weak, Small: Fujifilm ghi độ hạt RMS 4, mịn so với ISO 400. Ảnh gửi lên quá nhỏ để đánh giá hạt.",
+        "Classic Negative sẵn có trời cyan và bóng tối lạnh của film Fuji; công thức này đẩy chúng về phía xanh lá, khác với công thức Superia X-Tra 400 (lạnh, bóng tối ánh tím)."
+      ],
+      "avoid": "Ban đêm và ánh đèn hỗn hợp, hoặc khi muốn trời xanh đậm hay tông cam ấm. Cần Classic Negative và Clarity (X-Trans IV/V). Công thức chỉnh theo số đo ảnh scan film thật và các bài review, chưa thử trên máy thật."
+    }
   }
 }
