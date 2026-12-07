@@ -1062,5 +1062,31 @@
       ],
       "avoid": "Trời âm u hoặc trong nhà dễ cho màu xám. Chỉnh theo số đo ảnh scan và mô tả film của The Darkroom, chưa thử trên máy thật."
     }
+  },
+  "cinestill-50d-v2": {
+    "en": {
+      "bestFor": "Bright sunny days: beaches, coast, travel and street in good light, outdoor portraits in open shade.",
+      "tips": [
+        "Expose +1/3 to +2/3 EV: The Darkroom recommends erring on overexposure with 50D, and the film's latitude keeps highlights soft.",
+        "Reala Ace instead of Eterna: across 56 scans median chroma is about 11 with oranges near 35, richer than an Eterna look (The Darkroom rates saturation 5/5), while whites stay clean.",
+        "WB Shift Red +1, Blue −1 is only a light warm nudge: neutral highlights measure almost neutral (a* −2.8, b* −1.2), midtones slightly yellow (b* +4.7), shadows warmer (b* +8.8).",
+        "Color Chrome FX Blue Off: skies in the scans are soft and pastel (median chroma about 17), not deep blue.",
+        "Grain Off, Sharpness 0: The Darkroom calls 50D incredibly fine-grained and reviewers say it is very sharp. Try Grain Weak, Small if you want a hint of film.",
+        "Halation (red glow around bright highlights) can't be made in camera; a light diffusion filter gets closer."
+      ],
+      "avoid": "Low light and indoor tungsten, since the real film is ISO 50 and daylight balanced. Tuned from scan measurements and The Darkroom's description, not yet tested on a real body. Needs Reala Ace (X-T5 firmware 4.00 or later)."
+    },
+    "vi": {
+      "bestFor": "Ngày nắng đẹp: biển, bờ biển, du lịch và phố khi đủ sáng, chân dung ngoài trời trong bóng râm.",
+      "tips": [
+        "Bù sáng +1/3 đến +2/3 EV: The Darkroom khuyên nên chụp dư sáng với 50D, và độ latitude rộng giữ vùng sáng mềm.",
+        "Dùng Reala Ace thay vì Eterna: trên 56 ảnh scan, độ bão hòa (chroma) trung vị khoảng 11, màu cam khoảng 35, đậm hơn kiểu Eterna (The Darkroom chấm độ bão hòa 5/5) mà trắng vẫn sạch.",
+        "WB Shift Red +1, Blue −1 chỉ ấm nhẹ: vùng sáng trung tính đo gần trung tính (a* −2,8, b* −1,2), trung tông hơi vàng (b* +4,7), vùng tối ấm hơn (b* +8,8).",
+        "Color Chrome FX Blue Off: trời trong ảnh scan dịu và pastel (chroma trung vị khoảng 17), không xanh đậm.",
+        "Grain Off, Sharpness 0: The Darkroom gọi 50D là cực mịn hạt, người dùng nói rất nét. Muốn chút cảm giác film thì thử Grain Weak, Small.",
+        "Halation (quầng đỏ quanh điểm sáng mạnh) không tạo được trong máy; một kính diffusion nhẹ sẽ gần hơn."
+      ],
+      "avoid": "Thiếu sáng và đèn sợi đốt trong nhà, vì film thật ISO 50 và cân bằng cho ánh sáng ngày. Chỉnh theo số đo ảnh scan và mô tả của The Darkroom, chưa thử trên máy thật. Cần Reala Ace (X-T5 firmware 4.00 trở lên)."
+    }
   }
 }
