@@ -1171,10 +1171,10 @@
       "tips": [
         "Expose +1/3 to +2/3 EV: the scans are bright (median 144/255) and Gold handles overexposure much better than underexposure. Classic Negative also tends to render a little dark.",
         "Classic Negative: its cyan-green shadows and magenta highlights show up in about a third of the scans (62 of 177 frames with green-leaning shadows, 46 with magenta-leaning highlights), and it keeps oranges and reds strong while skies stay pale. Classic Chrome was ruled out because it mutes the reds that are Gold's strongest colour.",
-        "Color +3: Classic Negative is the most muted negative simulation (about −4 against Provia), while Gold's reds (chroma about 37), oranges (31) and yellows (30) are rich and skies are pale (13).",
+        "Color +1: Fujifilm's own Classic Negative samples already show oranges (chroma about 44) and skies (about 25) stronger than Gold's (31 and 13), with greens a little weaker (25 vs 29.5), so only a small boost is needed for Gold's rich reds and yellows.",
         "Highlight −2 with DR200: Classic Negative has very hard highlights, but most scans roll off (99th percentile about 240/255, only 13 of 177 frames clip more than 5%), so DR400 isn't needed.",
-        "Shadow −1: Classic Negative adds shadow contrast, and Gold's blacks are slightly lifted (5th percentile about 27/255).",
-        "WB Shift Red +1 · Blue −4: neutrals lean yellow (b* about +6 to +7 in shadows and mids). Blue −4 brings that gold and offsets Classic Negative's cyan shadows; Red +1 counters its green shift without pushing the highlights pink.",
+        "Shadow −2: Classic Negative crushes blacks in Fujifilm's daylight samples (5th percentile about 7/255), while Gold's blacks are lifted (about 27/255).",
+        "WB Shift Red 0 · Blue −4: Gold's neutrals lean yellow (b* about +6 to +7 in shadows and mids, +2 in highlights), while Classic Negative's highlights in Fujifilm's daylight samples are slightly magenta and cool (a* about +2.5, b* about −2). Blue −4 adds the gold and warms those highlights; Red stays 0 because adding red would make the magenta highlights pinker.",
         "Daylight WB, like the daylight-balanced film: warmth varies a lot between scans (53 of 177 frames strongly yellow, 43 near-neutral or cool), so colour follows the light. Switch to Auto in overcast or shade if it looks too blue.",
         "Color Chrome FX Weak deepens oranges and reds; FX Blue Off keeps skies pale as in the scans.",
         "Grain Strong, Small for the noticeable 35mm grain; drop to Weak for the finer 120 look."
@@ -1186,10 +1186,10 @@
       "tips": [
         "Bù sáng +1/3 đến +2/3 EV: ảnh scan khá sáng (trung vị 144/255) và Gold chịu dư sáng tốt hơn nhiều so với thiếu sáng. Classic Negative cũng hay cho ảnh hơi tối.",
         "Classic Negative: vùng tối ngả xanh lơ–lục và vùng sáng ngả hồng của giả lập này xuất hiện ở khoảng 1/3 số ảnh scan (62/177 ảnh vùng tối ngả lục, 46 ảnh vùng sáng ngả hồng), và nó giữ cam, đỏ đậm trong khi trời nhạt. Không chọn Classic Chrome vì giả lập đó nén màu đỏ, vốn là màu mạnh nhất của Gold.",
-        "Color +3: Classic Negative là giả lập âm bản nhạt màu nhất (khoảng −4 so với Provia), trong khi đỏ (chroma khoảng 37), cam (31) và vàng (30) của Gold khá đậm còn trời nhạt (13).",
+        "Color +1: ảnh mẫu Classic Negative của Fujifilm đã có cam (chroma khoảng 44) và trời (khoảng 25) đậm hơn Gold (31 và 13), lá cây hơi nhạt hơn (25 so với 29,5), nên chỉ cần tăng nhẹ để có đỏ và vàng đậm của Gold.",
         "Highlight −2 cùng DR200: Classic Negative có vùng sáng rất cứng, nhưng phần lớn ảnh scan chuyển mềm (phân vị 99 khoảng 240/255, chỉ 13/177 ảnh cháy quá 5%) nên không cần DR400.",
-        "Shadow −1: Classic Negative tăng tương phản vùng tối, còn vùng đen của Gold hơi nâng (phân vị 5 khoảng 27/255).",
-        "WB Shift Red +1 · Blue −4: vùng trung tính ngả vàng (b* khoảng +6 đến +7 ở vùng tối và trung tông). Blue −4 tạo sắc vàng óng và bù vùng tối ngả xanh lơ của Classic Negative; Red +1 bù độ ngả lục mà không làm vùng sáng hồng thêm.",
+        "Shadow −2: trong ảnh mẫu ban ngày của Fujifilm, Classic Negative dìm vùng đen rất sâu (phân vị 5 khoảng 7/255), còn vùng đen của Gold được nâng (khoảng 27/255).",
+        "WB Shift Red 0 · Blue −4: vùng trung tính của Gold ngả vàng (b* khoảng +6 đến +7 ở vùng tối và trung tông, +2 ở vùng sáng), còn vùng sáng của Classic Negative trong ảnh mẫu ban ngày của Fujifilm hơi hồng và lạnh (a* khoảng +2,5, b* khoảng −2). Blue −4 tạo sắc vàng và làm ấm vùng sáng; Red để 0 vì thêm đỏ sẽ làm vùng sáng hồng hơn.",
         "WB Daylight giống film cân bằng ánh sáng ngày: độ ấm thay đổi nhiều giữa các ảnh scan (53/177 ảnh ngả vàng mạnh, 43 ảnh gần trung tính hoặc hơi lạnh), nghĩa là màu đi theo nguồn sáng. Chuyển sang Auto khi trời âm u hoặc trong bóng râm nếu thấy ảnh quá xanh.",
         "Color Chrome FX Weak làm cam và đỏ sâu hơn; FX Blue Off để trời nhạt như ảnh scan.",
         "Grain Strong, Small cho hạt film 35mm rõ; giảm xuống Weak nếu muốn chất mịn của bản 120."
