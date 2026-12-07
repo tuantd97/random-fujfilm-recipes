@@ -1012,5 +1012,31 @@
       ],
       "avoid": "Không tái tạo được quầng đỏ (halation) quanh nguồn sáng mạnh. Cần Nostalgic Negative (X-Trans V và X-T50/X-M5/X-S20). Chỉnh theo số đo ảnh scan film thật, chưa thử trên máy thật."
     }
+  },
+  "kodak-portra-160-v2": {
+    "en": {
+      "bestFor": "Daylight portraits, travel and everyday scenes in good light; expose slightly bright.",
+      "tips": [
+        "WB Shift Red +1, Blue −3: in the sample scans midtones lean warm and slightly yellow-olive rather than red, and highlights stay near neutral.",
+        "Color +1: median saturation across 86 scans is moderate (about 0.32 on a 0–1 scale), so colors are present but not rich; Pro Neg Std stays soft and neutral.",
+        "Shadow 0, Highlight −1 with DR200: shadows go fairly deep in harsh sun while highlights roll off softly. Use DR400 in very harsh light.",
+        "Color Chrome FX Weak and FX Blue Weak: skies lean cyan and foliage slightly olive.",
+        "Expose +1/3 to +2/3 EV: The Darkroom notes Portra 160 handles overexposure well and keeps highlight detail.",
+        "Grain Weak, Small: The Darkroom lists grain at the fine end. The scans were too small and compressed to measure grain."
+      ],
+      "avoid": "Heavy cross-processed or toy-camera looks with strong blue/cyan casts. Tuned from scan measurements and a film description, not yet tested on a real body."
+    },
+    "vi": {
+      "bestFor": "Chân dung ngày nắng, du lịch và cảnh đời thường khi đủ sáng; nên chụp dư sáng nhẹ.",
+      "tips": [
+        "WB Shift Red +1, Blue −3: trong ảnh scan, trung tông ngả ấm và hơi vàng ô-liu chứ không ngả đỏ, vùng sáng gần trung tính.",
+        "Color +1: độ bão hòa trung vị của 86 ảnh scan ở mức vừa (khoảng 0,32 trên thang 0–1), màu có nhưng không đậm; Pro Neg Std giữ tông mềm và trung tính.",
+        "Shadow 0, Highlight −1 với DR200: vùng tối khá sâu dưới nắng gắt còn vùng sáng chuyển mềm. Nắng rất gắt thì dùng DR400.",
+        "Color Chrome FX Weak và FX Blue Weak: trời ngả cyan, cây cối hơi ô-liu.",
+        "Bù +1/3 đến +2/3 EV: The Darkroom ghi Portra 160 chịu dư sáng tốt và giữ chi tiết vùng sáng.",
+        "Grain Weak, Small: The Darkroom xếp hạt ở mức mịn. Ảnh scan quá nhỏ và bị nén nên không đo được hạt."
+      ],
+      "avoid": "Các kiểu cross-process hoặc máy toy camera có sắc xanh/cyan gắt. Chỉnh theo số đo ảnh scan và mô tả film, chưa thử trên máy thật."
+    }
   }
 }
