@@ -1140,5 +1140,29 @@
       ],
       "avoid": "Thiếu sáng và đèn sợi đốt trong nhà, vì film thật ISO 100 và cân bằng cho ánh sáng ngày. Chỉnh theo số đo ảnh scan và các bài review, chưa thử trên máy thật. Cần Reala Ace (X-T5 firmware 4.00 trở lên)."
     }
+  },
+  "fujicolor-200-v2": {
+    "en": {
+      "bestFor": "Sunny or bright days outdoors: travel, beaches, streets, autumn leaves and everyday snapshots.",
+      "tips": [
+        "Classic Negative because the scans' shadows lean green (a* about −2.8) and its hard, colour-shifted tone gives the casual consumer-film feel; Shadow −1 and Highlight −1 soften its hard curve, since the scans keep detail in shadows and roll off bright skies gently.",
+        "WB Shift Blue −2 adds the yellow warmth measured in the scans' neutral mid-tones (b* about +4, olive in the shadows). Red stays at 0 so Classic Negative's slight magenta in the highlights balances them to near neutral, as in the scans (a* about 0, b* about +1.7).",
+        "Color +2 and Color Chrome FX Weak: reds and oranges are the richest colours (red chroma about 40), and warm hues make up about 60% of all saturated pixels.",
+        "Color Chrome FX Blue Off: blue skies are pale and low in saturation (chroma about 21, half of the reds).",
+        "DR200 with Highlight −1 and 0 to +1/3 EV: the scans' highlights roll off before pure white (99th-percentile brightness about 241 of 255; in the median frame only 0.15% of pixels are near white), so DR200 protects enough, and ISO 250+ stays close to the film's ISO 200 with less noise than DR400 at ISO 500+. Mid-tones sit at normal brightness (median L* about 53), so more exposure compensation isn't needed. Use DR400 for harsh midday sun with bright skies."
+      ],
+      "avoid": "Dim indoor light and tungsten bulbs, which turn very yellow-orange. Tuned from scan measurements, not yet tested on a real body. The scans mix the old Fuji-made C200 and the post-2022 version, and are small, so Grain Weak, Small is a starting point."
+    },
+    "vi": {
+      "bestFor": "Ngoài trời nắng hoặc trời sáng: du lịch, biển, đường phố, lá mùa thu và ảnh đời thường.",
+      "tips": [
+        "Dùng Classic Negative vì vùng tối trong ảnh scan ngả lục (a* khoảng −2,8) và giả lập này cho cảm giác film phổ thông, lo-fi. Shadow −1 và Highlight −1 làm mềm đường tông cứng của nó, vì ảnh scan vẫn giữ chi tiết vùng tối và trời sáng chuyển mềm.",
+        "WB Shift Blue −2 tạo độ ấm ngả vàng đo được ở trung tông trung tính (b* khoảng +4, vùng tối ngả ô liu). Red giữ 0 để sắc hồng nhẹ ở vùng sáng của Classic Negative cân lại thành gần trung tính như ảnh scan (a* khoảng 0, b* khoảng +1,7).",
+        "Color +2 và Color Chrome FX Weak: đỏ và cam là màu đậm nhất (chroma đỏ khoảng 40), các sắc ấm chiếm khoảng 60% điểm ảnh đậm màu.",
+        "Color Chrome FX Blue Off: trời xanh nhạt, ít bão hoà (chroma khoảng 21, bằng một nửa màu đỏ).",
+        "DR200 cùng Highlight −1 và bù sáng 0 đến +1/3 EV: vùng sáng trong ảnh scan chuyển mềm trước khi chạm trắng tinh (độ sáng phân vị 99 khoảng 241/255; ở ảnh trung vị chỉ 0,15% điểm ảnh gần trắng), nên DR200 đủ giữ chi tiết, và ISO 250 trở lên gần với ISO 200 của film, ít nhiễu hơn DR400 (cần ISO 500+). Trung tông ở mức sáng bình thường (L* trung vị khoảng 53) nên không cần bù sáng nhiều. Trời nắng gắt buổi trưa với trời sáng thì chuyển sang DR400."
+      ],
+      "avoid": "Trong nhà thiếu sáng và đèn sợi đốt, ảnh sẽ vàng cam rất nặng. Chỉnh theo số đo ảnh scan, chưa thử trên máy thật. Ảnh scan lẫn cả bản C200 cũ do Fuji sản xuất và bản sau 2022, lại nhỏ, nên Grain Weak, Small chỉ là điểm khởi đầu."
+    }
   }
 }
