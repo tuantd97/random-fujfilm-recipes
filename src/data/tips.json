@@ -914,5 +914,27 @@
       ],
       "avoid": "Trời âm u ảnh phẳng và nhạt hơn. Cần Classic Negative và Clarity (X-Trans IV/V). Công thức tự đề xuất từ vài ảnh mẫu nhỏ, chưa đối chiếu trực tiếp với ảnh film; phần Detail theo các công thức Fuji trong repo."
     }
+  },
+  "agfa-scala-200x": {
+    "en": {
+      "bestFor": "Sunlit streets, architecture and landscapes with real shadows; also soft-light portraits.",
+      "tips": [
+        "Plain Acros with Shadow +1 and Highlight +1 gives the sample look: deep blacks and bright, often clipped skies in sun, with a neutral silver tone and no tint.",
+        "DR200 keeps the smooth skin gradation of the soft-light portraits; contrast comes from the light, so harsh sun gives the punchy frames on its own.",
+        "Grain Weak, Small with Sharpness +1 and Clarity +1: grain is barely visible in the samples while texture (skin, stone, leaves) stays crisp.",
+        "Expose 0 to −1/3 to protect highlights; Scala users report it handles overexposure badly."
+      ],
+      "avoid": "Flat overcast scenes stay grey and soft, as on the film; for punchier grey days use the Acros Street recipe. Needs Clarity (X-Trans IV/V). Proposed from real Scala 200x samples and Agfa's data sheet, not tested on a real body."
+    },
+    "vi": {
+      "bestFor": "Phố, kiến trúc và phong cảnh có nắng và bóng đổ rõ; cả chân dung ở ánh sáng dịu.",
+      "tips": [
+        "Acros thường, Shadow +1 và Highlight +1 cho đúng ảnh mẫu: ngoài nắng đen sâu, trời sáng và hay cháy, tông bạc trung tính, không ám màu.",
+        "DR200 giữ chuyển tông da mượt như các ảnh chân dung ánh sáng dịu; tương phản đến từ ánh sáng, nắng gắt tự cho ảnh gắt.",
+        "Grain Weak, Small cùng Sharpness +1 và Clarity +1: hạt gần như không thấy trong ảnh mẫu nhưng kết cấu da, đá, lá vẫn sắc.",
+        "Bù sáng 0 đến −1/3 để giữ vùng sáng; người dùng Scala nói film chịu dư sáng kém."
+      ],
+      "avoid": "Trời âm u phẳng thì ảnh vẫn xám và mềm, giống film; muốn ngày âm u gắt hơn thì dùng công thức Acros Street. Cần Clarity (X-Trans IV/V). Công thức tự đề xuất từ ảnh mẫu Scala 200x thật và tài liệu kỹ thuật của Agfa, chưa thử trên máy thật."
+    }
   }
 }
