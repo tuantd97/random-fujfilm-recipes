@@ -344,8 +344,8 @@
     "custom": true
   },
   {
-    "slug": "cinestill-400d-nostalgic",
-    "name": "CineStill 400D Nostalgic",
+    "slug": "cinestill-400d-v2",
+    "name": "CineStill 400D v2",
     "emulates": "CineStill 400D",
     "description": "A Nostalgic Negative recipe after CineStill 400D, tuned on 50 Darkroom scans: creamy yellow whites rather than orange, warm brown shadows, rich oranges and wood, yellow-leaning greens, soft cyan-blue skies, deeper blacks and more contrast than an Eterna take, visible grain.",
     "scenes": ["Daylight", "Golden hour", "Warm tones", "Street"],
