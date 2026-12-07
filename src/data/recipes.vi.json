@@ -163,5 +163,8 @@
   },
   "kodak-pro-image-100-v2": {
     "description": "Classic Chrome phỏng theo Kodak Pro Image 100, chỉnh theo ảnh scan từ The Darkroom: màu tự nhiên bão hòa vừa phải, hơi mát hơn Portra 160, vùng sáng gần trung tính, trung tông ấm, đỏ nổi, trời hơi ngả cyan, tương phản trung bình."
+  },
+  "cinestill-50d-v2": {
+    "description": "Reala Ace phỏng theo 56 ảnh scan CineStill 50D của The Darkroom: trắng sạch gần trung tính, trung tông hơi ấm, vùng tối nâu ấm, màu đậm mà tự nhiên, trời xanh nhạt kiểu pastel, lá cây ngả vàng, tương phản vừa, vùng sáng chuyển mềm và gần như không hạt."
   }
 }
