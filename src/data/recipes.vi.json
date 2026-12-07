@@ -154,5 +154,8 @@
   },
   "fuji-superia-premium-400": {
     "description": "Phỏng theo Superia Premium 400, film màu ISO 400 Fujifilm bán ở Nhật, chỉnh theo ảnh scan thật: trắng trung tính, bóng tối ngả xanh lá, xanh lá tươi ngả vàng kiểu bạc hà, trời cyan nhạt, màu vừa phải, sáng và mềm, hạt mịn."
+  },
+  "cinestill-400d-nostalgic": {
+    "description": "Nostalgic Negative phỏng theo CineStill 400D, chỉnh theo 50 ảnh scan Darkroom: trắng ngả vàng kem chứ không ngả cam, vùng tối nâu ấm, cam và gỗ đậm, xanh lá ngả vàng, trời xanh cyan nhạt, đen sâu và tương phản hơn bản Eterna, hạt rõ."
   }
 }
