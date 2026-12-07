@@ -160,5 +160,8 @@
   },
   "kodak-portra-160-v2": {
     "description": "Pro Neg Std phỏng theo Kodak Portra 160, chỉnh theo ảnh scan thật từ The Darkroom: màu vừa phải, da ấm tự nhiên, trung tông hơi ngả vàng ô-liu, trời cyan, tương phản trung bình với vùng sáng chuyển mềm, hạt mịn."
+  },
+  "kodak-pro-image-100-v2": {
+    "description": "Classic Chrome phỏng theo Kodak Pro Image 100, chỉnh theo ảnh scan từ The Darkroom: màu tự nhiên bão hòa vừa phải, hơi mát hơn Portra 160, vùng sáng gần trung tính, trung tông ấm, đỏ nổi, trời hơi ngả cyan, tương phản trung bình."
   }
 }
