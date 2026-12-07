@@ -175,5 +175,8 @@
   },
   "fujicolor-200-v2": {
     "description": "Classic Negative phỏng theo 133 ảnh scan Fujicolor 200: ảnh sáng và thoáng, trung tông hơi ấm ngả vàng, vùng tối ngả xanh ô liu, trắng gần trung tính, đỏ và cam đậm, lá cây ngả vàng, trời xanh nhạt ít bão hoà, hạt mịn."
+  },
+  "kodak-colorplus-200-v2": {
+    "description": "Reala Ace phỏng theo 96 ảnh scan Kodak ColorPlus 200: ảnh nắng tươi, tương phản hơi cao, ấm nhẹ ngả vàng với chút ngả lục ở vùng trung tính và vùng tối, cam và đỏ đậm, trời xanh trong, hạt film phổ thông thấy rõ."
   }
 }
