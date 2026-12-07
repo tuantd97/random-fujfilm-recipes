@@ -148,5 +148,8 @@
   },
   "agfa-scala-200x": {
     "description": "Phỏng theo Agfa Scala 200x, film dương bản đen trắng đã ngừng sản xuất: ngoài nắng đen sâu, trắng sáng cháy như slide; ánh sáng dịu thì chuyển xám mượt cho chân dung; chi tiết sắc, hạt gần như không thấy."
+  },
+  "lucky-color-400": {
+    "description": "Phỏng theo Lucky C400, film màu mới của China Lucky: trung tông vàng ấm, đỏ cam đậm, xanh lá tươi ngả vàng, trắng gần trung tính, bóng tối đặc nhưng vùng sáng vẫn chuyển mượt, trời nhạt, hạt mịn nhưng thấy rõ."
   }
 }

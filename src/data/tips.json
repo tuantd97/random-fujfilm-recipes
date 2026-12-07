@@ -936,5 +936,29 @@
       ],
       "avoid": "Trời âm u phẳng thì ảnh vẫn xám và mềm, giống film; muốn ngày âm u gắt hơn thì dùng công thức Acros Street. Cần Clarity (X-Trans IV/V). Công thức tự đề xuất từ ảnh mẫu Scala 200x thật và tài liệu kỹ thuật của Agfa, chưa thử trên máy thật."
     }
+  },
+  "lucky-color-400": {
+    "en": {
+      "bestFor": "Low, warm sun and golden hour (streets, brick, portraits), and green landscapes on overcast days; simple, even light.",
+      "tips": [
+        "WB Shift Red +2, Blue −2 gives the golden-amber midtones of the samples while whites (shirts, overcast skies) stay close to neutral; for a cleaner look drop to Red +1, Blue −1.",
+        "Shadow +2 for the deep, dense shadows; Highlight 0 with DR200 because highlights in the samples roll off softly instead of clipping.",
+        "Color +2 with Color Chrome FX Strong for the deep orange-reds (beards, brick, trams) and bright yellow-greens; FX Blue only Weak, since skies stay pale rather than deep blue.",
+        "Grain Strong, Small and Sharpness −1: fine but clearly visible grain in skies and flat areas, slightly soft detail.",
+        "Do not underexpose: reviewers say the film handles underexposure badly and its shadows go muddy."
+      ],
+      "avoid": "Mixed light (subject in shade against a sunny background, fluorescent plus window light) and dark scenes. Not a deep-blue-sky recipe. Needs Classic Negative and Clarity (X-Trans IV/V). Tuned from real C400 sample scans and review descriptions, not tested on a real body."
+    },
+    "vi": {
+      "bestFor": "Nắng thấp, ấm và giờ vàng (phố, tường gạch, chân dung), phong cảnh cây cỏ khi trời âm u; ánh sáng đơn giản, đều.",
+      "tips": [
+        "WB Shift Red +2, Blue −2 cho trung tông vàng hổ phách như ảnh mẫu, trong khi màu trắng (áo, trời âm u) vẫn gần trung tính; muốn sạch hơn thì hạ về Red +1, Blue −1.",
+        "Shadow +2 cho bóng tối sâu và đặc; Highlight 0 với DR200 vì vùng sáng trong ảnh mẫu chuyển mượt chứ không bị cháy.",
+        "Color +2 với Color Chrome FX Strong để đỏ cam đậm (râu, tường gạch, tàu điện) và xanh lá tươi ngả vàng; FX Blue chỉ Weak vì trời trong ảnh mẫu nhạt chứ không xanh đậm.",
+        "Grain Strong, Small và Sharpness −1: hạt mịn nhưng thấy rõ trên nền trời và mảng phẳng, chi tiết hơi mềm.",
+        "Đừng chụp thiếu sáng: theo các bài review, film chịu thiếu sáng kém, vùng tối dễ đục màu."
+      ],
+      "avoid": "Ánh sáng hỗn hợp (chủ thể trong bóng râm, nền ngoài nắng; đèn huỳnh quang lẫn ánh sáng cửa sổ) và cảnh tối. Không hợp nếu muốn trời xanh đậm. Cần Classic Negative và Clarity (X-Trans IV/V). Công thức chỉnh theo ảnh scan C400 thật và mô tả trong các bài review, chưa thử trên máy thật."
+    }
   }
 }
