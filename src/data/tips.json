@@ -986,5 +986,31 @@
       ],
       "avoid": "Ban đêm và ánh đèn hỗn hợp, hoặc khi muốn trời xanh đậm hay tông cam ấm. Cần Classic Negative và Clarity (X-Trans IV/V). Công thức chỉnh theo số đo ảnh scan film thật và các bài review, chưa thử trên máy thật."
     }
+  },
+  "cinestill-400d-nostalgic": {
+    "en": {
+      "bestFor": "Sunny days, golden hour and open shade: streets, wood, brick and skin; expose on the bright side.",
+      "tips": [
+        "WB Shift Red 0, Blue −3 on top of Nostalgic Negative: in 50 Darkroom scans neutral greys sit yellow (b* about +4 to +6) and slightly green (a* −2 to −4), not orange, while shadows go warm brown. Nostalgic Negative already adds amber, so Red stays at 0.",
+        "Shadow 0 instead of the usual −1: the scans have deeper blacks and more contrast than X-T5 frames shot on the Eterna recipe (5th-percentile L* about 9 vs 15, tonal spread about 25 vs 21).",
+        "DR400 with Highlight −1: highlights roll off softly; only about 0.35% of pixels clip in the scans.",
+        "Color +1 with Color Chrome FX Weak: oranges and wood are rich, greens lean yellow, blues are soft and cyan-leaning, so FX Blue stays Off.",
+        "Grain Strong, Small: The Darkroom calls the grain relatively noticeable. The uploaded scans are too small to measure grain, so this follows the text.",
+        "Expose +1/3 to +2/3 EV: The Darkroom advises erring toward overexposure and metering for the shadows."
+      ],
+      "avoid": "It can't reproduce the red halation around bright lights. Needs Nostalgic Negative (X-Trans V and X-T50/X-M5/X-S20). Tuned from measured film scans, not yet tested on a real body."
+    },
+    "vi": {
+      "bestFor": "Ngày nắng, giờ vàng và bóng râm: phố, gỗ, gạch và da người; nên chụp dư sáng nhẹ.",
+      "tips": [
+        "WB Shift Red 0, Blue −3 trên nền Nostalgic Negative: trong 50 ảnh scan Darkroom, màu xám trung tính ngả vàng (b* khoảng +4 đến +6) và hơi xanh lá (a* −2 đến −4), không ngả cam, còn vùng tối ngả nâu ấm. Nostalgic Negative vốn đã thêm tông hổ phách nên giữ Red 0.",
+        "Shadow 0 thay vì −1: ảnh scan có vùng đen sâu hơn và tương phản hơn ảnh X-T5 chụp bằng công thức Eterna (L* ở phân vị 5 khoảng 9 so với 15, độ trải tông khoảng 25 so với 21).",
+        "DR400 với Highlight −1: vùng sáng chuyển mềm, chỉ khoảng 0,35% điểm ảnh bị cháy trong ảnh scan.",
+        "Color +1 với Color Chrome FX Weak: cam và gỗ đậm, xanh lá ngả vàng, xanh dương nhạt và ngả cyan nên tắt FX Blue.",
+        "Grain Strong, Small: The Darkroom mô tả hạt khá rõ. Ảnh gửi lên quá nhỏ để đo hạt nên phần này theo mô tả.",
+        "Bù +1/3 đến +2/3 EV: The Darkroom khuyên nên phơi dư, đo sáng theo vùng tối."
+      ],
+      "avoid": "Không tái tạo được quầng đỏ (halation) quanh nguồn sáng mạnh. Cần Nostalgic Negative (X-Trans V và X-T50/X-M5/X-S20). Chỉnh theo số đo ảnh scan film thật, chưa thử trên máy thật."
+    }
   }
 }
