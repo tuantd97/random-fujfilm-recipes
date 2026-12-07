@@ -157,5 +157,8 @@
   },
   "cinestill-400d-nostalgic": {
     "description": "Nostalgic Negative phỏng theo CineStill 400D, chỉnh theo 50 ảnh scan Darkroom: trắng ngả vàng kem chứ không ngả cam, vùng tối nâu ấm, cam và gỗ đậm, xanh lá ngả vàng, trời xanh cyan nhạt, đen sâu và tương phản hơn bản Eterna, hạt rõ."
+  },
+  "kodak-portra-160-v2": {
+    "description": "Pro Neg Std phỏng theo Kodak Portra 160, chỉnh theo ảnh scan thật từ The Darkroom: màu vừa phải, da ấm tự nhiên, trung tông hơi ngả vàng ô-liu, trời cyan, tương phản trung bình với vùng sáng chuyển mềm, hạt mịn."
   }
 }
