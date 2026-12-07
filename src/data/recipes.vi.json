@@ -151,5 +151,8 @@
   },
   "lucky-color-400": {
     "description": "Phỏng theo Lucky C400, film màu mới của China Lucky: tông vàng ấm, đỏ cam đậm, xanh lá tươi ngả vàng, trắng hơi ngả ấm, bóng tối sâu ngả xanh dương, vùng sáng phần lớn chuyển mượt, trời nhạt, hạt mịn nhưng thấy rõ."
+  },
+  "fuji-superia-premium-400": {
+    "description": "Phỏng theo Superia Premium 400, film màu ISO 400 Fujifilm bán ở Nhật, chỉnh theo ảnh scan thật: trắng trung tính, bóng tối ngả xanh lá, xanh lá tươi ngả vàng kiểu bạc hà, trời cyan nhạt, màu vừa phải, sáng và mềm, hạt mịn."
   }
 }
