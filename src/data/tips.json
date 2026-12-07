@@ -1164,5 +1164,35 @@
       ],
       "avoid": "Trong nhà thiếu sáng và đèn sợi đốt, ảnh sẽ vàng cam rất nặng. Chỉnh theo số đo ảnh scan, chưa thử trên máy thật. Ảnh scan lẫn cả bản C200 cũ do Fuji sản xuất và bản sau 2022, lại nhỏ, nên Grain Weak, Small chỉ là điểm khởi đầu."
     }
+  },
+  "kodak-gold-200-v2": {
+    "en": {
+      "bestFor": "Daylight and late-afternoon sun: travel, beaches, street, family snapshots and warm outdoor portraits.",
+      "tips": [
+        "Expose +1/3 to +2/3 EV: the scans are bright (median L* about 56, i.e. 144/255) and Gold, like most colour negative film, handles overexposure much better than underexposure.",
+        "Reala Ace instead of Classic Negative: the scans' shadows are warm yellow and almost neutral on the green–magenta axis (a* −0.4), not the cyan-green shadows and magenta highlights Classic Negative adds, and greens are bright yellow-green. The original Kodak Gold 200 recipe stays for the Classic Negative look.",
+        "Color +2: Reala Ace sits slightly below Provia in saturation, while Gold's oranges and yellows (about two thirds of saturated pixels in the scans) are rich.",
+        "Highlight −1 with DR200: Reala Ace has hard highlights, but most scans roll off (99th percentile about 240/255, only 13 of 177 frames clip more than 5%), so DR400 isn't needed. Shadow 0 keeps the fairly deep blacks.",
+        "WB Shift Red +1 · Blue −3: neutrals in the scans lean yellow (b* about +6 to +7 in shadows and midtones, +2 in highlights); Blue −3 brings the golden cast, Red +1 keeps it gold rather than lemon. Highlights may come out a little warmer than the scans.",
+        "Auto WB because lab scans correct each frame; use Daylight instead if you want the strong orange shift the film shows under tungsten and sunset light.",
+        "Color Chrome FX Weak deepens oranges and yellows; FX Blue Off because skies in the scans are bright and cyan-leaning rather than deep blue.",
+        "Grain Strong, Small for the noticeable 35mm grain; drop to Weak for the finer 120 look."
+      ],
+      "avoid": "Dim indoor light: the real film is ISO 200 and turns orange under tungsten. Built from scan measurements, not yet tested on a real camera. Needs Reala Ace (X-T5 firmware 4.00 or later)."
+    },
+    "vi": {
+      "bestFor": "Ánh sáng ban ngày và nắng chiều: du lịch, biển, đường phố, ảnh gia đình và chân dung ngoài trời tông ấm.",
+      "tips": [
+        "Bù sáng +1/3 đến +2/3 EV: ảnh scan khá sáng (L* trung vị khoảng 56, tức 144/255) và Gold, như phần lớn film âm bản màu, chịu dư sáng tốt hơn nhiều so với thiếu sáng.",
+        "Reala Ace thay vì Classic Negative: vùng tối trong ảnh scan ấm ngả vàng và gần như trung tính trên trục lục–hồng (a* −0,4), không ngả xanh lơ–lục với vùng sáng ngả hồng như Classic Negative, và lá cây xanh vàng tươi. Công thức Kodak Gold 200 gốc vẫn giữ cho ai thích chất Classic Negative.",
+        "Color +2: Reala Ace hơi nhạt hơn Provia, trong khi cam và vàng của Gold (khoảng hai phần ba số điểm ảnh có màu đậm trong ảnh scan) khá rực.",
+        "Highlight −1 cùng DR200: Reala Ace có vùng sáng cứng, nhưng phần lớn ảnh scan chuyển mềm (phân vị 99 khoảng 240/255, chỉ 13/177 ảnh cháy quá 5%) nên không cần DR400. Shadow 0 để giữ vùng đen khá sâu.",
+        "WB Shift Red +1 · Blue −3: vùng trung tính trong ảnh scan ngả vàng (b* khoảng +6 đến +7 ở vùng tối và trung tông, +2 ở vùng sáng); Blue −3 tạo sắc vàng óng, Red +1 để vàng ánh kim chứ không vàng chanh. Vùng sáng có thể ấm hơn ảnh scan một chút.",
+        "WB Auto vì lab scan chỉnh màu từng khung; chọn Daylight nếu muốn ảnh ngả cam mạnh dưới đèn sợi đốt và hoàng hôn như film thật.",
+        "Color Chrome FX Weak làm cam và vàng sâu hơn; FX Blue Off vì trời trong ảnh scan sáng và ngả xanh lơ chứ không xanh đậm.",
+        "Grain Strong, Small cho hạt film 35mm rõ; giảm xuống Weak nếu muốn chất mịn của bản 120."
+      ],
+      "avoid": "Trong nhà thiếu sáng: film thật ISO 200 và ngả cam dưới đèn sợi đốt. Dựng từ số đo ảnh scan, chưa thử trên máy thật. Cần Reala Ace (X-T5 firmware 4.00 trở lên)."
+    }
   }
 }
