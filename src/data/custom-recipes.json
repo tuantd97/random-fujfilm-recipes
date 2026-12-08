@@ -559,7 +559,7 @@
     "slug": "kodak-gold-200-v2",
     "name": "Kodak Gold 200 v2",
     "emulates": "Kodak Gold 200",
-    "description": "A Classic Negative recipe after Kodak Gold 200 scans developed by The Darkroom: bright exposures, a golden-yellow cast strongest in the midtones with a faint green lean, rich oranges and yellows, greens and skies held back, lifted blacks, highlights that roll off rather than clip, and visible 35mm grain.",
+    "description": "A Classic Negative recipe after 186 Kodak Gold 200 scans: bright exposures, a golden-yellow cast strongest in the midtones with a faint green lean, rich oranges and yellows, greens and skies held back, lifted blacks, highlights that roll off rather than clip, and visible 35mm grain.",
     "scenes": ["Daylight", "Golden hour", "Warm tones", "Travel", "Everyday"],
     "categories": ["travel", "everyday", "golden-hour"],
     "settings": [
@@ -569,7 +569,7 @@
       { "name": "Shadow", "value": "−2" },
       { "name": "Color", "value": "+2" },
       { "name": "White Balance", "value": "Daylight (5500K)" },
-      { "name": "WB Shift", "value": "Red −1 · Blue −4" },
+      { "name": "WB Shift", "value": "Red −1 · Blue −3" },
       { "name": "Color Chrome FX", "value": "Weak" },
       { "name": "Color Chrome FX Blue", "value": "Off" },
       { "name": "Sharpness", "value": "−1" },
