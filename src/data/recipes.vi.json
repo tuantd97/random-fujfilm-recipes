@@ -184,5 +184,8 @@
   },
   "fuji-superia-premium-400-v2": {
     "description": "Bản Classic Negative cho Superia Premium 400, film Fujifilm bán ở Nhật, khớp ảnh scan thật với từng giả lập màu: bóng tối ngả xanh lá, màu xám hơi xanh lá, vùng sáng trung tính, tương phản mềm và vùng đen nâng hơn Classic Negative gốc, trời cyan nhạt, hạt mịn."
+  },
+  "fujicolor-100-v2": {
+    "description": "Nostalgic Negative chỉnh lại theo 15 ảnh scan Fujicolor 100, so với bảng mọi giả lập đặt cạnh Provia: màu ấm (đỏ, cam, da) mạnh hơn màu lạnh, lá xanh tự nhiên hơi ngả vàng, trời nhạt, vùng sáng gần trung tính, vùng tối hơi ngả lục ô liu, tương phản nhẹ, ảnh sáng và hạt mịn."
   }
 }
