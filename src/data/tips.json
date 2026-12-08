@@ -1412,5 +1412,35 @@
       ],
       "avoid": "Trong nhà hoặc đèn nhân tạo: người dùng trên The Darkroom nói film bị ám xanh lục; với công thức này, trong nhà hãy chuyển WB Auto và giữ nguyên shift. Ảnh scan và ảnh mẫu giả lập là các cảnh khác nhau nên mức tuyệt đối chỉ gần đúng. Chưa thử trên máy thật. Ảnh scan là JPEG khoảng 1000px nên độ hạt là theo gu."
     }
+  },
+  "fuji-pro-400h-v2": {
+    "en": {
+      "bestFor": "Portraits, weddings and couples in open shade, overcast or soft window light, plus calm landscapes; the airy, cool pastel look of Fuji's professional 400 film shot a stop over.",
+      "tips": [
+        "Why Pro Neg. Std: Pro 400H belongs to Fujifilm's Fujicolor Pro family, the line Pro Neg. Std is modelled on, and the scans back it up. Greys in the scans are slightly green in the shadows and mids and neutral in the highlights (a*, b*: shadows −2.3, +3.5; mids −0.9, +2.7; highlights −0.7, 0.0). On identical SOOC scenes, after one WB shift Pro Neg. Std leaves a grey error of 1.20, close to Eterna (1.07) and far better than Astia (1.90) or Classic Negative (2.41). It matches the film's contrast best (0.98× Provia vs the film's 0.97×; Eterna 0.93×, Astia 1.01×).",
+        "Saturation: the film is low in saturation (median chroma 0.75× Provia). Pro Neg. Std sits at 0.81×, so Color 0 is enough; Astia (1.09×) would need about Color −3.",
+        "What no simulation fixes: the film's skies lean strongly toward cyan (hue about 229° vs 266° for Provia) and its greens lean yellow (−9°). Pro Neg. Std shifts skies only −4° (Eterna −7°, Astia +6°, the wrong way). Its skin hue stays close to Provia, a little yellower (+1° to +2°).",
+        "WB Shift Red −2 · Blue −1: compared with Pro Neg. Std, the film's greys are about 1.6 a* greener and 0.9 b* yellower, with the biggest gap in the mids and highlights. Red −2 gives the cool, minty greys and pushes skies toward cyan; Blue −1 adds back a little warmth so skin doesn't go grey. For warmer skin use Red −1 · Blue −2; for the cooler Pro 400H look use Red −3 · Blue −1.",
+        "Color 0 with Color Chrome FX Weak: overall saturation matches at Color 0, but the film's skin and oranges are richer than Pro Neg. Std's (orange chroma 1.4× Provia in the scans, Pro Neg. Std 0.8×). FX Weak deepens warm tones without lifting greens and skies. FX Blue Off because the film's skies are pale (0.58× Provia).",
+        "DR400 with ISO 500 or higher: half the scans (23 of 45) have more than 1% of pixels near white, and the film's bright end is high (95th-percentile L* 93 vs 83 for Provia) because 400H is usually shot a stop over. DR400 needs ISO 500+ on the X-T5, close to the film's own ISO 400; DR200 works from ISO 250. Highlight −1 keeps the roll-off soft.",
+        "Shadow −2: the film's blacks sit high (5th-percentile L* about 11 vs about 2 for Provia; Pro Neg. Std lifts them only slightly), which gives the faded, airy look. Exposure +2/3 to +1 EV mimics the usual practice of shooting 400H over; The Darkroom notes it holds 3 stops over without blowing highlights.",
+        "Grain Weak, Small: The Darkroom describes very fine grain. Sharpness −1 and Clarity −1 keep skin soft, as with the 'mild contrast' they describe."
+      ],
+      "avoid": "Hard midday sun with deep blue skies: the film's pale cyan skies are hard to match there. Under tungsten switch to Auto WB with the same shift. The scans and the simulation samples show different scenes, so levels are approximate. Not yet tested on a real body. The scans are small JPEGs, so grain is a matter of taste."
+    },
+    "vi": {
+      "bestFor": "Chân dung, ảnh cưới, cặp đôi trong bóng râm, trời âm u hoặc ánh sáng cửa sổ dịu, và phong cảnh nhẹ nhàng; vẻ pastel lạnh, trong trẻo của film Fuji 400 chuyên nghiệp khi chụp dư sáng 1 stop.",
+      "tips": [
+        "Vì sao chọn Pro Neg. Std: Pro 400H thuộc dòng Fujicolor Pro, cũng là dòng film mà Pro Neg. Std mô phỏng, và ảnh scan cũng ủng hộ lựa chọn này. Màu xám trong scan hơi ngả xanh lá ở vùng tối và trung tông, trung tính ở vùng sáng (a*, b*: vùng tối −2,3, +3,5; trung tông −0,9, +2,7; vùng sáng −0,7, 0,0). Đo trên cùng khung hình JPEG gốc, sau một lần chỉnh WB thì Pro Neg. Std còn sai lệch màu xám 1,20, sát Eterna (1,07) và tốt hơn hẳn Astia (1,90) hay Classic Negative (2,41). Tương phản của nó khớp film nhất (0,98 lần Provia so với 0,97 của film; Eterna 0,93, Astia 1,01).",
+        "Độ bão hòa: film có độ bão hòa thấp (chroma trung vị bằng 0,75 lần Provia). Pro Neg. Std ở mức 0,81 nên để Color 0 là đủ; còn Astia (1,09) sẽ phải hạ Color khoảng −3.",
+        "Điểm không giả lập nào khớp được: trời của film ngả mạnh sang xanh lơ (hue khoảng 229° so với 266° của Provia) và lá cây ngả vàng (−9°). Pro Neg. Std chỉ dịch trời −4° (Eterna −7°, Astia +6° là ngược chiều). Màu da của nó gần Provia, hơi vàng hơn một chút (+1° đến +2°).",
+        "WB Shift Red −2 · Blue −1: so với Pro Neg. Std, màu xám của film xanh lá hơn khoảng 1,6 a* và vàng hơn 0,9 b*, lệch nhiều nhất ở trung tông và vùng sáng. Red −2 tạo màu xám lạnh ánh bạc hà và đẩy trời về xanh lơ; Blue −1 bù lại chút ấm để da không bị xám. Muốn da ấm hơn thì dùng Red −1 · Blue −2; muốn lạnh kiểu Pro 400H hơn thì dùng Red −3 · Blue −1.",
+        "Color 0 và Color Chrome FX Weak: độ bão hòa tổng thể đã khớp ở Color 0, nhưng da và màu cam của film đậm hơn Pro Neg. Std (chroma cam trong scan 1,4 lần Provia, Pro Neg. Std 0,8 lần). FX Weak làm đậm tông ấm mà không làm lá và trời rực lên. FX Blue Off vì trời của film nhạt (0,58 lần Provia).",
+        "DR400 với ISO 500 trở lên: một nửa số ảnh scan (23/45) có trên 1% điểm ảnh gần trắng, và vùng sáng của film rất cao (L* phân vị 95 là 93 so với 83 của Provia) vì 400H thường được chụp dư sáng 1 stop. Trên X-T5, DR400 cần ISO 500 trở lên, gần với ISO 400 của film; DR200 dùng được từ ISO 250. Highlight −1 giữ vùng sáng chuyển mềm.",
+        "Shadow −2: vùng đen của film khá cao (L* phân vị 5 khoảng 11 so với khoảng 2 của Provia; Pro Neg. Std chỉ nâng nhẹ), tạo vẻ bạc màu, trong trẻo. Bù sáng +2/3 đến +1 EV giống thói quen chụp dư sáng với 400H; The Darkroom cho biết film chịu dư 3 stop mà không cháy vùng sáng.",
+        "Grain Weak, Small: The Darkroom mô tả hạt rất mịn. Sharpness −1 và Clarity −1 giữ da mềm, đúng với 'tương phản nhẹ' họ mô tả."
+      ],
+      "avoid": "Nắng gắt giữa trưa với trời xanh đậm: trời xanh lơ nhạt của film khó tái hiện trong điều kiện đó. Dưới đèn sợi đốt thì chuyển sang WB Auto, giữ nguyên shift. Ảnh scan và ảnh mẫu giả lập là các cảnh khác nhau nên mức tuyệt đối chỉ gần đúng. Chưa thử trên máy thật. Ảnh scan là JPEG nhỏ nên độ hạt là theo gu."
+    }
   }
 }
