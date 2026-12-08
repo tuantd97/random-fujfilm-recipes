@@ -181,5 +181,8 @@
   },
   "kodak-colorplus-200-v2": {
     "description": "Classic Negative với WB Daylight cố định, phỏng theo 96 ảnh scan Kodak ColorPlus 200: ảnh nắng tươi, ấm nhẹ ngả vàng, vùng tối hơi ngả lục, cam và đỏ đậm, trời xanh trong, giữ nguyên sắc của nguồn sáng như film, hạt film phổ thông thấy rõ."
+  },
+  "fujicolor-100-v2": {
+    "description": "Nostalgic Negative chỉnh lại theo 15 ảnh scan Fujicolor 100, so với bảng mọi giả lập đặt cạnh Provia: màu ấm (đỏ, cam, da) mạnh hơn màu lạnh, lá xanh tự nhiên hơi ngả vàng, trời nhạt, vùng sáng gần trung tính, vùng tối hơi ngả lục ô liu, tương phản nhẹ, ảnh sáng và hạt mịn."
   }
 }

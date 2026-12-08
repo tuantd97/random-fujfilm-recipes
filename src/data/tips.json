@@ -1226,5 +1226,31 @@
       ],
       "avoid": "Trong nhà thiếu sáng và ngày âm u không có flash, ảnh dễ xỉn và đục; với WB Daylight, đèn sợi đốt sẽ rất cam. Chỉnh theo số đo ảnh scan, chưa thử trên máy thật; ảnh scan nhỏ nên thông số hạt chỉ là điểm khởi đầu."
     }
+  },
+  "fujicolor-100-v2": {
+    "en": {
+      "bestFor": "Bright daylight: travel, beaches, gardens and flowers, everyday snapshots and outdoor portraits.",
+      "tips": [
+        "Nostalgic Negative: measured against Provia on the same scenes, the scans boost reds/oranges far more than greens and skies (chroma ratios red 2.2, orange 1.8, yellow 1.3, green 1.1, sky 0.8). Nostalgic Neg follows that warm-over-cool balance and also matches the hues best: it pulls greens toward yellow (−5° vs film −4°) where Classic Negative pushes them the other way (+13°).",
+        "Color +2: even with Nostalgic Neg the scans are about 20–30% more saturated. Part of that comes from the many red flowers in the samples, so drop to +1 if it looks too strong.",
+        "Daylight WB with Red −2, Blue −1: the scans' neutrals lean green (a* −2.5 shadows, −2.2 mids, −0.7 highlights), while Nostalgic Neg leans slightly magenta-yellow. Cutting red and a little blue moves it toward green without making whites yellow.",
+        "Highlight −1, DR200: the film has mild contrast and a long highlight roll-off; Nostalgic Neg is already soft, so Shadow stays 0.",
+        "Expose +1/3 to +2/3 EV: the scans are bright (P95 L* 97), and the film tolerates overexposure while underexposed areas go black.",
+        "Color Chrome FX Weak keeps detail in saturated reds; FX Blue Off because skies are paler than Provia."
+      ],
+      "avoid": "Low light and indoor tungsten, since the real film is ISO 100 and daylight balanced. Tuned from scan measurements, not yet tested on a real body."
+    },
+    "vi": {
+      "bestFor": "Trời nắng đẹp: du lịch, biển, vườn và hoa, ảnh đời thường và chân dung ngoài trời.",
+      "tips": [
+        "Nostalgic Negative: so với Provia trên cùng cảnh, ảnh scan đẩy đỏ/cam mạnh hơn nhiều so với lá xanh và trời (tỉ lệ chroma đỏ 2,2, cam 1,8, vàng 1,3, lục 1,1, trời 0,8). Nostalgic Neg theo đúng kiểu ấm hơn lạnh đó và khớp sắc độ nhất: kéo lá xanh về phía vàng (−5° so với film −4°), còn Classic Negative đẩy ngược lại (+13°).",
+        "Color +2: kể cả với Nostalgic Neg, ảnh scan vẫn rực hơn khoảng 20–30%. Một phần do ảnh mẫu có nhiều hoa đỏ, nên nếu thấy quá rực thì giảm xuống +1.",
+        "WB Daylight với Red −2, Blue −1: vùng trung tính của ảnh scan ngả lục (a* −2,5 vùng tối, −2,2 trung tông, −0,7 vùng sáng), còn Nostalgic Neg hơi ngả hồng-vàng. Giảm đỏ và giảm nhẹ xanh dương để kéo về lục mà không làm trắng bị vàng.",
+        "Highlight −1, DR200: film tương phản nhẹ, vùng sáng chuyển dài; Nostalgic Neg vốn đã mềm nên Shadow giữ 0.",
+        "Bù sáng +1/3 đến +2/3 EV: ảnh scan sáng (P95 L* 97), film chịu dư sáng tốt còn thiếu sáng thì đen hẳn.",
+        "Color Chrome FX Weak giữ chi tiết màu đỏ đậm; FX Blue Off vì trời nhạt hơn Provia."
+      ],
+      "avoid": "Thiếu sáng và đèn sợi đốt trong nhà, vì film thật ISO 100 và cân bằng cho ánh sáng ngày. Chỉnh theo số đo ảnh scan, chưa thử trên máy thật."
+    }
   }
 }
