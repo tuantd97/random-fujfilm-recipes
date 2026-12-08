@@ -212,5 +212,9 @@
   "kodak-tri-x-400-v2": {
     "description": "Acros phỏng theo 95 ảnh scan Kodak Tri-X 400, so với ảnh JPEG gốc của Acros và Monochrome (có và không có kính lọc Ye/R/G): xám trung tính sạch, không ngả tông; tương phản mạnh với trắng sáng và đen sâu nhưng vẫn giữ chi tiết; trời nhạt như chụp không kính lọc; hạt thô, thấy rõ.",
     "emulates": "Kodak Tri-X 400 (400TX, đúng ISO)"
+  },
+  "kodak-tmax-400-v2": {
+    "description": "Acros phỏng theo 64 ảnh scan Kodak T-Max 400, so với ảnh JPEG gốc của Acros và Monochrome (có và không có kính lọc Ye/R/G): xám trung tính sạch; tương phản mạnh nhưng mượt, vùng sáng sáng mà chuyển tông nhẹ nhàng, vùng tối sâu và được kiểm soát; trời nhạt như chụp không kính lọc; hạt mịn, nét. Là người anh em sạch và hiện đại hơn của công thức Tri-X 400 v2.",
+    "emulates": "Kodak T-Max 400 (400TMY, đúng ISO)"
   }
 }
