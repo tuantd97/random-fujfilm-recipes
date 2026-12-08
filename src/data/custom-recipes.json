@@ -711,7 +711,7 @@
       },
       {
         "name": "Dynamic Range",
-        "value": "DR400"
+        "value": "DR200"
       },
       {
         "name": "Highlight",
@@ -759,7 +759,7 @@
       },
       {
         "name": "ISO",
-        "value": "Auto, ISO 640–6400 (DR400 needs ISO 640+)"
+        "value": "Auto, ISO 250–6400 (DR200 needs ISO 250+)"
       },
       {
         "name": "Exposure Comp.",
