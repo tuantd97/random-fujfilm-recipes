@@ -153,7 +153,7 @@
     "description": "Classic Negative theo Lucky C400, khớp với ảnh scan của The Darkroom: trung tông và vùng sáng vàng, bóng tối ngả xanh dương, đen hơi nâng, đỏ cam và xanh lá ngả vàng rực, trời nhạt."
   },
   "fuji-superia-premium-400": {
-    "description": "Phỏng theo Superia Premium 400, film màu ISO 400 Fujifilm bán ở Nhật, chỉnh theo ảnh scan thật: trắng trung tính, bóng tối ngả xanh lá, xanh lá tươi ngả vàng kiểu bạc hà, trời cyan nhạt, màu vừa phải, sáng và mềm, hạt mịn."
+    "description": "Bản Classic Negative cho Superia Premium 400, film Fujifilm bán ở Nhật, khớp ảnh scan thật với từng giả lập màu: bóng tối ngả xanh lá, màu xám hơi xanh lá, vùng sáng trung tính, tương phản mềm và vùng đen nâng hơn Classic Negative gốc, trời cyan nhạt, hạt mịn."
   },
   "cinestill-400d-v2": {
     "description": "Nostalgic Negative phỏng theo CineStill 400D, chỉnh theo 50 ảnh scan Darkroom: trắng ngả vàng kem chứ không ngả cam, vùng tối nâu ấm, cam và gỗ đậm, xanh lá ngả vàng, trời xanh cyan nhạt, đen sâu và tương phản hơn bản Eterna, hạt rõ."
@@ -178,9 +178,6 @@
   },
   "kodak-colorplus-200-v2": {
     "description": "Classic Negative với WB Daylight cố định, phỏng theo 96 ảnh scan Kodak ColorPlus 200: ảnh nắng tươi, ấm nhẹ ngả vàng, vùng tối hơi ngả lục, cam và đỏ đậm, trời xanh trong, giữ nguyên sắc của nguồn sáng như film, hạt film phổ thông thấy rõ."
-  },
-  "fuji-superia-premium-400-v2": {
-    "description": "Bản Classic Negative cho Superia Premium 400, film Fujifilm bán ở Nhật, khớp ảnh scan thật với từng giả lập màu: bóng tối ngả xanh lá, màu xám hơi xanh lá, vùng sáng trung tính, tương phản mềm và vùng đen nâng hơn Classic Negative gốc, trời cyan nhạt, hạt mịn."
   },
   "fujicolor-100": {
     "description": "Reala Ace chỉnh theo 15 ảnh scan Fujicolor 100, so với bảng mọi giả lập đặt cạnh Provia: trắng sạch gần trung tính, vùng tối hơi ngả lục, màu ấm (đỏ, cam, da) được đẩy bằng Color Chrome FX Strong, lá xanh tự nhiên, trời nhạt, tương phản nhẹ, ảnh sáng và hạt mịn."
