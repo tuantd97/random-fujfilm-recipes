@@ -569,7 +569,7 @@
       { "name": "Shadow", "value": "−2" },
       { "name": "Color", "value": "0" },
       { "name": "White Balance", "value": "Daylight (5500K)" },
-      { "name": "WB Shift", "value": "Red 0 · Blue −3" },
+      { "name": "WB Shift", "value": "Red −1 · Blue −4" },
       { "name": "Color Chrome FX", "value": "Weak" },
       { "name": "Color Chrome FX Blue", "value": "Off" },
       { "name": "Sharpness", "value": "−1" },
