@@ -1500,5 +1500,33 @@
       ],
       "avoid": "Chân dung: độ bão hòa của Velvia có thể làm da đỏ; Astia hoặc công thức film âm bản hợp với người hơn. Trong nhà hoặc ánh sáng hỗn hợp: dùng WB Auto, giữ nguyên shift. Ảnh scan và ảnh mẫu giả lập là các cảnh khác nhau nên mức tuyệt đối chỉ gần đúng. Chưa thử trên máy thật. Ảnh scan là JPEG web cỡ nhỏ nên độ hạt là theo gu."
     }
+  },
+  "kodak-tri-x-400-v2": {
+    "en": {
+      "bestFor": "Street, documentary, portraits and everyday black-and-white in any light: hard sun, overcast, indoors and night. Tri-X is forgiving, so it suits fast shooting where exposure is not perfect.",
+      "tips": [
+        "Why Acros: the 95 scans (one duplicate removed) are pure grey: 90 of them carry no measurable colour at all, and the other 5 only a faint tone (a*/b* within ±3). Against the SOOC samples on the same three scenes, Acros is the contrastier of the two monochrome simulations (it darkens lower mid-tones, e.g. 41→35 and 57→51 out of 255, while Monochrome stays at Provia's curve), and it renders grain that changes with brightness like film. The Darkroom describes Tri-X as bold, strong contrast with deep blacks and bright whites, so Acros is the closer base. Monochrome is the softer, smoother digital look.",
+        "Why no filter: in 13 daylight scans with sky, the top of the frame sits at a median 0.91 of the 99th-percentile brightness, i.e. skies are close to white, as with unfiltered panchromatic film. In the samples, Ye and R darken a blue sky (sky/P99 0.62 and 0.57) while plain Acros and Acros+G leave it at 0.67. G also darkens red, pink and skin; there is no evidence in the scans that Tri-X does that, so the plain Acros is used. Try Acros+G (the v1 recipe) for portraits with deeper skin, Acros+Ye or +R if you shoot Tri-X with a yellow or red filter.",
+        "Highlight +1, Shadow +1, DR200: the scans spread wider than the Acros samples (median standard deviation 74 vs 58–66 out of 255; median 95th percentile 237 vs 194–215), so both ends are pushed a step. Shadows are already harder in Acros than in Provia, so +1 is enough; the scans rarely crush blacks (median only 1.2% of pixels at pure black) or clip whites (0.3%), which DR200 protects. This matches Kodak's 'wide exposure latitude' and 'rich tonality'.",
+        "Grain Strong, Large: a near-full-resolution scan (4908 px wide) shows clumpy grain 2–3 px across; on the X-T5's 7728 px frame that corresponds to the Large size. Use Strong, Small for a cleaner, 120-format look.",
+        "Clarity +1 adds the local bite that Tri-X shows on skin, fabric and brick. Sharpness 0 and NR −4 keep fine texture. Clarity slows the X-T5 after each shot; set it to 0 for fast street work.",
+        "Colour settings: Color is not used in Acros; keep Monochromatic Color at WC 0 · MG 0 because the scans are neutral. White Balance has almost no effect in B&W; Daylight is listed for consistency.",
+        "Exposure 0 to +1/3 EV: The Darkroom advises metering for the mid-tones or shadows rather than underexposing. ISO up to 6400 is fine: Tri-X is often pushed to 1600–3200, and Acros grain stays film-like at high ISO."
+      ],
+      "avoid": "Do not expect the pushed, very gritty Tri-X look: for that use the Acros Street recipe (Acros+R, Shadow +3). The scans come from many cameras, labs and scanners and are web-size, so tone levels are approximate and grain is partly a matter of taste. The scans and the simulation samples show different scenes. Not yet tested on a real body."
+    },
+    "vi": {
+      "bestFor": "Đường phố, phóng sự, chân dung và ảnh đời thường đen trắng ở mọi điều kiện ánh sáng: nắng gắt, trời âm u, trong nhà và ban đêm. Tri-X rất dễ tính, hợp chụp nhanh khi phơi sáng không hoàn hảo.",
+      "tips": [
+        "Vì sao chọn Acros: 95 ảnh scan (đã bỏ 1 ảnh trùng) đều xám thuần: 90 ảnh hoàn toàn không có màu đo được, 5 ảnh còn lại chỉ ngả tông rất nhẹ (a*/b* trong khoảng ±3). So với ảnh JPEG gốc trên cùng ba cảnh, Acros tương phản hơn Monochrome (tối vùng trung tông thấp, ví dụ 41→35 và 57→51 trên thang 255, còn Monochrome giữ đường cong như Provia), và hạt thay đổi theo độ sáng giống film. The Darkroom mô tả Tri-X tương phản mạnh, đen sâu và trắng sáng, nên Acros là nền gần hơn. Monochrome là kiểu mịn, mềm hơn của ảnh số.",
+        "Vì sao không dùng kính lọc: ở 13 ảnh scan ban ngày có trời, phần trên khung có độ sáng trung vị bằng 0,91 lần phân vị 99, tức trời gần như trắng, đúng kiểu film toàn sắc chụp không kính lọc. Trong ảnh mẫu, Ye và R làm tối trời xanh (tỉ lệ 0,62 và 0,57), còn Acros thường và Acros+G giữ 0,67. G còn làm tối màu đỏ, hồng và da; ảnh scan không cho thấy Tri-X làm vậy, nên chọn Acros không lọc. Muốn da trầm hơn khi chụp chân dung thì dùng Acros+G (công thức v1); nếu bạn hay gắn kính lọc vàng hoặc đỏ khi chụp Tri-X thì dùng Acros+Ye hoặc +R.",
+        "Highlight +1, Shadow +1, DR200: ảnh scan có dải tông rộng hơn ảnh mẫu Acros (độ lệch chuẩn trung vị 74 so với 58–66 trên thang 255; phân vị 95 trung vị 237 so với 194–215), nên tăng cả hai đầu một nấc. Acros vốn đã cứng vùng tối hơn Provia nên +1 là đủ; ảnh scan hiếm khi bệt đen (trung vị chỉ 1,2% điểm ảnh đen tuyệt đối) hay cháy trắng (0,3%), DR200 giúp giữ điều đó. Khớp với mô tả của Kodak: dải phơi sáng rộng, tông giàu.",
+        "Grain Strong, Large: ảnh scan gần độ phân giải gốc (rộng 4908 px) cho thấy hạt kết cụm cỡ 2–3 px; trên khung 7728 px của X-T5 tương ứng cỡ Large. Muốn sạch hơn, kiểu film 120, dùng Strong, Small.",
+        "Clarity +1 tạo độ gắt cục bộ như Tri-X trên da, vải và tường gạch. Sharpness 0 và NR −4 giữ chi tiết nhỏ. Clarity làm X-T5 xử lý chậm sau mỗi lần chụp; chụp đường phố nhanh thì để 0.",
+        "Thiết lập màu: Acros không dùng Color; để Monochromatic Color WC 0 · MG 0 vì ảnh scan trung tính. Cân bằng trắng gần như không ảnh hưởng ảnh đen trắng; ghi Daylight cho thống nhất.",
+        "Phơi sáng 0 đến +1/3 EV: The Darkroom khuyên đo sáng theo trung tông hoặc vùng tối, đừng thiếu sáng. Có thể dùng ISO tới 6400: Tri-X hay được push lên 1600–3200, và hạt Acros vẫn giống film ở ISO cao."
+      ],
+      "avoid": "Không dành cho kiểu Tri-X push rất gắt, hạt dữ: dùng công thức Acros Street (Acros+R, Shadow +3). Ảnh scan đến từ nhiều máy, lab và máy scan khác nhau và là ảnh cỡ web, nên mức tông chỉ gần đúng và độ hạt phần nào theo gu. Ảnh scan và ảnh mẫu giả lập là các cảnh khác nhau. Chưa thử trên máy thật."
+    }
   }
 }
