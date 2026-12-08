@@ -582,5 +582,33 @@
     "cameras": ["X-T5", "X100VI", "X-T50", "X-E5", "X-M5", "X-H2", "X-H2S", "X-S20", "X-Pro3", "X100V", "X-T4", "X-S10", "X-E4", "X-T30 II"],
     "sourceUrl": "https://thedarkroom.com/film/gold-200/",
     "custom": true
+  },
+  {
+    "slug": "kodak-colorplus-200-v2",
+    "name": "Kodak ColorPlus 200 v2",
+    "emulates": "Kodak ColorPlus 200 (Kodacolor 200)",
+    "description": "A Classic Negative recipe with fixed Daylight white balance after 96 Kodak ColorPlus 200 scans: lively sunny-day snapshots, a light yellow warmth, a faint green lean in the shadows, rich oranges and reds, clear blue skies, light-source casts kept as the film shows them, and visible budget grain.",
+    "scenes": ["Daylight", "Midday sun", "Everyday", "Travel", "Warm tones"],
+    "categories": ["travel", "street-photography", "everyday"],
+    "settings": [
+      { "name": "Film Simulation", "value": "Classic Negative" },
+      { "name": "Dynamic Range", "value": "DR200" },
+      { "name": "Highlight", "value": "−1" },
+      { "name": "Shadow", "value": "−2" },
+      { "name": "Color", "value": "0" },
+      { "name": "White Balance", "value": "Daylight (5500K)" },
+      { "name": "WB Shift", "value": "Red −1 · Blue −4" },
+      { "name": "Color Chrome FX", "value": "Weak" },
+      { "name": "Color Chrome FX Blue", "value": "Off" },
+      { "name": "Sharpness", "value": "−1" },
+      { "name": "Noise Reduction", "value": "−4" },
+      { "name": "Clarity", "value": "−1" },
+      { "name": "Grain Effect", "value": "Strong, Small" },
+      { "name": "ISO", "value": "Auto, ISO 250–3200 (DR200 needs ISO 250+)" },
+      { "name": "Exposure Comp.", "value": "0 to +1/3 EV" }
+    ],
+    "cameras": ["X-T5", "X100VI", "X-T50", "X-E5", "X-M5", "X-H2", "X-H2S", "X-S20", "X-Pro3", "X100V", "X-T4", "X-S10", "X-E4", "X-T30 II"],
+    "sourceUrl": "https://thedarkroom.com/film/kodacolor-colorplus-200/",
+    "custom": true
   }
 ]

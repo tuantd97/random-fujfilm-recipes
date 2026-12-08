@@ -178,5 +178,8 @@
   },
   "kodak-gold-200-v2": {
     "description": "Classic Negative phỏng theo 186 ảnh scan Kodak Gold 200: ảnh sáng, sắc vàng óng đậm nhất ở trung tông và hơi pha lục, cam và vàng đậm, lá cây và trời được tiết chế, vùng đen nâng, vùng sáng chuyển mềm chứ không cháy, hạt film 35mm rõ."
+  },
+  "kodak-colorplus-200-v2": {
+    "description": "Classic Negative với WB Daylight cố định, phỏng theo 96 ảnh scan Kodak ColorPlus 200: ảnh nắng tươi, ấm nhẹ ngả vàng, vùng tối hơi ngả lục, cam và đỏ đậm, trời xanh trong, giữ nguyên sắc của nguồn sáng như film, hạt film phổ thông thấy rõ."
   }
 }
