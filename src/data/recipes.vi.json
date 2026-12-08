@@ -159,16 +159,16 @@
     "description": "Nostalgic Negative phỏng theo CineStill 400D, chỉnh theo 50 ảnh scan Darkroom: trắng ngả vàng kem chứ không ngả cam, vùng tối nâu ấm, cam và gỗ đậm, xanh lá ngả vàng, trời xanh cyan nhạt, đen sâu và tương phản hơn bản Eterna, hạt rõ."
   },
   "kodak-portra-160-v2": {
-    "description": "Pro Neg Std phỏng theo Kodak Portra 160, chỉnh theo ảnh scan thật từ The Darkroom: màu vừa phải, da ấm tự nhiên, trung tông hơi ngả vàng ô-liu, trời cyan, tương phản trung bình với vùng sáng chuyển mềm, hạt mịn."
+    "description": "Nostalgic Negative phỏng theo Kodak Portra 160, chỉnh theo ảnh scan thật từ The Darkroom và đối chiếu với bảng so sánh giả lập với Provia: da ấm tự nhiên, đỏ ngả cam, lá xanh ngả vàng ô-liu, trời cyan, màu vừa phải, vùng sáng chuyển mềm, hạt mịn."
   },
   "kodak-pro-image-100-v2": {
-    "description": "Classic Chrome phỏng theo Kodak Pro Image 100, chỉnh theo ảnh scan từ The Darkroom: màu tự nhiên bão hòa vừa phải, hơi mát hơn Portra 160, vùng sáng gần trung tính, trung tông ấm, đỏ nổi, trời hơi ngả cyan, tương phản trung bình."
+    "description": "Classic Chrome phỏng theo Kodak Pro Image 100, so khớp với bảng so sánh giả lập với Provia và 70 ảnh scan film thật: độ bão hòa và tương phản ngang Provia, trời nhạt ngả cyan, đỏ mạnh, lá cây ngả vàng, vùng sáng ấm nhẹ, vùng tối được nâng."
   },
   "cinestill-50d-v2": {
-    "description": "Reala Ace phỏng theo 56 ảnh scan CineStill 50D của The Darkroom: trắng sạch gần trung tính, trung tông hơi ấm, vùng tối nâu ấm, màu đậm mà tự nhiên, trời xanh nhạt kiểu pastel, lá cây ngả vàng, tương phản vừa, vùng sáng chuyển mềm và gần như không hạt."
+    "description": "Nostalgic Negative cho CineStill 50D, chọn bằng cách so 56 ảnh scan Darkroom với độ lệch của từng giả lập so với Provia: lá cây ngả vàng, trời hơi cyan và dịu, cát và da ấm đậm, vùng tối ấm, trung tông và trắng hơi ngả xanh lục nhẹ, tương phản vừa, vùng sáng mềm và gần như không hạt."
   },
   "cinestill-800t-v2": {
-    "description": "Classic Negative phỏng theo 132 ảnh scan CineStill 800T: đèn sợi đốt và đèn đường natri rực cam ấm, bề mặt dưới đèn huỳnh quang và LED ngả xanh lục–lơ, đỏ và hồng tím của biển neon đậm và sâu, vùng tối đen sâu, phần còn lại hơi lạnh ngả lục, hạt rõ kiểu film ISO 800."
+    "description": "Classic Negative phỏng theo 132 ảnh scan CineStill 800T, giả lập được chọn bằng cách so từng giả lập Fujifilm với Provia: đỏ và cam ngả san hô ấm và đậm, xanh lá dịu và lệch tông, màu trung tính ngả lục, vùng tối hơi mở chứ không bệt đen, đèn sợi đốt rực cam, đèn huỳnh quang ngả xanh lục–lơ, hạt thô kiểu film ISO 800."
   },
   "fujicolor-100": {
     "description": "Reala Ace phỏng theo 15 ảnh scan Fujicolor 100: ảnh sáng, thoáng, trắng sạch gần trung tính, trung tông và vùng tối hơi ngả vàng lục, màu tươi nhưng tiết chế, đỏ vẫn nổi trên nền lá xanh dịu, trời nhạt, tương phản vừa–thấp với vùng sáng chuyển rất mềm và hạt mịn."
@@ -181,6 +181,12 @@
   },
   "kodak-colorplus-200-v2": {
     "description": "Classic Negative với WB Daylight cố định, phỏng theo 96 ảnh scan Kodak ColorPlus 200: ảnh nắng tươi, ấm nhẹ ngả vàng, vùng tối hơi ngả lục, cam và đỏ đậm, trời xanh trong, giữ nguyên sắc của nguồn sáng như film, hạt film phổ thông thấy rõ."
+  },
+  "fuji-superia-premium-400-v2": {
+    "description": "Bản Classic Negative cho Superia Premium 400, film Fujifilm bán ở Nhật, khớp ảnh scan thật với từng giả lập màu: bóng tối ngả xanh lá, màu xám hơi xanh lá, vùng sáng trung tính, tương phản mềm và vùng đen nâng hơn Classic Negative gốc, trời cyan nhạt, hạt mịn."
+  },
+  "fujicolor-100-v2": {
+    "description": "Nostalgic Negative chỉnh lại theo 15 ảnh scan Fujicolor 100, so với bảng mọi giả lập đặt cạnh Provia: màu ấm (đỏ, cam, da) mạnh hơn màu lạnh, lá xanh tự nhiên hơi ngả vàng, trời nhạt, vùng sáng gần trung tính, vùng tối hơi ngả lục ô liu, tương phản nhẹ, ảnh sáng và hạt mịn."
   },
   "kodak-portra-400-v2": {
     "description": "Classic Negative phỏng theo 193 ảnh scan Kodak Portra 400, giả lập nền được chọn bằng cách so ảnh scan với ảnh JPEG gốc của mọi giả lập màu: vùng đen được nâng, cam đậm và da ấm, lá cây xanh ô liu nhạt, trời nhạt ngả xanh lơ, trung tông ngả vàng với vùng tối hơi lục, trắng gần trung tính, hạt mịn."
