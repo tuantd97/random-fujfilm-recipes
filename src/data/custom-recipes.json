@@ -1050,5 +1050,36 @@
     ],
     "sourceUrl": "https://thedarkroom.com/film/velvia-50/",
     "custom": true
+  },
+  {
+    "slug": "kodak-tri-x-400-v2",
+    "name": "Kodak Tri-X 400 v2",
+    "emulates": "Kodak Tri-X 400 (400TX, box speed)",
+    "description": "An Acros recipe after 95 Kodak Tri-X 400 scans, compared with straight-out-of-camera Acros and Monochrome samples (with and without Ye/R/G filters): clean neutral greys with no tone, bold contrast with bright whites and deep blacks that still hold detail, pale unfiltered skies, and coarse, visible grain.",
+    "scenes": ["Black & white", "Street", "Documentary", "Portraits", "Everyday"],
+    "categories": ["black-and-white", "street-photography", "portraits"],
+    "settings": [
+      { "name": "Film Simulation", "value": "Acros" },
+      { "name": "Dynamic Range", "value": "DR200" },
+      { "name": "Highlight", "value": "+1" },
+      { "name": "Shadow", "value": "+1" },
+      { "name": "Color", "value": "N/A (Monochromatic Color WC 0 · MG 0)" },
+      { "name": "White Balance", "value": "Daylight (5500K)" },
+      { "name": "WB Shift", "value": "Red 0 · Blue 0" },
+      { "name": "Color Chrome FX", "value": "Off" },
+      { "name": "Color Chrome FX Blue", "value": "Off" },
+      { "name": "Sharpness", "value": "0" },
+      { "name": "Noise Reduction", "value": "−4" },
+      { "name": "Clarity", "value": "+1" },
+      { "name": "Grain Effect", "value": "Strong, Large" },
+      { "name": "ISO", "value": "Auto, ISO 400–6400 (DR200 needs ISO 250+)" },
+      { "name": "Exposure Comp.", "value": "0 to +1/3 EV" }
+    ],
+    "cameras": [
+      "X-T5", "X100VI", "X-T50", "X-E5", "X-M5", "X-H2", "X-H2S", "X-S20",
+      "X-Pro3", "X-T4", "X100V", "X-E4", "X-S10", "X-T30 II"
+    ],
+    "sourceUrl": "https://thedarkroom.com/film/tri-x-400/",
+    "custom": true
   }
 ]
