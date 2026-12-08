@@ -781,26 +781,26 @@
   },
   "lucky-color-200": {
     "en": {
-      "bestFor": "Sunny or soft overcast outdoors with warm colours: dry grass, brick, orange and red cars or signs; also fog for a creamy, muted look.",
+      "bestFor": "Sunny or soft overcast outdoors with warm colours (dry grass, brick, orange and red cars, signs); fog for a creamy, muted look.",
       "tips": [
-        "Orange-gold and orange-red are the signature in The Darkroom's lab scans: Color Chrome FX Strong keeps them deep without clumping.",
-        "WB Shift Red +1, Blue −2: whites in the lab scans are a light warm yellow and midtones lean slightly yellow-green, not pink. Some reviewers saw pink/magenta casts; for that look use Red +2, Blue −1.",
-        "Color Chrome FX Blue Off: blues and skies on C200 are light and low in saturation. Classic Negative's greenish shadows match the green-tinted shadows in reviews.",
-        "Grain Strong, Small: reviewers find it grainier than Kodak's ISO 200 films, but not coarse.",
-        "DR200 with Highlight +1 keeps the punch while saving a little highlight detail in harsh sun (the X-T5 needs ISO 250 or more; Auto ISO handles it)."
+        "Classic Negative fits the lab scans best of all film simulations (compared against Provia): it matches C200's green-tinted shadows and strong orange.",
+        "WB Shift Red −1, Blue −4 brings the yellow-green midtones and warm highlights of the scans; a Red +1 shift would lean redder than the film.",
+        "Shadow −2: blacks in the scans are lifted (5th percentile L* ≈ 16 vs ≈ 2 for plain Classic Negative). Highlight +1 for the bright, near-clipping fog and snow.",
+        "Color +2 and Color Chrome FX Strong: the scans are about 1.3× as saturated as plain Classic Negative, led by orange-gold; FX Blue Off keeps skies pale.",
+        "Grain Strong, Small: grain is coarser than Kodak's ISO 200 films per reviews (the uploaded scans are too small to measure it)."
       ],
-      "avoid": "Overcast, fog or cool light look dull and muddy, as on the film. Needs Classic Negative and Clarity (X-Trans IV/V). Tuned from The Darkroom's lab scans and several reviews (Reflx Lab, analog.cafe, Taiyous, Shellzine), not tested on a real body."
+      "avoid": "Cool, blue-heavy scenes look flat, as on the film. Needs Classic Negative and Clarity (X-Trans IV/V). Fitted to 10 The Darkroom lab scans with the sims-vs-Provia comparison, not tested on a real body."
     },
     "vi": {
-      "bestFor": "Ngoài trời nắng hoặc âm u dịu, có nhiều màu ấm: cỏ khô, tường gạch, xe hay biển hiệu màu cam đỏ; trời sương mù cho ảnh kem, dịu.",
+      "bestFor": "Ngoài trời nắng hoặc âm u dịu có nhiều màu ấm (cỏ khô, tường gạch, xe cam đỏ, biển hiệu); sương mù cho ảnh kem, dịu.",
       "tips": [
-        "Cam vàng và đỏ cam là điểm nhấn trong ảnh scan của The Darkroom: Color Chrome FX Strong giữ các màu này đậm mà không bị bệt.",
-        "WB Shift Red +1, Blue −2: màu trắng trong ảnh lab hơi vàng ấm, trung tông hơi ngả vàng xanh lá chứ không ngả hồng. Một số reviewer thấy film ám hồng/magenta; muốn kiểu đó thì dùng Red +2, Blue −1.",
-        "Color Chrome FX Blue Off: xanh dương và bầu trời trên C200 nhạt, ít bão hoà. Bóng tối hơi xanh lá của Classic Negative khớp với mô tả bóng tối ngả xanh lá trong review.",
-        "Grain Strong, Small: reviewer thấy hạt rõ hơn film ISO 200 của Kodak, nhưng không thô.",
-        "DR200 với Highlight +1 giữ độ punchy mà vẫn cứu được chút chi tiết vùng sáng khi nắng gắt (X-T5 cần ISO 250 trở lên, ISO Auto tự lo)."
+        "Classic Negative khớp ảnh scan nhất trong tất cả giả lập (so qua Provia): đúng bóng tối ngả xanh lá và màu cam đậm của C200.",
+        "WB Shift Red −1, Blue −4 cho trung tông vàng xanh lá và vùng sáng ấm như ảnh scan; Red +1 sẽ cho ảnh đỏ hơn film.",
+        "Shadow −2: đen trong ảnh scan được nâng (L* phân vị 5 ≈ 16, Classic Negative thường ≈ 2). Highlight +1 cho sương mù và tuyết sáng, gần cháy.",
+        "Color +2 và Color Chrome FX Strong: ảnh scan bão hoà khoảng 1,3 lần Classic Negative thường, nổi nhất là cam vàng; FX Blue Off để trời nhạt.",
+        "Grain Strong, Small: theo các bài review, hạt thô hơn film ISO 200 của Kodak (ảnh gửi lên quá nhỏ để đo hạt)."
       ],
-      "avoid": "Trời âm u, sương mù hoặc ánh sáng lạnh cho màu xỉn, đục, giống film. Cần Classic Negative và Clarity (X-Trans IV/V). Công thức chỉnh theo ảnh scan của The Darkroom và nhiều bài review (Reflx Lab, analog.cafe, Taiyous, Shellzine), chưa thử trên máy thật."
+      "avoid": "Cảnh lạnh, nhiều xanh dương trông phẳng, giống film. Cần Classic Negative và Clarity (X-Trans IV/V). Khớp từ 10 ảnh scan của The Darkroom bằng bảng so sánh giả lập với Provia, chưa thử trên máy thật."
     }
   },
   "agfa-vista-100": {
@@ -941,26 +941,26 @@
   },
   "lucky-color-400": {
     "en": {
-      "bestFor": "Low, warm sun and golden hour (streets, brick, portraits), and green landscapes on overcast days; simple, even light.",
+      "bestFor": "Low, warm sun and soft overcast outdoors (streets, brick, portraits, green landscapes); simple, even light.",
       "tips": [
-        "WB Shift Red +1, Blue −3 leans yellow rather than red: whites turn slightly creamy, as in The Darkroom's lab scans, and low sun adds the golden glow of the 35mmc frames. For a more neutral look use Red +1, Blue −1.",
-        "Shadow +2 for the deep shadows; Classic Negative's cool shadows match the blue-tinted shadows in the lab scans. Highlight 0 with DR200 keeps most highlights soft; bright windows and skies can still clip, as on the film.",
-        "Color +1 with Color Chrome FX Strong for the deep orange-reds and yellow-greens: lab scans show vivid but not oversaturated colour. FX Blue only Weak, since skies and blue objects stay pale; raise Color to +2 for the punchier sunny frames.",
-        "Grain Strong, Small and Sharpness −1: fine but clearly visible grain in skies and flat areas, slightly soft detail.",
-        "Do not underexpose: reviewers say the film handles underexposure badly and its shadows go muddy."
+        "Classic Negative fits the lab scans best (won 9 of 10 bootstrap runs against every other simulation, compared via Provia).",
+        "WB Shift Red −1, Blue −3: midtones and highlights in the scans are yellow and slightly green, not red; a Red +1 shift would lean redder than the film.",
+        "Shadow −1: blacks are slightly lifted (5th percentile L* ≈ 9 vs ≈ 2 for plain Classic Negative); Classic Negative's cool shadows match the scans' blue-tinted shadows. Highlight 0 with DR200; bright windows and skies can clip, as on the film.",
+        "Color +2 with Color Chrome FX Strong: the scans are about 1.3× as saturated as plain Classic Negative (orange-reds, yellow-greens); FX Blue Weak since skies stay pale.",
+        "Do not underexpose: reviewers say the film handles underexposure badly."
       ],
-      "avoid": "Mixed light (subject in shade against a sunny background, fluorescent plus window light) and dark scenes. Not a deep-blue-sky recipe. Needs Classic Negative and Clarity (X-Trans IV/V). Tuned from real C400 sample scans and review descriptions, not tested on a real body."
+      "avoid": "Mixed light (shade against a sunny background, fluorescent plus window light) and dark scenes. Needs Classic Negative and Clarity (X-Trans IV/V). Fitted to 10 The Darkroom lab scans (plus 3 from 35mmc) with the sims-vs-Provia comparison, not tested on a real body."
     },
     "vi": {
-      "bestFor": "Nắng thấp, ấm và giờ vàng (phố, tường gạch, chân dung), phong cảnh cây cỏ khi trời âm u; ánh sáng đơn giản, đều.",
+      "bestFor": "Nắng thấp, ấm và trời âm u dịu (phố, tường gạch, chân dung, phong cảnh cây cỏ); ánh sáng đơn giản, đều.",
       "tips": [
-        "WB Shift Red +1, Blue −3 ngả vàng hơn là ngả đỏ: màu trắng hơi kem như ảnh scan của The Darkroom, nắng thấp thì thêm ánh vàng như các ảnh 35mmc. Muốn trung tính hơn thì dùng Red +1, Blue −1.",
-        "Shadow +2 cho bóng tối sâu; bóng tối hơi lạnh của Classic Negative khớp với bóng tối ngả xanh dương trong ảnh scan của lab. Highlight 0 với DR200 giữ phần lớn vùng sáng mượt; cửa sổ và trời sáng vẫn có thể cháy, giống film.",
-        "Color +1 với Color Chrome FX Strong cho đỏ cam đậm và xanh lá ngả vàng: ảnh scan của lab có màu rực nhưng không quá bão hoà. FX Blue chỉ Weak vì trời và vật màu xanh dương đều nhạt; muốn rực hơn như các ảnh nắng thì tăng Color lên +2.",
-        "Grain Strong, Small và Sharpness −1: hạt mịn nhưng thấy rõ trên nền trời và mảng phẳng, chi tiết hơi mềm.",
-        "Đừng chụp thiếu sáng: theo các bài review, film chịu thiếu sáng kém, vùng tối dễ đục màu."
+        "Classic Negative khớp ảnh scan nhất (thắng 9/10 lần bootstrap trước mọi giả lập khác, so qua Provia).",
+        "WB Shift Red −1, Blue −3: trung tông và vùng sáng trong ảnh scan ngả vàng và hơi xanh lá, không ngả đỏ; Red +1 sẽ cho ảnh đỏ hơn film.",
+        "Shadow −1: đen hơi được nâng (L* phân vị 5 ≈ 9, Classic Negative thường ≈ 2); bóng tối lạnh của Classic Negative khớp bóng tối ngả xanh dương của ảnh scan. Highlight 0 với DR200; cửa sổ và trời sáng vẫn có thể cháy, giống film.",
+        "Color +2 với Color Chrome FX Strong: ảnh scan bão hoà khoảng 1,3 lần Classic Negative thường (đỏ cam, xanh lá ngả vàng); FX Blue Weak vì trời nhạt.",
+        "Đừng chụp thiếu sáng: theo các bài review, film chịu thiếu sáng kém."
       ],
-      "avoid": "Ánh sáng hỗn hợp (chủ thể trong bóng râm, nền ngoài nắng; đèn huỳnh quang lẫn ánh sáng cửa sổ) và cảnh tối. Không hợp nếu muốn trời xanh đậm. Cần Classic Negative và Clarity (X-Trans IV/V). Công thức chỉnh theo ảnh scan C400 thật và mô tả trong các bài review, chưa thử trên máy thật."
+      "avoid": "Ánh sáng hỗn hợp (bóng râm trên nền nắng, đèn huỳnh quang lẫn ánh sáng cửa sổ) và cảnh tối. Cần Classic Negative và Clarity (X-Trans IV/V). Khớp từ 10 ảnh scan của The Darkroom (thêm 3 ảnh 35mmc) bằng bảng so sánh giả lập với Provia, chưa thử trên máy thật."
     }
   },
   "fuji-superia-premium-400": {
@@ -1121,32 +1121,6 @@
       "avoid": "Cảnh ban ngày với WB 3200K, ảnh sẽ xanh lam rất nặng. Chỉnh theo số đo ảnh scan và bảng so sánh giả lập với Provia, chưa thử trên máy thật. Ảnh scan chỉ khoảng 1000 px, quá nhỏ để đánh giá hạt. Clarity làm máy lưu ảnh chậm hơn."
     }
   },
-  "fujicolor-100": {
-    "en": {
-      "bestFor": "Bright daylight: travel, beaches, gardens and flowers, everyday snapshots and outdoor portraits in good light.",
-      "tips": [
-        "Expose +1/3 to +2/3 EV: most sample scans are bright (median L* around 70–80), and the film handles overexposure well while underexposed areas go black.",
-        "Reala Ace: Fujifilm describes it as taming the most saturated colours, which matches a film reviewers call 'bright but not particularly saturated'. Color 0 keeps that restraint.",
-        "Highlight −1 with DR200: Reala Ace has hard highlights, and Fujicolor 100 has a generous highlight roll-off and medium-low contrast.",
-        "WB Shift Blue −1 is a small yellow nudge: neutral highlights measure almost neutral (b* +1.8), midtones and shadows lean yellow (b* +4 to +5) and slightly green (a* about −2).",
-        "Color Chrome FX Weak keeps depth in reds (the strongest colour in the scans, chroma about 41); FX Blue Off because skies in the scans are pale, not deep blue.",
-        "Grain Weak, Small: it is a fine-grain ISO 100 film. The scans are about 1000 px, too small to judge grain, so adjust to taste."
-      ],
-      "avoid": "Low light and indoor tungsten, since the real film is ISO 100 and daylight balanced. Tuned from scan measurements and reviews, not yet tested on a real body. Needs Reala Ace (X-T5 firmware 4.00 or later)."
-    },
-    "vi": {
-      "bestFor": "Trời nắng đẹp: du lịch, biển, vườn và hoa, ảnh đời thường và chân dung ngoài trời khi đủ sáng.",
-      "tips": [
-        "Bù sáng +1/3 đến +2/3 EV: phần lớn ảnh scan mẫu sáng (L* trung vị khoảng 70–80), film chịu dư sáng tốt còn vùng thiếu sáng thì đen hẳn.",
-        "Reala Ace: Fujifilm mô tả giả lập này làm dịu những màu bão hòa nhất, khớp với nhận xét film 'tươi nhưng không quá bão hòa'. Color 0 để giữ sự tiết chế đó.",
-        "Highlight −1 cùng DR200: Reala Ace có vùng sáng cứng, còn Fujicolor 100 chuyển vùng sáng rất mềm và tương phản vừa–thấp.",
-        "WB Shift Blue −1 chỉ đẩy vàng nhẹ: vùng sáng trung tính đo gần trung tính (b* +1,8), trung tông và vùng tối ngả vàng (b* +4 đến +5) và hơi lục (a* khoảng −2).",
-        "Color Chrome FX Weak giữ độ sâu cho màu đỏ (màu mạnh nhất trong ảnh scan, chroma khoảng 41); FX Blue Off vì trời trong ảnh scan nhạt, không xanh đậm.",
-        "Grain Weak, Small: đây là film ISO 100 hạt mịn. Ảnh scan chỉ khoảng 1000 px, quá nhỏ để đánh giá hạt, nên chỉnh theo ý thích."
-      ],
-      "avoid": "Thiếu sáng và đèn sợi đốt trong nhà, vì film thật ISO 100 và cân bằng cho ánh sáng ngày. Chỉnh theo số đo ảnh scan và các bài review, chưa thử trên máy thật. Cần Reala Ace (X-T5 firmware 4.00 trở lên)."
-    }
-  },
   "fujicolor-200-v2": {
     "en": {
       "bestFor": "Sunny or bright days outdoors: travel, beaches, streets, autumn leaves and everyday snapshots.",
@@ -1257,30 +1231,30 @@
       "avoid": "Ban đêm và ánh đèn hỗn hợp, hoặc khi muốn trời xanh đậm. Cần Classic Negative và Clarity (X-Trans IV/V). Công thức khớp từ số đo ảnh scan film và bảng so sánh giả lập, chưa thử trên máy thật."
     }
   },
-  "fujicolor-100-v2": {
+  "fujicolor-100": {
     "en": {
       "bestFor": "Bright daylight: travel, beaches, gardens and flowers, everyday snapshots and outdoor portraits.",
       "tips": [
-        "Nostalgic Negative: measured against Provia on the same scenes, the scans boost reds/oranges far more than greens and skies (chroma ratios red 2.2, orange 1.8, yellow 1.3, green 1.1, sky 0.8). Nostalgic Neg follows that warm-over-cool balance and also matches the hues best: it pulls greens toward yellow (−5° vs film −4°) where Classic Negative pushes them the other way (+13°).",
-        "Color +2: even with Nostalgic Neg the scans are about 20–30% more saturated. Part of that comes from the many red flowers in the samples, so drop to +1 if it looks too strong.",
-        "Daylight WB with Red −2, Blue −1: the scans' neutrals lean green (a* −2.5 shadows, −2.2 mids, −0.7 highlights), while Nostalgic Neg leans slightly magenta-yellow. Cutting red and a little blue moves it toward green without making whites yellow.",
-        "Highlight −1, DR200: the film has mild contrast and a long highlight roll-off; Nostalgic Neg is already soft, so Shadow stays 0.",
+        "Reala Ace: on scene-independent neutral tints it fits the scans best (residual 0.97 after WB vs 1.75 for Nostalgic Neg); whites stay clean instead of turning yellow.",
+        "Color +2 with Color Chrome FX Strong: the scans push warm colours (reds, oranges) far more than greens and skies relative to Provia, which Reala Ace alone does not do. FX Strong deepens the most saturated warm colours; drop to Weak or Color +1 if it looks too strong.",
+        "Daylight WB with Red −2, Blue −2: the scans' neutrals lean green (a* −2.5 shadows, −2.2 mids) and slightly yellow, so cutting red and blue adds a light green-yellow lean.",
+        "Highlight −1, DR200: Reala Ace has hard highlights, while the film has mild contrast and a long highlight roll-off.",
         "Expose +1/3 to +2/3 EV: the scans are bright (P95 L* 97), and the film tolerates overexposure while underexposed areas go black.",
-        "Color Chrome FX Weak keeps detail in saturated reds; FX Blue Off because skies are paler than Provia."
+        "FX Blue Off because skies are paler than Provia; Grain Weak, Small for a fine-grain ISO 100 film."
       ],
-      "avoid": "Low light and indoor tungsten, since the real film is ISO 100 and daylight balanced. Tuned from scan measurements, not yet tested on a real body."
+      "avoid": "Low light and indoor tungsten, since the real film is ISO 100 and daylight balanced. Tuned from scan measurements, not yet tested on a real body. Needs Reala Ace (X-T5 firmware 4.00 or later)."
     },
     "vi": {
       "bestFor": "Trời nắng đẹp: du lịch, biển, vườn và hoa, ảnh đời thường và chân dung ngoài trời.",
       "tips": [
-        "Nostalgic Negative: so với Provia trên cùng cảnh, ảnh scan đẩy đỏ/cam mạnh hơn nhiều so với lá xanh và trời (tỉ lệ chroma đỏ 2,2, cam 1,8, vàng 1,3, lục 1,1, trời 0,8). Nostalgic Neg theo đúng kiểu ấm hơn lạnh đó và khớp sắc độ nhất: kéo lá xanh về phía vàng (−5° so với film −4°), còn Classic Negative đẩy ngược lại (+13°).",
-        "Color +2: kể cả với Nostalgic Neg, ảnh scan vẫn rực hơn khoảng 20–30%. Một phần do ảnh mẫu có nhiều hoa đỏ, nên nếu thấy quá rực thì giảm xuống +1.",
-        "WB Daylight với Red −2, Blue −1: vùng trung tính của ảnh scan ngả lục (a* −2,5 vùng tối, −2,2 trung tông, −0,7 vùng sáng), còn Nostalgic Neg hơi ngả hồng-vàng. Giảm đỏ và giảm nhẹ xanh dương để kéo về lục mà không làm trắng bị vàng.",
-        "Highlight −1, DR200: film tương phản nhẹ, vùng sáng chuyển dài; Nostalgic Neg vốn đã mềm nên Shadow giữ 0.",
+        "Reala Ace: xét màu trung tính (không phụ thuộc cảnh chụp), giả lập này khớp ảnh scan nhất (độ lệch còn 0,97 sau khi chỉnh WB, Nostalgic Neg là 1,75); trắng giữ sạch, không bị ngả vàng.",
+        "Color +2 với Color Chrome FX Strong: so với Provia, ảnh scan đẩy màu ấm (đỏ, cam) mạnh hơn nhiều so với lá xanh và trời, điều Reala Ace tự nó không làm. FX Strong làm sâu các màu ấm bão hòa; nếu thấy quá rực thì hạ về Weak hoặc Color +1.",
+        "WB Daylight với Red −2, Blue −2: vùng trung tính của ảnh scan ngả lục (a* −2,5 vùng tối, −2,2 trung tông) và hơi vàng, nên giảm đỏ và xanh dương để thêm chút lục-vàng nhẹ.",
+        "Highlight −1, DR200: Reala Ace có vùng sáng cứng, còn film tương phản nhẹ và vùng sáng chuyển dài.",
         "Bù sáng +1/3 đến +2/3 EV: ảnh scan sáng (P95 L* 97), film chịu dư sáng tốt còn thiếu sáng thì đen hẳn.",
-        "Color Chrome FX Weak giữ chi tiết màu đỏ đậm; FX Blue Off vì trời nhạt hơn Provia."
+        "FX Blue Off vì trời nhạt hơn Provia; Grain Weak, Small cho film ISO 100 hạt mịn."
       ],
-      "avoid": "Thiếu sáng và đèn sợi đốt trong nhà, vì film thật ISO 100 và cân bằng cho ánh sáng ngày. Chỉnh theo số đo ảnh scan, chưa thử trên máy thật."
+      "avoid": "Thiếu sáng và đèn sợi đốt trong nhà, vì film thật ISO 100 và cân bằng cho ánh sáng ngày. Chỉnh theo số đo ảnh scan, chưa thử trên máy thật. Cần Reala Ace (X-T5 firmware 4.00 trở lên)."
     }
   },
   "kodak-portra-400-v2": {

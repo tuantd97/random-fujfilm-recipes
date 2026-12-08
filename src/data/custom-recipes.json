@@ -1,44 +1,5 @@
 [
   {
-    "slug": "lucky-color-200",
-    "name": "Lucky Color 200",
-    "emulates": "Lucky Color 200 (2025 C200)",
-    "description": "A warm Classic Negative recipe after China Lucky's revived C200 film: a light yellow cast, rich orange-golds and orange-reds, teal-cyan, pale low-saturation blues, green-tinted shadows and noticeable grain.",
-    "scenes": [
-      "Daylight",
-      "Midday sun",
-      "Vivid color",
-      "Street"
-    ],
-    "categories": [
-      "street-photography",
-      "travel"
-    ],
-    "settings": [
-      { "name": "Film Simulation", "value": "Classic Negative" },
-      { "name": "Dynamic Range", "value": "DR200" },
-      { "name": "Highlight", "value": "+1" },
-      { "name": "Shadow", "value": "+1" },
-      { "name": "Color", "value": "+1" },
-      { "name": "White Balance", "value": "Daylight (5500K)" },
-      { "name": "WB Shift", "value": "Red +1 · Blue −2" },
-      { "name": "Color Chrome FX", "value": "Strong" },
-      { "name": "Color Chrome FX Blue", "value": "Off" },
-      { "name": "Sharpness", "value": "0" },
-      { "name": "Noise Reduction", "value": "−2" },
-      { "name": "Clarity", "value": "0" },
-      { "name": "Grain Effect", "value": "Strong, Small" },
-      { "name": "ISO", "value": "Auto, up to ISO 3200" },
-      { "name": "Exposure Comp.", "value": "0" }
-    ],
-    "cameras": [
-      "X100VI", "X-T5", "X-T50", "X-E5", "X-M5", "X-H2", "X-H2S", "X-S20",
-      "X-S10", "X-E4", "X-Pro3", "X-T4", "X100V", "X-T30 II"
-    ],
-    "sourceUrl": "https://shootitwithfilm.com/lucky-200-film-review/",
-    "custom": true
-  },
-  {
     "slug": "agfa-vista-100",
     "name": "Agfa Vista 100",
     "emulates": "Agfa Vista 100",
@@ -274,37 +235,6 @@
     "custom": true
   },
   {
-    "slug": "lucky-color-400",
-    "name": "Lucky Color 400",
-    "emulates": "Lucky Color 400 (2026 C400)",
-    "description": "A warm Classic Negative recipe after China Lucky's new C400 film: a yellow-golden cast, deep orange-reds and bright yellow-greens, warm whites, deep, cool-blue shadows with highlights that mostly roll off, pale skies and visible fine grain.",
-    "scenes": ["Daylight", "Vivid color", "Warm tones", "Travel"],
-    "categories": ["travel", "street-photography", "golden-hour"],
-    "settings": [
-      { "name": "Film Simulation", "value": "Classic Negative" },
-      { "name": "Dynamic Range", "value": "DR200" },
-      { "name": "Highlight", "value": "0" },
-      { "name": "Shadow", "value": "+2" },
-      { "name": "Color", "value": "+1" },
-      { "name": "White Balance", "value": "Daylight (5500K)" },
-      { "name": "WB Shift", "value": "Red +1 · Blue −3" },
-      { "name": "Color Chrome FX", "value": "Strong" },
-      { "name": "Color Chrome FX Blue", "value": "Weak" },
-      { "name": "Sharpness", "value": "−1" },
-      { "name": "Noise Reduction", "value": "−2" },
-      { "name": "Clarity", "value": "0" },
-      { "name": "Grain Effect", "value": "Strong, Small" },
-      { "name": "ISO", "value": "Auto, up to ISO 6400" },
-      { "name": "Exposure Comp.", "value": "0" }
-    ],
-    "cameras": [
-      "X100VI", "X-T5", "X-T50", "X-E5", "X-M5", "X-H2", "X-H2S", "X-S20",
-      "X-S10", "X-E4", "X-Pro3", "X-T4", "X100V", "X-T30 II"
-    ],
-    "sourceUrl": "https://www.35mmc.com/31/05/2026/lucky-color-400-5-frames-with-this-soon-to-be-released-film/",
-    "custom": true
-  },
-  {
     "slug": "fuji-superia-premium-400",
     "name": "Superia Premium 400",
     "emulates": "Fujifilm Superia Premium 400",
@@ -492,42 +422,6 @@
     "custom": true
   },
   {
-    "slug": "fujicolor-100",
-    "name": "Fujicolor 100",
-    "emulates": "Fujifilm Fujicolor 100",
-    "description": "A Reala Ace recipe after 15 Fujicolor 100 scans: bright, airy exposures with clean near-neutral whites, a slight yellow-green lean in midtones and shadows, colours that are bright but restrained, reds that still pop against soft greens, pale skies, medium-low contrast with a long highlight roll-off and fine grain.",
-    "scenes": [
-      "Daylight",
-      "Midday sun",
-      "Travel",
-      "Everyday"
-    ],
-    "categories": [
-      "travel",
-      "everyday"
-    ],
-    "settings": [
-      { "name": "Film Simulation", "value": "Reala Ace" },
-      { "name": "Dynamic Range", "value": "DR200" },
-      { "name": "Highlight", "value": "−1" },
-      { "name": "Shadow", "value": "0" },
-      { "name": "Color", "value": "0" },
-      { "name": "White Balance", "value": "Auto" },
-      { "name": "WB Shift", "value": "Red 0 · Blue −1" },
-      { "name": "Color Chrome FX", "value": "Weak" },
-      { "name": "Color Chrome FX Blue", "value": "Off" },
-      { "name": "Sharpness", "value": "0" },
-      { "name": "Noise Reduction", "value": "−4" },
-      { "name": "Clarity", "value": "0" },
-      { "name": "Grain Effect", "value": "Weak, Small" },
-      { "name": "ISO", "value": "Auto, ISO 250–1600 (DR200 needs ISO 250+)" },
-      { "name": "Exposure Comp.", "value": "+1/3 to +2/3 EV" }
-    ],
-    "cameras": ["X100VI", "X-T5", "X-T50", "X-E5", "X-M5", "X-H2", "X-H2S", "X-S20"],
-    "sourceUrl": "https://thedarkroom.com/film/fujicolor-100/photo-gallery/",
-    "custom": true
-  },
-  {
     "slug": "fujicolor-200-v2",
     "name": "Fujicolor 200 v2",
     "emulates": "Fujicolor 200",
@@ -651,10 +545,10 @@
     "custom": true
   },
   {
-    "slug": "fujicolor-100-v2",
-    "name": "Fujicolor 100 v2",
+    "slug": "fujicolor-100",
+    "name": "Fujicolor 100",
     "emulates": "Fujifilm Fujicolor 100",
-    "description": "A Nostalgic Negative recipe re-fitted to 15 Fujicolor 100 scans against a side-by-side chart of every film simulation versus Provia: warm colours (reds, oranges, skin) stronger than cool ones, greens kept natural and leaning slightly yellow, paler skies, near-neutral highlights with a faint green-olive lean in the shadows, mild contrast, bright exposures and fine grain.",
+    "description": "A Reala Ace recipe fitted to 15 Fujicolor 100 scans against a side-by-side chart of every film simulation versus Provia: clean near-neutral whites with a faint green lean in the shadows, warm colours (reds, oranges, skin) pushed with Color Chrome FX Strong, natural greens, pale skies, mild contrast, bright exposures and fine grain.",
     "scenes": [
       "Daylight",
       "Midday sun",
@@ -666,14 +560,14 @@
       "everyday"
     ],
     "settings": [
-      { "name": "Film Simulation", "value": "Nostalgic Negative" },
+      { "name": "Film Simulation", "value": "Reala Ace" },
       { "name": "Dynamic Range", "value": "DR200" },
       { "name": "Highlight", "value": "−1" },
       { "name": "Shadow", "value": "0" },
       { "name": "Color", "value": "+2" },
       { "name": "White Balance", "value": "Daylight (5500K)" },
-      { "name": "WB Shift", "value": "Red −2 · Blue −1" },
-      { "name": "Color Chrome FX", "value": "Weak" },
+      { "name": "WB Shift", "value": "Red −2 · Blue −2" },
+      { "name": "Color Chrome FX", "value": "Strong" },
       { "name": "Color Chrome FX Blue", "value": "Off" },
       { "name": "Sharpness", "value": "0" },
       { "name": "Noise Reduction", "value": "−4" },
@@ -921,6 +815,68 @@
     ],
     "cameras": ["X-T5", "X100VI", "X-T50", "X-E5", "X-M5", "X-H2", "X-H2S", "X-S20"],
     "sourceUrl": "https://thedarkroom.com/film/portra-800/",
+    "custom": true
+  },
+  {
+    "slug": "lucky-color-200",
+    "name": "Lucky Color 200",
+    "emulates": "Lucky Color 200 (2025 C200)",
+    "description": "A Classic Negative recipe after China Lucky's revived C200, fitted to The Darkroom's lab scans: green-tinted shadows, yellow-green midtones, warm highlights, lifted blacks, rich orange-golds and pale blues.",
+    "scenes": ["Daylight", "Overcast", "Warm tones", "Street"],
+    "categories": ["street-photography", "travel", "overcast"],
+    "settings": [
+      { "name": "Film Simulation", "value": "Classic Negative" },
+      { "name": "Dynamic Range", "value": "DR200" },
+      { "name": "Highlight", "value": "+1" },
+      { "name": "Shadow", "value": "−2" },
+      { "name": "Color", "value": "+2" },
+      { "name": "White Balance", "value": "Daylight (5500K)" },
+      { "name": "WB Shift", "value": "Red −1 · Blue −4" },
+      { "name": "Color Chrome FX", "value": "Strong" },
+      { "name": "Color Chrome FX Blue", "value": "Off" },
+      { "name": "Sharpness", "value": "0" },
+      { "name": "Noise Reduction", "value": "−2" },
+      { "name": "Clarity", "value": "0" },
+      { "name": "Grain Effect", "value": "Strong, Small" },
+      { "name": "ISO", "value": "Auto, ISO 250–3200 (DR200 needs ISO 250+)" },
+      { "name": "Exposure Comp.", "value": "0" }
+    ],
+    "cameras": [
+      "X100VI", "X-T5", "X-T50", "X-E5", "X-M5", "X-H2", "X-H2S", "X-S20",
+      "X-S10", "X-E4", "X-Pro3", "X-T4", "X100V", "X-T30 II"
+    ],
+    "sourceUrl": "https://thedarkroom.com/film/lucky-color-200/",
+    "custom": true
+  },
+  {
+    "slug": "lucky-color-400",
+    "name": "Lucky Color 400",
+    "emulates": "Lucky Color 400 (2026 C400)",
+    "description": "A Classic Negative recipe after China Lucky's new C400, fitted to The Darkroom's lab scans: yellow midtones and highlights, cool-blue shadows, slightly lifted blacks, vivid orange-reds and yellow-greens, pale skies.",
+    "scenes": ["Daylight", "Overcast", "Warm tones", "Travel"],
+    "categories": ["travel", "street-photography", "overcast"],
+    "settings": [
+      { "name": "Film Simulation", "value": "Classic Negative" },
+      { "name": "Dynamic Range", "value": "DR200" },
+      { "name": "Highlight", "value": "0" },
+      { "name": "Shadow", "value": "−1" },
+      { "name": "Color", "value": "+2" },
+      { "name": "White Balance", "value": "Daylight (5500K)" },
+      { "name": "WB Shift", "value": "Red −1 · Blue −3" },
+      { "name": "Color Chrome FX", "value": "Strong" },
+      { "name": "Color Chrome FX Blue", "value": "Weak" },
+      { "name": "Sharpness", "value": "−1" },
+      { "name": "Noise Reduction", "value": "−2" },
+      { "name": "Clarity", "value": "0" },
+      { "name": "Grain Effect", "value": "Strong, Small" },
+      { "name": "ISO", "value": "Auto, ISO 250–6400 (DR200 needs ISO 250+)" },
+      { "name": "Exposure Comp.", "value": "0" }
+    ],
+    "cameras": [
+      "X100VI", "X-T5", "X-T50", "X-E5", "X-M5", "X-H2", "X-H2S", "X-S20",
+      "X-S10", "X-E4", "X-Pro3", "X-T4", "X100V", "X-T30 II"
+    ],
+    "sourceUrl": "https://thedarkroom.com/film/lucky-color-400/",
     "custom": true
   },
   {
