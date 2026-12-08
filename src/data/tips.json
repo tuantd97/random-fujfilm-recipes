@@ -1292,7 +1292,7 @@
         "Color 0 and Color Chrome FX Weak: FX Weak deepens the oranges and warm reds Portra is known for, while Color stays at 0 so greens and skies stay muted like the scans.",
         "Color Chrome FX Blue Off: Portra skies are pale and lean cyan (hue about 243° vs 264° in Provia); deepening blues would move away from that.",
         "Shadow −2, Highlight −1, Clarity −2: Portra's blacks are clearly lifted (5th-percentile brightness about 24 of 255 vs about 8 in Classic Negative), while its bright tones end at a similar level (95th percentile about 220 vs 217), so Shadow takes the bigger cut and Highlight −1 only softens the roll-off.",
-        "DR400 (your choice): it protects highlights and gives Portra's soft shoulder, but it needs ISO 640 or higher, so there is more noise than DR200 in dim light. The scans alone would be fine with DR200 (79% of frames have under 3% of pixels near white), so if you want a lower ISO floor, drop to DR200 and keep the other settings.",
+        "DR200: 79% of the Portra frames have under 3% of pixels near white (median 0.2%) and the 95th-percentile brightness is about 220 of 255, so DR200 with Highlight −1 is enough, and ISO can go down to 250. Switch to DR400 (ISO 500+) for harsh midday sun with bright sky.",
         "Daylight WB keeps skin consistent from frame to frame outdoors. Switch to Auto WB (same shift) indoors, under mixed light or with flash: Daylight under tungsten turns very yellow, a common complaint about Portra on The Darkroom page too.",
         "Exposure 0 to +1/3 EV: use +2/3 EV for the bright, airy 'overexposed Portra' look on skin."
       ],
@@ -1306,7 +1306,7 @@
         "Color 0 và Color Chrome FX Weak: FX Weak làm đậm cam và đỏ ấm đặc trưng của Portra, còn Color giữ 0 để lá cây và trời vẫn nhạt như ảnh scan.",
         "Color Chrome FX Blue Off: trời của Portra nhạt và ngả xanh lơ (hue khoảng 243° so với 264° ở Provia); làm đậm màu xanh sẽ xa hơn vẻ đó.",
         "Shadow −2, Highlight −1, Clarity −2: vùng đen của Portra được nâng rõ (độ sáng phân vị 5 khoảng 24/255 so với khoảng 8 ở Classic Negative), còn vùng sáng kết thúc ở mức tương tự (phân vị 95 khoảng 220 so với 217), nên Shadow giảm mạnh hơn, Highlight −1 chỉ để vùng sáng chuyển mềm.",
-        "DR400 (theo lựa chọn của bạn): giữ chi tiết vùng sáng tốt và cho phần vai highlight mềm như Portra, nhưng cần ISO 640 trở lên nên nhiễu nhiều hơn DR200 khi thiếu sáng. Riêng ảnh scan thì DR200 là đủ (79% số ảnh có dưới 3% điểm ảnh gần trắng); nếu muốn ISO thấp hơn thì hạ về DR200 và giữ nguyên các thông số khác.",
+        "DR200: 79% số ảnh Portra có dưới 3% điểm ảnh gần trắng (trung vị 0,2%) và độ sáng phân vị 95 khoảng 220/255, nên DR200 cùng Highlight −1 là đủ, ISO xuống được 250. Nắng gắt giữa trưa với trời sáng thì chuyển DR400 (ISO 500 trở lên).",
         "WB Daylight giữ màu da đồng đều giữa các tấm khi chụp ngoài trời. Chuyển sang WB Auto (giữ nguyên shift) khi chụp trong nhà, ánh sáng hỗn hợp hoặc dùng flash: Daylight dưới đèn sợi đốt sẽ rất vàng, trang The Darkroom cũng có người phản ánh điều này với Portra.",
         "Bù sáng 0 đến +1/3 EV: dùng +2/3 EV nếu muốn kiểu 'Portra dư sáng' sáng và trong trên da."
       ],
