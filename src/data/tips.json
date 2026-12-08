@@ -1045,24 +1045,26 @@
     "en": {
       "bestFor": "Sunny-day travel and street, outdoor portraits, scenes with strong reds (cars, walls, signs).",
       "tips": [
-        "Expose 0 to +1/3 EV and don't overexpose: the real film turns pale and pastel when overexposed, and its blues are weak under overcast skies.",
-        "WB Shift Red +2, Blue −3 warms gently: in the sample scans highlights stay near neutral (median R−B about 12/255) while midtones run warm.",
-        "Color +2 with Color Chrome FX Strong: median saturation across 68 scans is moderate (about 0.31), yet reds such as trucks and vans still stand out.",
-        "Highlight −1, Shadow 0 with DR200: contrast stays medium, neither crushed nor flat. Skies lean slightly cyan.",
-        "Grain Weak, Small: The Darkroom describes the grain as fine and sharp, similar to Ektar 100."
+        "Classic Chrome because skies are the deciding trait: in 70 film scans skies sit at a Lab hue of about 246° (pale cyan) versus 269° on Provia, and Classic Chrome is the most cyan of the colour sims (about 255°). WB can't move skies that way.",
+        "Color +3 with Color Chrome FX Strong: the film's overall saturation is close to Provia and its reds are stronger, while Classic Chrome mutes both, so colour is pushed back up.",
+        "WB Shift Red +1, Blue −4: highlights and greens lean warmer and yellower than Provia in the scans, without a red cast.",
+        "Highlight 0, Shadow −1 with DR200: the scans keep Provia-like contrast with lifted blacks, softer than Classic Chrome's deep shadows.",
+        "Color Chrome FX Blue Off: the film's skies are paler than Classic Chrome's, so blues are not deepened.",
+        "Expose 0 to +1/3 EV and don't overexpose: the real film turns pale and pastel when overexposed, and its blues are weak under overcast skies."
       ],
-      "avoid": "Overcast or indoor light tends to look grey. Tuned from scan measurements and The Darkroom's film description, not yet tested on a real body."
+      "avoid": "Overcast or indoor light tends to look grey. Fitted from scan measurements and the sims-vs-Provia chart (different scenes, so the comparison is relative), not yet tested on a real body."
     },
     "vi": {
       "bestFor": "Du lịch và phố ban ngày có nắng, chân dung ngoài trời, cảnh có màu đỏ nổi (xe, tường, biển hiệu).",
       "tips": [
-        "Bù sáng 0 đến +1/3 EV và đừng dư sáng: phim thật nhạt thành pastel khi dư sáng, và màu xanh dương yếu dưới trời âm u.",
-        "WB Shift Red +2, Blue −3 chỉ ấm nhẹ: trong ảnh scan, vùng sáng gần trung tính (R−B trung vị khoảng 12/255) còn trung tông ngả ấm.",
-        "Color +2 với Color Chrome FX Strong: độ bão hòa trung vị của 68 ảnh scan ở mức vừa (khoảng 0,31), nhưng màu đỏ như xe tải, xe van vẫn nổi.",
-        "Highlight −1, Shadow 0 với DR200: tương phản ở mức vừa, không bị đè cũng không phẳng. Trời hơi ngả cyan.",
-        "Grain Weak, Small: The Darkroom mô tả hạt mịn và nét, giống Ektar 100."
+        "Chọn Classic Chrome vì màu trời là điểm quyết định: trong 70 ảnh scan film, trời có hue Lab khoảng 246° (cyan nhạt) so với 269° của Provia, và Classic Chrome là giả lập màu có trời cyan nhất (khoảng 255°). WB không chỉnh được hướng này.",
+        "Color +3 với Color Chrome FX Strong: độ bão hòa chung của film gần bằng Provia và đỏ còn mạnh hơn, trong khi Classic Chrome làm nhạt cả hai, nên cần đẩy màu lên lại.",
+        "WB Shift Red +1, Blue −4: trong ảnh scan, vùng sáng và lá cây ấm và vàng hơn Provia nhưng không ngả đỏ.",
+        "Highlight 0, Shadow −1 với DR200: ảnh scan có tương phản ngang Provia và vùng tối được nâng, mềm hơn vùng tối đặc của Classic Chrome.",
+        "Color Chrome FX Blue Off: trời trong film nhạt hơn Classic Chrome nên không làm đậm thêm màu xanh dương.",
+        "Bù sáng 0 đến +1/3 EV và đừng dư sáng: phim thật nhạt thành pastel khi dư sáng, và màu xanh dương yếu dưới trời âm u."
       ],
-      "avoid": "Trời âm u hoặc trong nhà dễ cho màu xám. Chỉnh theo số đo ảnh scan và mô tả film của The Darkroom, chưa thử trên máy thật."
+      "avoid": "Trời âm u hoặc trong nhà dễ cho màu xám. Chỉnh theo số đo ảnh scan và bảng so sánh giả lập với Provia (cảnh khác nhau nên chỉ so tương đối), chưa thử trên máy thật."
     }
   },
   "cinestill-50d-v2": {
