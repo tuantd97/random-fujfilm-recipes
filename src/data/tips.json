@@ -1097,26 +1097,26 @@
     "en": {
       "bestFor": "Night streets and mixed artificial light: neon signs, shop fronts, gas stations, streetlights, bars and concerts.",
       "tips": [
-        "Kelvin 3200K matches the film's tungsten balance: warm bulbs and sodium lamps stay orange (in the night scans oranges and reds are about 44% of all saturated pixels), while LED and fluorescent light turns cool.",
-        "Classic Negative instead of Classic Chrome: in the night scans neutral surfaces lean green (a* about −6 to −7.5 in mids and light tones), close to Classic Negative's green-cyan cast, and its hard tone curve gives the deep blacks the scans show (median brightness L* about 15).",
-        "WB Shift Red −1, Blue −1 nudges neutrals toward green and keeps Classic Negative's highlights from going magenta under tungsten; the scans' bright tones are green, not pink (a* about −4).",
-        "Color +2 and Color Chrome FX Weak: neon reds and magentas are the most saturated colors in the scans (median chroma about 49), but everyday surfaces stay muted (median chroma about 9).",
-        "Clarity −2 softens the glow around light sources a little. Real red halation can't be made in camera; a light diffusion or halation filter gets closer.",
-        "In daylight, The Darkroom suggests an 85 filter or rating the film at ISO 500. The camera equivalent is switching WB to Daylight (5500K) and keeping the shifts."
+        "Why Classic Negative: compared against every Fujifilm sim beside Provia, the film's colour balance (red/orange strong, yellow normal, greens and skies weak) matched Classic Negative best in day frames, night frames and all 132 together. It is also the only sim that shifts reds toward orange (+7°, film +12°) and greens off-hue (+14°, film +10°).",
+        "Color +3 and Color Chrome FX Strong: even after Classic Negative, the scans need about 1.4× more chroma in reds and oranges (daylight frames), so neon and warm lamps stay deep without clipping.",
+        "Kelvin 3200K matches the film's tungsten balance: bulbs and sodium lamps stay orange, LED and fluorescent light turns cool. In daylight switch to Daylight (5500K), which is what the 85 filter The Darkroom suggests does on film.",
+        "WB Shift Red −2, Blue −1: the scans' neutrals are green (a* about −3 in mids and highlights), while Classic Negative's highlights lean magenta (+3), so the shift pulls them green.",
+        "Shadow −1: in daylight frames the film's darkest 5% sits at L* 6.8, while Classic Negative crushes it to about 2. Night frames still get deep blacks from the scene itself.",
+        "Clarity −2 softens the glow around lights a little. Real red halation can't be made in camera; a diffusion or halation filter gets closer."
       ],
-      "avoid": "Daylight scenes with the 3200K white balance, which turn strongly blue. Tuned from scan measurements and The Darkroom's description, not yet tested on a real body. Scans are about 1000 px, too small to judge grain, so Grain Strong, Large is a starting point. Clarity slows down saving each shot."
+      "avoid": "Daylight scenes with the 3200K white balance, which turn strongly blue. Tuned from scan measurements and a sims-vs-Provia comparison, not yet tested on a real body. Scans are about 1000 px, too small to judge grain. Clarity slows down saving each shot."
     },
     "vi": {
       "bestFor": "Phố đêm và ánh sáng nhân tạo hỗn hợp: biển neon, mặt tiền cửa hàng, cây xăng, đèn đường, quán bar và buổi diễn.",
       "tips": [
-        "Kelvin 3200K khớp với cân bằng tungsten của film: bóng đèn sợi đốt và đèn natri vẫn cam ấm (trong ảnh scan đêm, cam và đỏ chiếm khoảng 44% các điểm ảnh đậm màu), còn đèn LED và huỳnh quang ngả lạnh.",
-        "Dùng Classic Negative thay vì Classic Chrome: trong ảnh scan đêm, bề mặt trung tính ngả lục (a* khoảng −6 đến −7,5 ở trung tông và vùng sáng), gần với sắc lục–lơ của Classic Negative, và đường tông cứng của nó tạo vùng đen sâu như ảnh scan (độ sáng trung vị L* khoảng 15).",
-        "WB Shift Red −1, Blue −1 đẩy màu trung tính về phía lục và giữ vùng sáng của Classic Negative không bị ngả hồng dưới đèn tungsten; vùng sáng trong ảnh scan ngả lục chứ không hồng (a* khoảng −4).",
-        "Color +2 và Color Chrome FX Weak: đỏ và hồng tím của neon là màu đậm nhất trong ảnh scan (chroma trung vị khoảng 49), còn bề mặt thường ngày vẫn dịu (chroma trung vị khoảng 9).",
-        "Clarity −2 làm quầng sáng quanh nguồn đèn mềm hơn một chút. Quầng đỏ (halation) thật không tạo được trong máy; kính diffusion hoặc filter halation sẽ gần hơn.",
-        "Ban ngày, The Darkroom khuyên dùng filter 85 hoặc chụp film ở ISO 500. Trên máy, tương đương là đổi WB sang Daylight (5500K) và giữ nguyên phần shift."
+        "Vì sao Classic Negative: so với tất cả giả lập Fujifilm đặt cạnh Provia, cân bằng màu của film (đỏ/cam mạnh, vàng bình thường, xanh lá và trời yếu) khớp Classic Negative nhất, cả ở ảnh ngày, ảnh đêm và toàn bộ 132 ảnh. Đây cũng là giả lập duy nhất đẩy đỏ về phía cam (+7°, film +12°) và làm lệch tông xanh lá (+14°, film +10°).",
+        "Color +3 và Color Chrome FX Strong: dù đã dùng Classic Negative, ảnh scan vẫn cần đậm hơn khoảng 1,4 lần ở đỏ và cam (ảnh ban ngày), để neon và đèn ấm vẫn sâu mà không bị cháy màu.",
+        "Kelvin 3200K khớp với cân bằng tungsten của film: bóng đèn sợi đốt và đèn natri vẫn cam, đèn LED và huỳnh quang ngả lạnh. Ban ngày đổi sang Daylight (5500K), tương đương filter 85 mà The Darkroom khuyên dùng với film.",
+        "WB Shift Red −2, Blue −1: màu trung tính trong ảnh scan ngả lục (a* khoảng −3 ở trung tông và vùng sáng), còn vùng sáng của Classic Negative ngả hồng (+3), nên cần kéo về phía lục.",
+        "Shadow −1: ở ảnh ban ngày, 5% vùng tối nhất của film ở mức L* 6,8, còn Classic Negative ép xuống khoảng 2. Ảnh đêm vẫn có vùng đen sâu nhờ chính khung cảnh.",
+        "Clarity −2 làm quầng sáng quanh đèn mềm hơn một chút. Quầng đỏ (halation) thật không tạo được trong máy; kính diffusion hoặc filter halation sẽ gần hơn."
       ],
-      "avoid": "Cảnh ban ngày với WB 3200K, ảnh sẽ xanh lam rất nặng. Chỉnh theo số đo ảnh scan và mô tả của The Darkroom, chưa thử trên máy thật. Ảnh scan chỉ khoảng 1000 px, quá nhỏ để đánh giá hạt, nên Grain Strong, Large chỉ là điểm khởi đầu. Clarity làm máy lưu ảnh chậm hơn."
+      "avoid": "Cảnh ban ngày với WB 3200K, ảnh sẽ xanh lam rất nặng. Chỉnh theo số đo ảnh scan và bảng so sánh giả lập với Provia, chưa thử trên máy thật. Ảnh scan chỉ khoảng 1000 px, quá nhỏ để đánh giá hạt. Clarity làm máy lưu ảnh chậm hơn."
     }
   },
   "fujicolor-100": {
