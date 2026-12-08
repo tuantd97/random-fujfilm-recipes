@@ -1226,5 +1226,29 @@
       ],
       "avoid": "Trong nhà thiếu sáng và ngày âm u không có flash, ảnh dễ xỉn và đục; với WB Daylight, đèn sợi đốt sẽ rất cam. Chỉnh theo số đo ảnh scan, chưa thử trên máy thật; ảnh scan nhỏ nên thông số hạt chỉ là điểm khởi đầu."
     }
+  },
+  "fuji-superia-premium-400-v2": {
+    "en": {
+      "bestFor": "Green landscapes, travel and everyday daylight, bright overcast or open shade; expose on the bright side.",
+      "tips": [
+        "Why Classic Negative: Fujifilm based it on Superia, and the colour of greys in the scans backs that up. Classic Negative is the only simulation whose shadows are already green, and after one WB shift it matches the scans' shadows, mid-tones and highlights more closely than any other simulation (Nostalgic Negative fits worst, because its warm highlights and warm shadows go the opposite way).",
+        "WB Shift Red −2, Blue −2: the scans' greys sit about 2 a* greener and 1 to 2 b* yellower than Classic Negative across all tones, so whites lose Classic Negative's magenta-blue tint and shadows turn green like the film.",
+        "DR400, Highlight −1, Shadow −1: stock Classic Negative is hard and crushes blacks (darkest 5% near L* 2); the scans are softer with lifted blacks (near L* 8). +1/3 to +2/3 EV for the bright look; the blown white skies in the Hawaii scans come from the scan.",
+        "Color +1, Color Chrome FX Weak, FX Blue Off. Classic Negative mutes greens (about 0.6× Provia) while the scans' foliage looks fresh and saturated, so raise Color to +2 for green landscapes. Skies on the film are pale cyan, as on Classic Negative.",
+        "Grain Weak, Small: Fujifilm rates the film RMS 4. The uploaded scans are too small to judge grain."
+      ],
+      "avoid": "Night and mixed artificial light, and scenes where you want deep blue skies. Needs Classic Negative and Clarity (X-Trans IV/V). Fitted from measured film scans and a simulation comparison, not tested on a real body."
+    },
+    "vi": {
+      "bestFor": "Phong cảnh cây cỏ, du lịch và ảnh đời thường ban ngày, trời âm u sáng hoặc bóng râm; nên chụp dư sáng nhẹ.",
+      "tips": [
+        "Vì sao Classic Negative: Fujifilm dựa giả lập này trên Superia, và màu xám trong ảnh scan xác nhận điều đó. Classic Negative là giả lập duy nhất có bóng tối sẵn ngả xanh lá, và sau một lần chỉnh WB nó khớp vùng tối, tông giữa và vùng sáng của film sát hơn mọi giả lập khác (Nostalgic Negative khớp kém nhất vì vùng sáng và vùng tối ấm, ngược hướng với film).",
+        "WB Shift Red −2, Blue −2: màu xám trong ảnh scan xanh lá hơn khoảng 2 a* và vàng hơn 1 đến 2 b* so với Classic Negative ở mọi vùng tông, nên màu trắng bỏ được ánh hồng-lam của Classic Negative và bóng tối ngả xanh lá như film.",
+        "DR400, Highlight −1, Shadow −1: Classic Negative gốc tương phản gắt và đè đen (5% tối nhất ở khoảng L* 2); ảnh scan mềm hơn, vùng đen nâng (khoảng L* 8). Bù +1/3 đến +2/3 EV cho vẻ sáng; trời trắng cháy trong ảnh Hawaii là do khâu scan.",
+        "Color +1, Color Chrome FX Weak, tắt FX Blue. Classic Negative làm xanh lá nhạt đi (khoảng 0,6 lần Provia) trong khi lá cây trên film tươi và đậm, nên chụp phong cảnh cây cỏ thì tăng Color lên +2. Trời trên film là cyan nhạt, giống Classic Negative.",
+        "Grain Weak, Small: Fujifilm ghi độ hạt RMS 4. Ảnh gửi lên quá nhỏ để đánh giá hạt."
+      ],
+      "avoid": "Ban đêm và ánh đèn hỗn hợp, hoặc khi muốn trời xanh đậm. Cần Classic Negative và Clarity (X-Trans IV/V). Công thức khớp từ số đo ảnh scan film và bảng so sánh giả lập, chưa thử trên máy thật."
+    }
   }
 }
