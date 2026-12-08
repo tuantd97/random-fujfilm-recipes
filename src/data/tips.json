@@ -1312,5 +1312,33 @@
       ],
       "avoid": "Đèn sợi đốt và flash trong nhà khi để WB Daylight (rất vàng; hãy dùng Auto). Ảnh scan và ảnh mẫu giả lập là các cảnh khác nhau nên mức tuyệt đối chỉ gần đúng: nếu thấy quá lục thì thử Red −1, quá vàng thì Blue −2. Chưa thử trên máy thật. Ảnh scan là JPEG nhỏ nên Grain Weak, Small chỉ là điểm khởi đầu."
     }
+  },
+  "kodak-ultramax-400-v2": {
+    "en": {
+      "bestFor": "Everyday snapshots, travel and people in sunlight or golden hour; also works with on-camera flash. The Darkroom notes it loses vibrancy on grey days.",
+      "tips": [
+        "Why Classic Negative: compared with Provia, Ultramax's colour balance is rich oranges and reds with muted greens and skies (Ultramax/Provia chroma: orange 1.54, red 1.28, yellow 1.19, sky 0.68, green 0.62). Of the ten colour simulations measured on identical SOOC scenes, Classic Negative has the closest pattern (orange 1.18, red 1.14, yellow 0.86, sky 0.81, green 0.62) and won in 300 of 300 resamples of the scans; Nostalgic Negative is second but keeps greens too strong (0.91). It also pushes reds toward orange (+7° hue) like Ultramax (+9°). WB and Color can't recreate that balance, so the simulation has to supply it.",
+        "Color +1 and Color Chrome FX Weak: the scans are about 11% more saturated overall than Classic Negative, and their oranges are stronger still, so Color +1 lifts everything a little and FX Weak deepens the reds and oranges. FX Blue stays Off because Ultramax skies are pale and lean cyan (hue about 245° vs 266° in Provia).",
+        "WB Shift Red −1 · Blue −3: Classic Negative's neutrals go from green shadows (a* −2.4) to magenta highlights (a* +2.7) with almost no yellow in the mid-tones (b* −0.1). Ultramax neutrals are yellow-warm throughout (b* +2 to +4) and very slightly green (a* about −1). Blue −3 adds the yellow warmth; Red −1 takes out the pink cast in bright tones.",
+        "Does Red −1 make it cold? Only a little. Red − moves toward cyan, which takes away pink rather than warmth; the yellow warmth comes from Blue −3. Ultramax's warmth in these scans is yellow-gold, not red-pink, so R−1/B−3 is closer than a red push. If you want it warmer and pinker (like the older Ultramax recipe in this repo with Red +2 · Blue −5), try Red 0 · Blue −4.",
+        "Shadow −2, Highlight −1: the scans have lifted blacks (5th-percentile brightness about 27 of 255 vs about 8 in Classic Negative), while bright tones end a bit below it (95th percentile about 220 vs about 227).",
+        "DR200: only 8% of the scans have more than 3% of pixels near white, so DR400 isn't needed; DR200 keeps ISO down at 250.",
+        "Grain Strong, Small: Ultramax grain is more visible than pro films but fine-structured. Exposure +1/3 to +2/3 EV: the film handles overexposure well and the scans are bright."
+      ],
+      "avoid": "Tungsten indoors with Daylight WB (very yellow; use Auto WB with the same shift there). The scans and the simulation samples show different scenes, so absolute levels are approximate: if it looks too yellow, try Blue −2; if too green, Red 0. Not yet tested on a real body; the scans are small JPEGs, so grain is a starting point."
+    },
+    "vi": {
+      "bestFor": "Ảnh đời thường, du lịch và người dưới nắng hoặc giờ vàng; cũng hợp chụp flash gắn máy. Trang The Darkroom lưu ý film kém rực vào ngày trời xám.",
+      "tips": [
+        "Vì sao chọn Classic Negative: so với Provia, cân bằng màu của Ultramax là cam và đỏ đậm, còn lá cây và trời nhạt (tỷ lệ chroma Ultramax/Provia: cam 1,54, đỏ 1,28, vàng 1,19, trời 0,68, lá 0,62). Trong mười giả lập màu đo trên cùng khung hình JPEG gốc, Classic Negative có kiểu phân bố gần nhất (cam 1,18, đỏ 1,14, vàng 0,86, trời 0,81, lá 0,62) và thắng 300/300 lần lấy mẫu lại; Nostalgic Negative đứng thứ hai nhưng giữ lá cây quá đậm (0,91). Classic Negative cũng đẩy đỏ sang cam (hue +7°) giống Ultramax (+9°). WB và Color không tạo lại được cân bằng này nên phải chọn đúng giả lập.",
+        "Color +1 và Color Chrome FX Weak: ảnh scan đậm hơn Classic Negative khoảng 11% nói chung, riêng cam còn đậm hơn nữa, nên Color +1 nâng nhẹ toàn bộ và FX Weak làm đậm đỏ, cam. FX Blue để Off vì trời của Ultramax nhạt và ngả xanh lơ (hue khoảng 245° so với 266° ở Provia).",
+        "WB Shift Red −1 · Blue −3: trung tính của Classic Negative đi từ vùng tối ngả lục (a* −2,4) đến vùng sáng ngả hồng (a* +2,7), trung tông gần như không có vàng (b* −0,1). Trung tính của Ultramax ngả vàng ấm suốt dải (b* +2 đến +4) và hơi lục rất nhẹ (a* khoảng −1). Blue −3 thêm độ ấm vàng, Red −1 bỏ sắc hồng ở vùng sáng.",
+        "Red −1 có làm ảnh lạnh không? Chỉ một chút. Red − đẩy về phía xanh lơ, tức là bớt hồng chứ không bớt ấm; độ ấm vàng đến từ Blue −3. Độ ấm của Ultramax trong các ảnh scan là vàng-vàng kim, không phải đỏ-hồng, nên R−1/B−3 gần hơn là đẩy đỏ. Nếu muốn ấm và hồng hơn (như công thức Ultramax cũ trong repo với Red +2 · Blue −5), thử Red 0 · Blue −4.",
+        "Shadow −2, Highlight −1: ảnh scan có vùng đen được nâng (độ sáng phân vị 5 khoảng 27/255 so với khoảng 8 ở Classic Negative), còn vùng sáng kết thúc thấp hơn một chút (phân vị 95 khoảng 220 so với khoảng 227).",
+        "DR200: chỉ 8% ảnh scan có trên 3% điểm ảnh gần trắng, nên không cần DR400; DR200 cho phép ISO thấp đến 250.",
+        "Grain Strong, Small: hạt Ultramax rõ hơn film chuyên nghiệp nhưng cấu trúc mịn. Bù sáng +1/3 đến +2/3 EV: film chịu dư sáng tốt và ảnh scan khá sáng."
+      ],
+      "avoid": "Đèn sợi đốt trong nhà khi để WB Daylight (rất vàng; dùng WB Auto với cùng shift). Ảnh scan và ảnh mẫu giả lập là các cảnh khác nhau nên mức tuyệt đối chỉ gần đúng: nếu quá vàng thử Blue −2, quá lục thử Red 0. Chưa thử trên máy thật; ảnh scan là JPEG nhỏ nên hạt chỉ là điểm khởi đầu."
+    }
   }
 }
