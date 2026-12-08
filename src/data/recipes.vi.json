@@ -193,5 +193,8 @@
   },
   "kodak-ultramax-400-v2": {
     "description": "Classic Negative phỏng theo 210 ảnh scan Kodak Ultramax 400, giả lập nền được chọn bằng cách so ảnh scan với ảnh JPEG gốc của mọi giả lập màu: đỏ và cam ấm đậm, lá cây xanh nhạt, trời nhạt ngả xanh lơ, trung tính ngả vàng ấm từ vùng tối đến vùng sáng, vùng đen được nâng, hạt rõ."
+  },
+  "kodak-portra-800-v2": {
+    "description": "Nostalgic Negative phỏng theo 60 ảnh scan Kodak Portra 800, giả lập nền được chọn bằng cách so ảnh scan với ảnh JPEG gốc của mọi giả lập màu: màu xám ấm ngả vàng mà không ám hồng, cam và vàng đậm, lá cây nhạt, trời nhạt ngả xanh lơ, vùng đen được nâng nhưng không bệt, vùng sáng chuyển mềm và hạt rõ nhưng gọn."
   }
 }
