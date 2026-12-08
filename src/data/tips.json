@@ -1442,5 +1442,33 @@
       ],
       "avoid": "Nắng gắt giữa trưa với trời xanh đậm: trời xanh lơ nhạt của film khó tái hiện trong điều kiện đó. Dưới đèn sợi đốt thì chuyển sang WB Auto, giữ nguyên shift. Ảnh scan và ảnh mẫu giả lập là các cảnh khác nhau nên mức tuyệt đối chỉ gần đúng. Chưa thử trên máy thật. Ảnh scan là JPEG nhỏ nên độ hạt là theo gu."
     }
+  },
+  "provia-100f-v2": {
+    "en": {
+      "bestFor": "Portraits and evenly lit daylight scenes: open shade, bright overcast, travel and everyday colour. The Darkroom calls Provia 100F the most versatile Fuji slide film and its favourite slide film for portraits, because skin does not shift red.",
+      "tips": [
+        "Why Provia / Standard: Fujifilm modelled this simulation on Provia 100F itself, and the scans agree with it. Ranked against every simulation on identical SOOC scenes, Provia matches the film's contrast best (L* spread 24.1 vs the film's 23.6) and needs almost no Color change (×0.92). No other simulation wins clearly: the 32 scans come from many cameras, scanners and labs, and their grey tints scatter by ±5 a*/b* from frame to frame, far more than the gaps between simulations.",
+        "Runner-up on greys only: Eterna fits the scans' grey tints most closely (error 0.39 vs Provia 1.25), but it would need about +30% Color, and its flat, lifted cinema look is the opposite of a slide film that The Darkroom's reviewers describe as having strong saturation and contrast with blacks that stay black. Classic Chrome is close on greys too, but it is more muted and cooler in character.",
+        "WB Daylight, Red 0 · Blue +1: the scans' greys are slightly green in the shadows, neutral in the midtones and slightly cool in the highlights (a*, b*: shadows −2.0, +1.1; mids 0.0, −0.6; highlights +1.4, −2.4). Provia's own greys sit about 1.4 b* warmer, about one step of Blue. The red-green gap (−0.6 a*) is below one step, so Red stays at 0.",
+        "Color 0: relative to Provia the scans' saturation is about the same (×0.92 overall), which fits The Darkroom's 'medium saturation'. Per-colour ratios (oranges 1.43×, greens 0.70×, skies 0.69×) mostly reflect different scenes, so they were not used to push single colours.",
+        "Highlight 0 · Shadow 0 with DR200 (ISO 250+ on the X-T5): the tonal spread already matches. 18% of the scans clip more than 1% of their pixels, so DR200 protects highlights a little the way a careful slide shooter does. For a punchier, more contrasty slide look try Highlight +1 · Shadow +1, as in the original Provia 100F recipe.",
+        "Color Chrome FX Weak adds a little depth to saturated reds and oranges; FX Blue Off because skies in the scans are not deeper than Provia's.",
+        "Grain Off: a Darkroom reviewer praises its lack of grain, and the scans show none visible. Exposure −1/3 to 0 EV: slide film handles overexposure poorly, although one reviewer found about a stop over still works."
+      ],
+      "avoid": "Hard midday light with deep shadows, where slide film's narrow latitude shows; use DR400 (ISO 500+) there. Indoor tungsten light: switch to Auto WB with the same shift. The scans and the simulation samples show different scenes, so levels are approximate. Not yet tested on a real body. The scans are ~1000px JPEGs, so grain is a matter of taste."
+    },
+    "vi": {
+      "bestFor": "Chân dung và cảnh ban ngày ánh sáng đều: bóng râm, trời âm u sáng, du lịch và màu đời thường. The Darkroom gọi Provia 100F là film slide linh hoạt nhất của Fuji và là film slide họ thích nhất cho chân dung, vì da không bị ngả đỏ.",
+      "tips": [
+        "Vì sao chọn Provia / Standard: Fujifilm xây dựng giả lập này dựa trên chính Provia 100F, và ảnh scan cũng khớp. Khi xếp hạng với mọi giả lập trên cùng cảnh JPEG gốc, Provia khớp độ tương phản nhất (độ trải L* 24,1 so với film 23,6) và gần như không cần chỉnh Color (×0,92). Không giả lập nào thắng rõ rệt: 32 ảnh scan đến từ nhiều máy, máy scan và lab khác nhau, màu xám lệch ±5 đơn vị a*/b* giữa các ảnh, lớn hơn nhiều so với chênh lệch giữa các giả lập.",
+        "Á quân nếu chỉ xét màu xám: Eterna khớp sắc xám của ảnh scan nhất (sai số 0,39 so với Provia 1,25), nhưng phải tăng Color khoảng 30%, và chất cinema phẳng, vùng đen nâng của Eterna ngược với một film slide mà người dùng trên The Darkroom mô tả là bão hòa và tương phản mạnh, vùng đen vẫn đen. Classic Chrome cũng gần về màu xám nhưng nhạt màu và lạnh hơn về tính cách.",
+        "WB Daylight, Red 0 · Blue +1: màu xám trong ảnh scan hơi xanh lá ở vùng tối, trung tính ở trung tông và hơi lạnh ở vùng sáng (a*, b*: vùng tối −2,0, +1,1; trung tông 0,0, −0,6; vùng sáng +1,4, −2,4). Màu xám của Provia ấm hơn khoảng 1,4 đơn vị b*, tức khoảng một nấc Blue. Lệch đỏ–xanh lá (−0,6 a*) chưa tới một nấc nên giữ Red 0.",
+        "Color 0: so với Provia, độ bão hòa của ảnh scan gần như tương đương (×0,92), khớp với mô tả \"độ bão hòa vừa phải\" của The Darkroom. Tỷ lệ từng màu (cam 1,43 lần, lá cây 0,70 lần, trời 0,69 lần) chủ yếu do cảnh khác nhau nên không dùng để đẩy riêng màu nào.",
+        "Highlight 0 · Shadow 0 với DR200 (ISO 250 trở lên trên X-T5): dải tông đã khớp sẵn. 18% ảnh scan có trên 1% điểm ảnh bị cháy sáng, nên DR200 giữ vùng sáng một chút như người chụp slide cẩn thận. Muốn slide gắt và tương phản hơn thì thử Highlight +1 · Shadow +1, giống công thức Provia 100F gốc.",
+        "Color Chrome FX Weak thêm chút chiều sâu cho đỏ và cam bão hòa; FX Blue Off vì trời trong ảnh scan không đậm hơn Provia.",
+        "Tắt Grain: một người dùng trên The Darkroom khen film gần như không có hạt, và ảnh scan cũng không thấy hạt. Bù sáng −1/3 đến 0 EV: film slide chịu dư sáng kém, dù một người dùng thấy dư khoảng 1 stop vẫn ổn."
+      ],
+      "avoid": "Nắng gắt giữa trưa với bóng đổ sâu, nơi latitude hẹp của film slide lộ rõ; khi đó dùng DR400 (ISO 500 trở lên). Đèn sợi đốt trong nhà: chuyển WB Auto, giữ nguyên shift. Ảnh scan và ảnh mẫu giả lập là các cảnh khác nhau nên mức tuyệt đối chỉ gần đúng. Chưa thử trên máy thật. Ảnh scan là JPEG khoảng 1000px nên độ hạt là theo gu."
+    }
   }
 }
