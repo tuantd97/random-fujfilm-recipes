@@ -1164,5 +1164,39 @@
       ],
       "avoid": "Trong nhà thiếu sáng và đèn sợi đốt, ảnh sẽ vàng cam rất nặng. Chỉnh theo số đo ảnh scan, chưa thử trên máy thật. Ảnh scan lẫn cả bản C200 cũ do Fuji sản xuất và bản sau 2022, lại nhỏ, nên Grain Weak, Small chỉ là điểm khởi đầu."
     }
+  },
+  "kodak-gold-200-v2": {
+    "en": {
+      "bestFor": "Daylight and late-afternoon sun: travel, beaches, street, family snapshots and warm outdoor portraits.",
+      "tips": [
+        "Tuned on all 186 Kodak Gold 200 scans supplied (177 mixed sources plus 9 developed by The Darkroom), against straight-out-of-camera JPEGs of every simulation next to Provia on 3 identical scenes (Film Simulation Comparator).",
+        "Classic Negative as the base because it matches Gold's colour balance best, which WB and Color can't change: relative to Provia, Gold's oranges are much stronger (about ×1.6) and yellows stronger (×1.25), while greens (×0.8) and skies (×0.7) are held back. Classic Negative is the only simulation that lifts oranges (×1.11) while cutting greens (×0.65) and skies (×0.77). Nostalgic Negative comes second: warmer, but it keeps greens and skies close to Provia and warms highlights more than Gold does.",
+        "Classic Negative also leans shadows and midtones slightly green (a* about −0.9 / −0.7 vs Provia), as Gold's neutrals do (a* about −1.4 / −0.9).",
+        "WB Shift Red −1 · Blue −3: across all 186 scans Gold's neutrals are yellower than Provia's, most of all in the midtones (b* about +4.5 vs +0.4; shadows +4.9 vs +3.6; highlights +1.9 vs −1.0), and lean a touch green (a* about −0.8 vs +1.2 in midtones). Blue −3 adds that gold; Red −1 adds the green lean and trims Classic Negative's magenta highlights. The 9 Darkroom scans alone are warmer, so try Blue −4 if you want that look.",
+        "Color +2: Classic Negative is about 15% less saturated than Provia, and Gold needs about 20% more colour than Classic Negative gives once the hue balance matches.",
+        "Highlight −2 with DR200: Classic Negative brightens highlights sharply (95th percentile about 16/255 above Provia) and adds contrast; the scans are bright but roll off (99th percentile about 240/255, 15 of 186 frames clip more than 5%), so DR400 isn't needed.",
+        "Shadow −2: Gold's blacks are lifted (5th percentile about 26/255), unlike Classic Negative's hard shadows.",
+        "Expose +1/3 to +2/3 EV: the scans are bright and Gold handles overexposure far better than underexposure.",
+        "Daylight WB, like the daylight-balanced film: warm light comes out warm and shade cooler. Switch to Auto in overcast or shade if it looks too blue.",
+        "Color Chrome FX Weak deepens oranges and reds; FX Blue Off keeps skies muted. Grain Strong, Small for the noticeable 35mm grain."
+      ],
+      "avoid": "Dim indoor light: the real film is ISO 200 and turns orange under tungsten, and Daylight WB will do the same. Built from scan measurements, not yet tested on a real camera."
+    },
+    "vi": {
+      "bestFor": "Ánh sáng ban ngày và nắng chiều: du lịch, biển, đường phố, ảnh gia đình và chân dung ngoài trời tông ấm.",
+      "tips": [
+        "Chỉnh theo toàn bộ 186 ảnh scan Kodak Gold 200 (177 ảnh từ nhiều nguồn và 9 ảnh do The Darkroom tráng), đối chiếu với ảnh JPEG xuất thẳng từ máy của từng giả lập đặt cạnh Provia trên cùng 3 cảnh (Film Simulation Comparator).",
+        "Chọn Classic Negative làm nền vì nó khớp nhất với cân bằng màu của Gold, thứ mà WB và Color không thay đổi được: so với Provia, cam của Gold đậm hơn nhiều (khoảng ×1,6), vàng đậm hơn (×1,25), còn lá cây (×0,8) và trời (×0,7) được tiết chế. Classic Negative là giả lập duy nhất tăng cam (×1,11) đồng thời giảm lá cây (×0,65) và trời (×0,77). Nostalgic Negative đứng thứ hai: ấm hơn, nhưng giữ lá cây và trời gần như Provia và làm vùng sáng ấm hơn Gold.",
+        "Classic Negative cũng làm vùng tối và trung tông hơi ngả lục (a* khoảng −0,9 / −0,7 so với Provia), giống vùng trung tính của Gold (a* khoảng −1,4 / −0,9).",
+        "WB Shift Red −1 · Blue −3: trên cả 186 ảnh scan, vùng trung tính của Gold vàng hơn Provia, rõ nhất ở trung tông (b* khoảng +4,5 so với +0,4; vùng tối +4,9 so với +3,6; vùng sáng +1,9 so với −1,0), và hơi ngả lục (a* khoảng −0,8 so với +1,2 ở trung tông). Blue −3 tạo sắc vàng óng; Red −1 thêm chút lục và giảm ánh hồng ở vùng sáng của Classic Negative. Riêng 9 ảnh Darkroom ấm hơn, nên thử Blue −4 nếu muốn chất đó.",
+        "Color +2: Classic Negative nhạt hơn Provia khoảng 15%, và Gold cần đậm hơn mức Classic Negative cho ra khoảng 20% khi đã khớp cân bằng màu.",
+        "Highlight −2 cùng DR200: Classic Negative đẩy vùng sáng lên mạnh (phân vị 95 cao hơn Provia khoảng 16/255) và tăng tương phản; ảnh scan sáng nhưng chuyển mềm (phân vị 99 khoảng 240/255, 15/186 ảnh cháy quá 5%) nên không cần DR400.",
+        "Shadow −2: vùng đen của Gold được nâng (phân vị 5 khoảng 26/255), khác với vùng tối cứng của Classic Negative.",
+        "Bù sáng +1/3 đến +2/3 EV: ảnh scan sáng và Gold chịu dư sáng tốt hơn nhiều so với thiếu sáng.",
+        "WB Daylight giống film cân bằng ánh sáng ngày: ánh sáng ấm ra ấm, bóng râm ra mát hơn. Chuyển sang Auto khi trời âm u hoặc trong bóng râm nếu thấy ảnh quá xanh.",
+        "Color Chrome FX Weak làm cam và đỏ sâu hơn; FX Blue Off để trời nhạt. Grain Strong, Small cho hạt film 35mm rõ."
+      ],
+      "avoid": "Trong nhà thiếu sáng: film thật ISO 200 và ngả cam dưới đèn sợi đốt, WB Daylight cũng vậy. Dựng từ số đo ảnh scan, chưa thử trên máy thật."
+    }
   }
 }
