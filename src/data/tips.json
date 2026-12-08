@@ -1528,5 +1528,33 @@
       ],
       "avoid": "Không dành cho kiểu Tri-X push rất gắt, hạt dữ: dùng công thức Acros Street (Acros+R, Shadow +3). Ảnh scan đến từ nhiều máy, lab và máy scan khác nhau và là ảnh cỡ web, nên mức tông chỉ gần đúng và độ hạt phần nào theo gu. Ảnh scan và ảnh mẫu giả lập là các cảnh khác nhau. Chưa thử trên máy thật."
     }
+  },
+  "kodak-tmax-400-v2": {
+    "en": {
+      "bestFor": "Architecture, cityscapes, travel, portraits and everyday black-and-white where you want clean detail rather than grit: daylight, open shade, overcast and bright interiors. It also suits night street work when you want a smoother result than Tri-X.",
+      "tips": [
+        "Why Acros: all 64 scans are neutral grey (59 have no measurable colour, the rest only a faint scanner tone of 2–9 levels R−B). On the three SOOC sample scenes, Acros is a little contrastier than Monochrome (standard deviation 65.7 vs 63.3, 61.6 vs 60.0, 58.2 vs 57.2 out of 255) and darkens the lower mid-tones (25th percentile 49 vs 55 on the flower scene). The T-Max scans are contrastier than either (median standard deviation 71.6), so Acros is the closer base. Monochrome is the flatter digital look.",
+        "Why no filter: in 16 daylight scans with sky, the top of the frame sits at a median 0.88 of the 99th-percentile brightness, i.e. pale, near-white skies as with unfiltered panchromatic film. In the samples, Ye and R darken the sky (0.64 and 0.60) while plain Acros and Acros+G stay at about 0.68–0.69. Use Acros+Ye or +R only if you shoot T-Max with a yellow or red filter.",
+        "Highlight 0, Shadow +1, DR200: the scans are a bit softer than the Tri-X scans (median standard deviation 71.6 vs 74), while the 95th percentile is the same (236.5 vs 237). The Darkroom describes T-Max 400 as having smoother highlights and more controlled shadows than Tri-X, so this recipe keeps Highlight at 0 (Tri-X v2 uses +1) to let bright tones roll off gently, and keeps Shadow +1 for the deep blacks seen in the scans (median 5th percentile 18 out of 255). DR200 protects the highlights. The Highlight choice rests on the description more than on the numbers; use +1 for a punchier result.",
+        "Grain Weak, Small: The Darkroom rates T-Max 400 as fine-grained for an ISO 400 film, finer than Tri-X; a crop of a 120 lab scan shows smooth tones with no visible clumps. The uploaded scans are web-size (at most 1545 px), so grain size could not be measured directly. Tri-X v2 uses Strong, Large; this is the clean end of the scale.",
+        "Sharpness +1, Clarity 0, NR −2: T-Grain film is known for sharp detail, so edge sharpness is raised one step, while Clarity stays at 0 for smooth mid-tones (and no extra processing delay). NR −2 keeps fine texture without the grittier look of NR −4 used for Tri-X.",
+        "Colour settings: Color is not used in Acros; keep Monochromatic Color at WC 0 · MG 0 because the scans are neutral. White Balance has almost no effect in B&W; Daylight is listed for consistency.",
+        "Exposure 0 to +1/3 EV: The Darkroom advises metering for the mid-tones or shadows to avoid underexposure, and the scans sit bright (median brightness 134 out of 255). ISO up to 3200: T-Max 400 pushes well, but keeping ISO lower preserves the fine-grain character."
+      ],
+      "avoid": "Not for a gritty, high-contrast look: use Tri-X 400 v2 or the Acros Street recipe for that. The scans come from many cameras, labs and scanners and are web-size, so tone levels are approximate and grain is judged from the description. The scans and the simulation samples show different scenes. Not yet tested on a real body."
+    },
+    "vi": {
+      "bestFor": "Kiến trúc, cảnh phố, du lịch, chân dung và ảnh đời thường đen trắng khi bạn muốn chi tiết sạch thay vì gai góc: nắng, bóng râm, trời âm u và trong nhà sáng. Cũng hợp chụp đường phố ban đêm khi muốn ảnh mượt hơn Tri-X.",
+      "tips": [
+        "Vì sao chọn Acros: cả 64 ảnh scan đều xám trung tính (59 ảnh không có màu đo được, số còn lại chỉ ngả nhẹ do máy scan, R−B 2–9 mức). Trên ba cảnh mẫu JPEG gốc, Acros tương phản hơn Monochrome một chút (độ lệch chuẩn 65,7 so với 63,3; 61,6 so với 60,0; 58,2 so với 57,2 trên thang 255) và tối vùng trung tông thấp hơn (phân vị 25 là 49 so với 55 ở cảnh hoa). Ảnh scan T-Max tương phản hơn cả hai (độ lệch chuẩn trung vị 71,6), nên Acros là nền gần hơn. Monochrome là kiểu phẳng của ảnh số.",
+        "Vì sao không dùng kính lọc: ở 16 ảnh scan ban ngày có trời, phần trên khung có độ sáng trung vị bằng 0,88 lần phân vị 99, tức trời nhạt, gần trắng như film toàn sắc chụp không kính lọc. Trong ảnh mẫu, Ye và R làm tối trời (0,64 và 0,60), còn Acros thường và Acros+G giữ khoảng 0,68–0,69. Chỉ dùng Acros+Ye hoặc +R nếu bạn hay gắn kính lọc vàng hoặc đỏ khi chụp T-Max.",
+        "Highlight 0, Shadow +1, DR200: ảnh scan mềm hơn ảnh scan Tri-X một chút (độ lệch chuẩn trung vị 71,6 so với 74), còn phân vị 95 thì như nhau (236,5 so với 237). The Darkroom mô tả T-Max 400 có vùng sáng mượt hơn và vùng tối được kiểm soát hơn Tri-X, nên công thức giữ Highlight 0 (Tri-X v2 dùng +1) để vùng sáng chuyển tông nhẹ, và giữ Shadow +1 cho màu đen sâu thấy trong ảnh scan (phân vị 5 trung vị 18 trên 255). DR200 giữ vùng sáng. Lựa chọn Highlight dựa vào mô tả nhiều hơn số liệu; muốn gắt hơn thì dùng +1.",
+        "Grain Weak, Small: The Darkroom đánh giá T-Max 400 hạt mịn so với film ISO 400, mịn hơn Tri-X; phóng to một ảnh scan film 120 của lab thấy tông mượt, không có cụm hạt rõ. Ảnh scan được gửi là cỡ web (tối đa 1545 px) nên không đo trực tiếp được cỡ hạt. Tri-X v2 dùng Strong, Large; đây là đầu sạch của thang.",
+        "Sharpness +1, Clarity 0, NR −2: film T-Grain nổi tiếng nét, nên tăng độ nét cạnh một nấc, còn Clarity để 0 cho trung tông mượt (và máy không bị chậm khi xử lý). NR −2 giữ chi tiết nhỏ mà không gai như NR −4 của Tri-X.",
+        "Thiết lập màu: Acros không dùng Color; để Monochromatic Color WC 0 · MG 0 vì ảnh scan trung tính. Cân bằng trắng gần như không ảnh hưởng ảnh đen trắng; ghi Daylight cho thống nhất.",
+        "Phơi sáng 0 đến +1/3 EV: The Darkroom khuyên đo sáng theo trung tông hoặc vùng tối để tránh thiếu sáng, và ảnh scan khá sáng (độ sáng trung vị 134 trên 255). ISO tới 3200: T-Max 400 push tốt, nhưng giữ ISO thấp hơn để giữ chất hạt mịn."
+      ],
+      "avoid": "Không dành cho kiểu gai góc, tương phản rất mạnh: khi đó dùng Tri-X 400 v2 hoặc Acros Street. Ảnh scan đến từ nhiều máy, lab và máy scan khác nhau và là ảnh cỡ web, nên mức tông chỉ gần đúng và độ hạt được đánh giá theo mô tả. Ảnh scan và ảnh mẫu giả lập là các cảnh khác nhau. Chưa thử trên máy thật."
+    }
   }
 }
