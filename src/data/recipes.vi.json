@@ -193,5 +193,8 @@
   },
   "fuji-superia-xtra-400-v2": {
     "description": "Classic Negative phỏng theo 212 ảnh scan Fujifilm Superia X-TRA 400, giả lập nền được chọn bằng cách so ảnh scan với ảnh JPEG gốc của mọi giả lập màu: vùng tối ngả xanh lá, vùng sáng gần trung tính hơi ánh hồng tím, cam và đỏ đậm, lá cây nhạt hơi ngả vàng, trời xanh đậm, tương phản vừa với vùng đen được nâng và hạt mịn."
+  },
+  "kodak-ektar-100-v2": {
+    "description": "Classic Chrome phỏng theo 150 ảnh scan Kodak Ektar 100, giả lập nền được chọn bằng cách so ảnh scan với ảnh JPEG gốc của mọi giả lập màu: cam và đỏ đậm, trời xanh sâu hơi ngả xanh lơ, lá cây hơi ngả vàng, màu xám gần trung tính hơi ngả xanh lá, chi tiết sắc nét và gần như không có hạt."
   }
 }
