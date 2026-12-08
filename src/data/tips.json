@@ -1169,34 +1169,32 @@
     "en": {
       "bestFor": "Daylight and late-afternoon sun: travel, beaches, street, family snapshots and warm outdoor portraits.",
       "tips": [
-        "Tuned on 9 Kodak Gold 200 scans developed and scanned by The Darkroom, compared with 4 of Fujifilm's own Classic Negative sample JPEGs (their settings are not published).",
-        "Expose +2/3 to +1 EV: the Darkroom scans are bright (median 153/255, versus about 90 in the Classic Negative samples). Gold handles overexposure far better than underexposure.",
-        "Classic Negative fits: 6 of the 9 scans have slightly magenta highlights (a* about +1) and the shadows lean a little green (a* about −1.4), the same signature Classic Negative has. Classic Chrome was ruled out because it mutes the reds and greens that are strong in these scans.",
-        "Color +2: the scans are more saturated overall than the Classic Negative samples (median chroma 16 vs 10.5), with stronger greens (31 vs 25) and reds (39 vs 36), while oranges (32 vs 44) and skies (12 vs 25) are weaker. The blue shift below also pales the skies.",
-        "Highlight −2 with DR200: Classic Negative has very hard highlights; the scans are bright but roll off (99th percentile 240/255, only 2 of 9 frames clip more than 5%), so DR400 isn't needed.",
-        "Shadow −2: Classic Negative crushes blacks (5th percentile about 7/255 in the samples), while Gold's blacks are lifted (about 32/255).",
-        "WB Shift Red 0 · Blue −5: Gold's neutrals are yellow in every tone (b* about +7 in shadows, +8 in midtones, +3 to +5 in highlights), while the Classic Negative samples sit near neutral to cool (b* about −2 to +2), a gap of 5 to 8 b*. Red stays 0 because Classic Negative's highlights are already a touch more magenta than Gold's.",
+        "Tuned on 9 Kodak Gold 200 scans developed by The Darkroom, with the base simulation picked by measuring a side-by-side chart of every Fujifilm simulation shot on the same scene.",
+        "Nostalgic Negative as the base: on that chart it is the only simulation that warms neutrals in shadows, midtones and highlights at once (b* about +6 / +3 / +6), lifts the blacks the most among the warm options and gives the strongest reds while keeping greens close to Provia. Classic Negative mutes greens to about 60% of Provia and pushes shadows strongly green (a* about −5), while the Gold scans have saturated greens and only slightly green shadows (a* about −1.4).",
+        "WB Shift Red −1 · Blue −2: Gold's midtones are more yellow than Nostalgic Negative's (b* +8 vs +3) and lean a touch green (a* about −1 vs 0). Blue −2 adds the yellow; Red −1 adds the slight green and trims the magenta in highlights (a* +1.1 in the scans vs +1.8 on the chart).",
+        "Highlight 0 and Shadow 0 with DR200: Nostalgic Negative already has soft highlights and lifted shadows, matching scans that roll off (99th percentile 240/255, 2 of 9 frames clip more than 5%) and have lifted blacks (5th percentile about 32/255).",
+        "Color +1: the scans are a bit more saturated than a neutral rendering (median chroma 16), mostly in greens and reds. Skies stay pale (chroma about 12), helped by the blue shift and FX Blue Off.",
+        "Expose +1/3 to +2/3 EV: the scans are bright (median 153/255) and Gold handles overexposure far better than underexposure.",
         "Daylight WB, like the daylight-balanced film: warm light comes out warm and shade cooler. Switch to Auto in overcast or shade if it looks too blue.",
         "Color Chrome FX Weak deepens reds and greens; FX Blue Off keeps skies pale.",
         "Grain Strong, Small for the noticeable 35mm grain; drop to Weak for the finer 120 look."
       ],
-      "avoid": "Dim indoor light: the real film is ISO 200 and turns orange under tungsten, and Daylight WB will do the same. Built from scan measurements, not yet tested on a real camera."
+      "avoid": "Dim indoor light: the real film is ISO 200 and turns orange under tungsten, and Daylight WB will do the same. Built from scan measurements, not yet tested on a real camera. Needs Nostalgic Negative (X-T5 firmware 2.00 or later)."
     },
     "vi": {
       "bestFor": "Ánh sáng ban ngày và nắng chiều: du lịch, biển, đường phố, ảnh gia đình và chân dung ngoài trời tông ấm.",
       "tips": [
-        "Chỉnh theo 9 ảnh scan Kodak Gold 200 do The Darkroom tráng và scan, so với 4 ảnh mẫu Classic Negative của chính Fujifilm (không công bố thông số).",
-        "Bù sáng +2/3 đến +1 EV: ảnh scan của Darkroom rất sáng (trung vị 153/255, ảnh mẫu Classic Negative khoảng 90). Gold chịu dư sáng tốt hơn nhiều so với thiếu sáng.",
-        "Classic Negative hợp: 6/9 ảnh scan có vùng sáng hơi ánh hồng (a* khoảng +1) và vùng tối hơi ngả lục (a* khoảng −1,4), đúng đặc trưng của Classic Negative. Không chọn Classic Chrome vì giả lập đó nén màu đỏ và lá cây, vốn đậm trong các ảnh này.",
-        "Color +2: ảnh scan đậm màu hơn ảnh mẫu Classic Negative (chroma trung vị 16 so với 10,5), lá cây (31 so với 25) và đỏ (39 so với 36) đậm hơn, còn cam (32 so với 44) và trời (12 so với 25) nhạt hơn. WB shift ngả vàng bên dưới cũng làm trời nhạt đi.",
-        "Highlight −2 cùng DR200: Classic Negative có vùng sáng rất cứng; ảnh scan sáng nhưng chuyển mềm (phân vị 99 là 240/255, chỉ 2/9 ảnh cháy quá 5%) nên không cần DR400.",
-        "Shadow −2: Classic Negative dìm đen rất sâu (phân vị 5 khoảng 7/255 trong ảnh mẫu), còn vùng đen của Gold được nâng (khoảng 32/255).",
-        "WB Shift Red 0 · Blue −5: vùng trung tính của Gold ngả vàng ở mọi vùng (b* khoảng +7 ở vùng tối, +8 ở trung tông, +3 đến +5 ở vùng sáng), còn ảnh mẫu Classic Negative gần trung tính hoặc hơi lạnh (b* khoảng −2 đến +2), lệch 5 đến 8 b*. Red để 0 vì vùng sáng của Classic Negative vốn đã hồng hơn Gold một chút.",
+        "Chỉnh theo 9 ảnh scan Kodak Gold 200 do The Darkroom tráng; giả lập nền được chọn bằng cách đo ảnh so sánh tất cả giả lập Fujifilm trên cùng một cảnh.",
+        "Nostalgic Negative làm nền: trên ảnh so sánh, đây là giả lập duy nhất làm ấm vùng trung tính ở cả vùng tối, trung tông và vùng sáng (b* khoảng +6 / +3 / +6), nâng vùng đen nhiều nhất trong nhóm tông ấm và cho đỏ đậm nhất mà lá cây vẫn gần Provia. Classic Negative làm lá cây nhạt còn khoảng 60% so với Provia và kéo vùng tối ngả lục mạnh (a* khoảng −5), trong khi ảnh Gold có lá cây đậm và vùng tối chỉ hơi ngả lục (a* khoảng −1,4).",
+        "WB Shift Red −1 · Blue −2: trung tông của Gold vàng hơn Nostalgic Negative (b* +8 so với +3) và hơi ngả lục (a* khoảng −1 so với 0). Blue −2 thêm vàng; Red −1 thêm chút lục và giảm ánh hồng ở vùng sáng (a* +1,1 trong ảnh scan so với +1,8 trên ảnh so sánh).",
+        "Highlight 0 và Shadow 0 cùng DR200: Nostalgic Negative vốn có vùng sáng mềm và vùng tối nâng, khớp với ảnh scan chuyển mềm ở vùng sáng (phân vị 99 là 240/255, 2/9 ảnh cháy quá 5%) và vùng đen được nâng (phân vị 5 khoảng 32/255).",
+        "Color +1: ảnh scan đậm màu hơn mức trung tính một chút (chroma trung vị 16), chủ yếu ở lá cây và đỏ. Trời vẫn nhạt (chroma khoảng 12), nhờ WB shift ngả vàng và FX Blue Off.",
+        "Bù sáng +1/3 đến +2/3 EV: ảnh scan sáng (trung vị 153/255) và Gold chịu dư sáng tốt hơn nhiều so với thiếu sáng.",
         "WB Daylight giống film cân bằng ánh sáng ngày: ánh sáng ấm ra ấm, bóng râm ra mát hơn. Chuyển sang Auto khi trời âm u hoặc trong bóng râm nếu thấy ảnh quá xanh.",
         "Color Chrome FX Weak làm đỏ và lá cây sâu hơn; FX Blue Off để trời nhạt.",
         "Grain Strong, Small cho hạt film 35mm rõ; giảm xuống Weak nếu muốn chất mịn của bản 120."
       ],
-      "avoid": "Trong nhà thiếu sáng: film thật ISO 200 và ngả cam dưới đèn sợi đốt, WB Daylight cũng vậy. Dựng từ số đo ảnh scan, chưa thử trên máy thật."
+      "avoid": "Trong nhà thiếu sáng: film thật ISO 200 và ngả cam dưới đèn sợi đốt, WB Daylight cũng vậy. Dựng từ số đo ảnh scan, chưa thử trên máy thật. Cần Nostalgic Negative (X-T5 firmware 2.00 trở lên)."
     }
   }
 }
