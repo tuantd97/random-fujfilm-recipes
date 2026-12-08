@@ -1112,5 +1112,36 @@
     ],
     "sourceUrl": "https://thedarkroom.com/film/tmax-2/",
     "custom": true
+  },
+  {
+    "slug": "ilford-hp5-plus-400-v2",
+    "name": "Ilford HP5 Plus 400 v2",
+    "emulates": "Ilford HP5 Plus 400 (box speed)",
+    "description": "An Acros recipe after 156 Ilford HP5 Plus 400 scans, compared with straight-out-of-camera Acros and Monochrome samples (with and without Ye/R/G filters): clean neutral greys, gentle medium-to-low contrast with soft highlights that rarely clip and open shadows that rarely crush, pale unfiltered skies, and clearly visible but not clumpy grain. Softer than the Tri-X 400 v2 recipe, grittier than T-Max 400 v2.",
+    "scenes": ["Black & white", "Street", "Documentary", "Portraits", "Everyday", "Overcast", "Low light"],
+    "categories": ["black-and-white", "street-photography", "portraits", "overcast"],
+    "settings": [
+      { "name": "Film Simulation", "value": "Acros" },
+      { "name": "Dynamic Range", "value": "DR400" },
+      { "name": "Highlight", "value": "−1" },
+      { "name": "Shadow", "value": "0" },
+      { "name": "Color", "value": "N/A (Monochromatic Color WC 0 · MG 0)" },
+      { "name": "White Balance", "value": "Daylight (5500K)" },
+      { "name": "WB Shift", "value": "Red 0 · Blue 0" },
+      { "name": "Color Chrome FX", "value": "Off" },
+      { "name": "Color Chrome FX Blue", "value": "Off" },
+      { "name": "Sharpness", "value": "−1" },
+      { "name": "Noise Reduction", "value": "−4" },
+      { "name": "Clarity", "value": "−1" },
+      { "name": "Grain Effect", "value": "Strong, Small" },
+      { "name": "ISO", "value": "Auto, ISO 500–6400 (DR400 needs ISO 500+)" },
+      { "name": "Exposure Comp.", "value": "0 to +1/3 EV" }
+    ],
+    "cameras": [
+      "X-T5", "X100VI", "X-T50", "X-E5", "X-M5", "X-H2", "X-H2S", "X-S20",
+      "X-Pro3", "X-T4", "X100V", "X-E4", "X-S10", "X-T30 II"
+    ],
+    "sourceUrl": "https://thedarkroom.com/film/hp5-plus-400/",
+    "custom": true
   }
 ]

@@ -216,5 +216,9 @@
   "kodak-tmax-400-v2": {
     "description": "Acros phỏng theo 64 ảnh scan Kodak T-Max 400, so với ảnh JPEG gốc của Acros và Monochrome (có và không có kính lọc Ye/R/G): xám trung tính sạch; tương phản mạnh nhưng mượt, vùng sáng sáng mà chuyển tông nhẹ nhàng, vùng tối sâu và được kiểm soát; trời nhạt như chụp không kính lọc; hạt mịn, nét. Là người anh em sạch và hiện đại hơn của công thức Tri-X 400 v2.",
     "emulates": "Kodak T-Max 400 (400TMY, đúng ISO)"
+  },
+  "ilford-hp5-plus-400-v2": {
+    "description": "Acros phỏng theo 156 ảnh scan Ilford HP5 Plus 400, so với ảnh JPEG gốc của Acros và Monochrome (có và không có kính lọc Ye/R/G): xám trung tính sạch; tương phản vừa đến thấp, vùng sáng mềm hiếm khi cháy và vùng tối mở hiếm khi bệt đen; trời nhạt như chụp không kính lọc; hạt thấy rõ nhưng không vón cục. Mềm hơn công thức Tri-X 400 v2, gai hơn T-Max 400 v2.",
+    "emulates": "Ilford HP5 Plus 400 (đúng ISO)"
   }
 }
