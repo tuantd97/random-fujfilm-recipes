@@ -196,5 +196,8 @@
   },
   "kodak-portra-800-v2": {
     "description": "Nostalgic Negative phỏng theo 60 ảnh scan Kodak Portra 800, giả lập nền được chọn bằng cách so ảnh scan với ảnh JPEG gốc của mọi giả lập màu: màu xám ấm ngả vàng mà không ám hồng, cam và vàng đậm, lá cây nhạt, trời nhạt ngả xanh lơ, vùng đen được nâng nhưng không bệt, vùng sáng chuyển mềm và hạt rõ nhưng gọn."
+  },
+  "fuji-superia-xtra-400-v2": {
+    "description": "Classic Negative phỏng theo 212 ảnh scan Fujifilm Superia X-TRA 400, giả lập nền được chọn bằng cách so ảnh scan với ảnh JPEG gốc của mọi giả lập màu: vùng tối ngả xanh lá, vùng sáng gần trung tính hơi ánh hồng tím, cam và đỏ đậm, lá cây nhạt hơi ngả vàng, trời xanh đậm, tương phản vừa với vùng đen được nâng và hạt mịn."
   }
 }

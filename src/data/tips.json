@@ -1370,5 +1370,35 @@
       ],
       "avoid": "Nắng gắt với khẩu lớn ở ISO 800 có thể phải dùng màn trập điện tử; khi đó DR200 với ISO 250 trở lên và giữ nguyên các thông số khác cũng được, vì phần lớn ảnh scan không bị cháy sáng. Ảnh scan và ảnh mẫu giả lập là các cảnh khác nhau nên mức tuyệt đối chỉ gần đúng. Chưa thử trên máy thật. Ảnh scan là JPEG nhỏ nên độ hạt là theo gu."
     }
+  },
+  "fuji-superia-xtra-400-v2": {
+    "en": {
+      "bestFor": "Everyday snapshots, travel and street in daylight or open shade, the family-album look of a consumer Fuji 400 film; also fine in dim light up to ISO 6400.",
+      "tips": [
+        "Why Classic Negative: Fujifilm says Classic Negative is based on Superia, and the scans agree. Their greys are clearly green in the shadows and near neutral in the highlights (a*, b*: shadows −4.0, +5.3; mids +0.2, +1.9; highlights +1.0, +0.7). Measured on identical SOOC scenes, Classic Negative is the only simulation with green shadows and pinker highlights, so after one WB shift it leaves by far the smallest error (0.89, vs 1.52–1.76 for Astia, Velvia, Reala Ace, Eterna, Provia, Pro Neg and Classic Chrome, and 2.12 for Nostalgic Negative). Resampling the 212 scans 300 times, it won every time.",
+        "Hue balance: compared with Provia, the film has strong oranges (film/Provia chroma 1.65), quiet greens (0.62) and blues (0.78). Classic Negative mutes greens (0.60) and blues (0.74) the same way. On this measure Nostalgic Negative is equally close, but its greens stay too strong (0.90) and its highlights turn yellow (b* +2.3 vs the film's +0.7), so it loses on the greys. The scans and the simulation samples show different scenes, so these ratios are only a rough guide.",
+        "One gap Classic Negative can't close: the film's greens lean about 15° more toward yellow than Classic Negative's teal-leaning greens. Blue −2 in the WB shift helps a little.",
+        "WB Shift Red −2 · Blue −2: Classic Negative's highlights lean magenta (a* +3.0) while the film's are nearly neutral (+1.0), and its mids are a little less yellow (b* +0.1 vs +1.9). Red −2 removes the magenta and Blue −2 adds the yellow back, so the overall warmth stays about the same. For a warmer look use Red −1 · Blue −3; for the cooler, greener Superia look use Red −2 · Blue −1.",
+        "Color +1: overall the film is about 1.1× as saturated as Classic Negative. Color Chrome FX Weak deepens the oranges and reds; FX Blue Off because skies are already a deep blue in Classic Negative.",
+        "DR400 with ISO 500 or higher: 37% of the scans have over 1% of pixels near white (skies, windows, flash), yet highlights roll off softly. DR400 needs ISO 500+ on the X-T5, close to the film's own ISO 400. DR200 at ISO 250+ also works, because most frames don't clip. Highlight −1 softens the roll-off.",
+        "Shadow −1: the film's blacks are lifted (5th-percentile L* about 12 vs about 2 for Classic Negative SOOC), which suits The Darkroom's 'medium contrast'. Use Shadow −2 for a flatter, faded look.",
+        "Grain Weak, Small: The Darkroom says the film has very fine grain when exposed well. Underexposed frames get much grainier, so use Strong, Small for that look. Exposure 0 to +1/3 EV, as the film has only average latitude and looks best properly exposed."
+      ],
+      "avoid": "Hard sun at wide apertures at ISO 500 may need the electronic shutter. Under tungsten light, switch to Auto WB with the same shift. The scans and the simulation samples show different scenes, so levels are approximate. Not yet tested on a real body. The scans are small JPEGs, so grain is a matter of taste."
+    },
+    "vi": {
+      "bestFor": "Ảnh đời thường, du lịch và đường phố ban ngày hoặc trong bóng râm, mang vẻ album gia đình của film Fuji 400 phổ thông; trời tối vẫn dùng được tới ISO 6400.",
+      "tips": [
+        "Vì sao chọn Classic Negative: Fujifilm nói Classic Negative dựa trên Superia, và ảnh scan cũng cho kết quả như vậy. Màu xám trong scan ngả xanh lá rõ ở vùng tối và gần trung tính ở vùng sáng (a*, b*: vùng tối −4,0, +5,3; trung tông +0,2, +1,9; vùng sáng +1,0, +0,7). Đo trên cùng khung hình JPEG gốc, Classic Negative là giả lập duy nhất có vùng tối xanh lá và vùng sáng hồng hơn, nên sau một lần chỉnh WB nó còn sai lệch nhỏ nhất, cách xa các giả lập khác (0,89, so với 1,52–1,76 của Astia, Velvia, Reala Ace, Eterna, Provia, Pro Neg và Classic Chrome, và 2,12 của Nostalgic Negative). Lấy mẫu lại ngẫu nhiên 212 ảnh scan 300 lần, lần nào nó cũng đứng đầu.",
+        "Cân bằng sắc độ: so với Provia, film có cam đậm (tỷ lệ chroma film/Provia 1,65), còn lá cây (0,62) và xanh dương (0,78) nhạt. Classic Negative cũng làm nhạt lá (0,60) và xanh dương (0,74) giống vậy. Theo thước đo này Nostalgic Negative gần ngang bằng, nhưng lá cây vẫn quá đậm (0,90) và vùng sáng ngả vàng (b* +2,3 so với +0,7 của film), nên nó thua ở màu xám. Ảnh scan và ảnh mẫu giả lập là các cảnh khác nhau, nên các tỷ lệ này chỉ để tham khảo.",
+        "Một điểm Classic Negative không khớp được: lá cây của film ngả vàng hơn khoảng 15° so với lá ngả teal của Classic Negative. Blue −2 trong WB shift giúp được một chút.",
+        "WB Shift Red −2 · Blue −2: vùng sáng của Classic Negative ngả hồng tím (a* +3,0) còn của film gần trung tính (+1,0), và trung tông của nó ít vàng hơn (b* +0,1 so với +1,9). Red −2 bỏ sắc hồng tím, Blue −2 bù lại màu vàng, nên độ ấm tổng thể gần như giữ nguyên. Muốn ấm hơn thì dùng Red −1 · Blue −3; muốn kiểu Superia lạnh và xanh hơn thì dùng Red −2 · Blue −1.",
+        "Color +1: nhìn chung film bão hòa hơn Classic Negative khoảng 1,1 lần. Color Chrome FX Weak làm đậm cam và đỏ; FX Blue Off vì trời trong Classic Negative vốn đã xanh đậm.",
+        "DR400 với ISO 500 trở lên: 37% ảnh scan có trên 1% điểm ảnh gần trắng (trời, cửa sổ, đèn flash), nhưng vùng sáng vẫn chuyển mềm. Trên X-T5, DR400 cần ISO 500 trở lên, gần với ISO 400 của film. DR200 với ISO 250 trở lên cũng được, vì phần lớn ảnh không bị cháy sáng. Highlight −1 làm vùng sáng chuyển mềm thêm.",
+        "Shadow −1: vùng đen của film được nâng (L* phân vị 5 khoảng 12 so với khoảng 2 ở Classic Negative gốc), hợp với mô tả 'tương phản vừa' của The Darkroom. Muốn phẳng và bạc màu hơn thì dùng Shadow −2.",
+        "Grain Weak, Small: The Darkroom nói film có hạt rất mịn khi đo sáng đúng. Ảnh thiếu sáng có hạt thô hơn nhiều; muốn kiểu đó thì dùng Strong, Small. Bù sáng 0 đến +1/3 EV vì film chỉ có độ dung sai trung bình và đẹp nhất khi đúng sáng."
+      ],
+      "avoid": "Nắng gắt với khẩu lớn ở ISO 500 có thể phải dùng màn trập điện tử. Dưới đèn sợi đốt thì chuyển sang WB Auto, giữ nguyên shift. Ảnh scan và ảnh mẫu giả lập là các cảnh khác nhau nên mức tuyệt đối chỉ gần đúng. Chưa thử trên máy thật. Ảnh scan là JPEG nhỏ nên độ hạt là theo gu."
+    }
   }
 }
