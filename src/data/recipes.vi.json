@@ -202,5 +202,8 @@
   },
   "fuji-pro-400h-v2": {
     "description": "Pro Neg. Std phỏng theo 45 ảnh scan Fujifilm Pro 400H (film đã ngừng sản xuất), giả lập nền được chọn bằng cách so ảnh scan với ảnh JPEG gốc của mọi giả lập màu: màu xám hơi lạnh ánh xanh bạc hà, vùng sáng trung tính, độ bão hòa thấp, da ấm, lá cây nhạt ngả vàng, trời nhạt ngả xanh lơ, vùng đen được nâng và vùng sáng sáng trong, chuyển mềm khi chụp dư sáng 1 stop."
+  },
+  "velvia-50-v2": {
+    "description": "Velvia phỏng theo 22 ảnh scan Fujifilm Velvia 50 (film dương bản), giả lập nền được chọn bằng cách so ảnh scan với ảnh JPEG gốc của mọi giả lập màu: cam và hoàng hôn rực, trời xanh đậm, màu xám hơi ngả ấm hồng, tương phản mềm hơn một chút so với JPEG Velvia gốc, vùng sáng chuyển mềm thay vì cháy, và không thấy hạt."
   }
 }
