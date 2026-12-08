@@ -196,5 +196,8 @@
   },
   "kodak-ektar-100-v2": {
     "description": "Classic Chrome phỏng theo 150 ảnh scan Kodak Ektar 100, giả lập nền được chọn bằng cách so ảnh scan với ảnh JPEG gốc của mọi giả lập màu: cam và đỏ đậm, trời xanh sâu hơi ngả xanh lơ, lá cây hơi ngả vàng, màu xám gần trung tính hơi ngả xanh lá, chi tiết sắc nét và gần như không có hạt."
+  },
+  "kodak-ektachrome-e100-v2": {
+    "description": "Velvia phỏng theo 91 ảnh scan Kodak Ektachrome E100 (film dương bản), giả lập nền được chọn bằng cách so ảnh scan với ảnh JPEG gốc của mọi giả lập màu: màu xám sạch hơi ngả lạnh từ vùng tối đến vùng sáng, trời xanh đậm hơi ngả tím, đỏ và cam đậm, lá cây được tiết chế, vùng đen sâu kiểu phim slide và hạt rất mịn."
   }
 }
