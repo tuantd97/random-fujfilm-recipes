@@ -618,7 +618,7 @@
     "slug": "fujicolor-100",
     "name": "Fujicolor 100",
     "emulates": "Fujifilm Fujicolor 100",
-    "description": "A Nostalgic Negative recipe re-fitted to 15 Fujicolor 100 scans against a side-by-side chart of every film simulation versus Provia: warm colours (reds, oranges, skin) stronger than cool ones, greens kept natural and leaning slightly yellow, paler skies, near-neutral highlights with a faint green-olive lean in the shadows, mild contrast, bright exposures and fine grain.",
+    "description": "A Reala Ace recipe fitted to 15 Fujicolor 100 scans against a side-by-side chart of every film simulation versus Provia: clean near-neutral whites with a faint green lean in the shadows, warm colours (reds, oranges, skin) pushed with Color Chrome FX Strong, natural greens, pale skies, mild contrast, bright exposures and fine grain.",
     "scenes": [
       "Daylight",
       "Midday sun",
@@ -630,14 +630,14 @@
       "everyday"
     ],
     "settings": [
-      { "name": "Film Simulation", "value": "Nostalgic Negative" },
+      { "name": "Film Simulation", "value": "Reala Ace" },
       { "name": "Dynamic Range", "value": "DR200" },
       { "name": "Highlight", "value": "−1" },
       { "name": "Shadow", "value": "0" },
       { "name": "Color", "value": "+2" },
       { "name": "White Balance", "value": "Daylight (5500K)" },
-      { "name": "WB Shift", "value": "Red −2 · Blue −1" },
-      { "name": "Color Chrome FX", "value": "Weak" },
+      { "name": "WB Shift", "value": "Red −2 · Blue −2" },
+      { "name": "Color Chrome FX", "value": "Strong" },
       { "name": "Color Chrome FX Blue", "value": "Off" },
       { "name": "Sharpness", "value": "0" },
       { "name": "Noise Reduction", "value": "−4" },
