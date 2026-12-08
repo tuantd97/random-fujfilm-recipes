@@ -991,24 +991,26 @@
     "en": {
       "bestFor": "Sunny days, golden hour and open shade: streets, wood, brick and skin; expose on the bright side.",
       "tips": [
-        "WB Shift Red 0, Blue −3 on top of Nostalgic Negative: in 50 Darkroom scans neutral greys sit yellow (b* about +4 to +6) and slightly green (a* −2 to −4), not orange, while shadows go warm brown. Nostalgic Negative already adds amber, so Red stays at 0.",
+        "Why Nostalgic Negative: in a side-by-side comparison of in-camera JPEGs of every sim against Provia, it has the yellowest neutrals of any sim in every tone (b* +2.5 to +6.4) and that lifts oranges and yellows over greens and skies, as the 50 Darkroom scans do. Classic Negative pushes shadows green (a* −3.9) and mutes yellows (0.74× Provia), the opposite of the film's warm-brown shadows and rich yellows.",
         "Shadow 0 instead of the usual −1: the scans have deeper blacks and more contrast than X-T5 frames shot on the Eterna recipe (5th-percentile L* about 9 vs 15, tonal spread about 25 vs 21).",
         "DR400 with Highlight −1: highlights roll off softly; only about 0.35% of pixels clip in the scans.",
         "Color +1 with Color Chrome FX Weak: oranges and wood are rich, greens lean yellow, blues are soft and cyan-leaning, so FX Blue stays Off.",
         "Grain Strong, Small: The Darkroom calls the grain relatively noticeable. The uploaded scans are too small to measure grain, so this follows the text.",
-        "Expose +1/3 to +2/3 EV: The Darkroom advises erring toward overexposure and metering for the shadows."
+        "WB Shift Red −1, Blue −3: film mid-greys sit at a* −2, b* +5.8, while Nostalgic Negative gives a* +0.9, b* +2.5; Red −1 removes its pinkish amber, Blue −3 adds the yellow.",
+        "Expose +2/3 to +1 EV: the scans' highlights sit about 8 L* brighter than Nostalgic Negative's (95th percentile 91 vs 83) yet barely clip, and The Darkroom advises erring toward overexposure."
       ],
       "avoid": "It can't reproduce the red halation around bright lights. Needs Nostalgic Negative (X-Trans V and X-T50/X-M5/X-S20). Tuned from measured film scans, not yet tested on a real body."
     },
     "vi": {
       "bestFor": "Ngày nắng, giờ vàng và bóng râm: phố, gỗ, gạch và da người; nên chụp dư sáng nhẹ.",
       "tips": [
-        "WB Shift Red 0, Blue −3 trên nền Nostalgic Negative: trong 50 ảnh scan Darkroom, màu xám trung tính ngả vàng (b* khoảng +4 đến +6) và hơi xanh lá (a* −2 đến −4), không ngả cam, còn vùng tối ngả nâu ấm. Nostalgic Negative vốn đã thêm tông hổ phách nên giữ Red 0.",
+        "Vì sao chọn Nostalgic Negative: trong bảng so sánh ảnh JPEG xuất từ máy của từng giả lập cạnh Provia, đây là giả lập có màu trung tính ngả vàng nhất ở mọi vùng tông (b* +2,5 đến +6,4) và đẩy cam, vàng lên trên xanh lá và trời, giống 50 ảnh scan Darkroom. Classic Negative làm vùng tối ngả xanh lá (a* −3,9) và làm nhạt màu vàng (0,74× Provia), ngược với vùng tối nâu ấm và màu vàng đậm của film.",
         "Shadow 0 thay vì −1: ảnh scan có vùng đen sâu hơn và tương phản hơn ảnh X-T5 chụp bằng công thức Eterna (L* ở phân vị 5 khoảng 9 so với 15, độ trải tông khoảng 25 so với 21).",
         "DR400 với Highlight −1: vùng sáng chuyển mềm, chỉ khoảng 0,35% điểm ảnh bị cháy trong ảnh scan.",
         "Color +1 với Color Chrome FX Weak: cam và gỗ đậm, xanh lá ngả vàng, xanh dương nhạt và ngả cyan nên tắt FX Blue.",
         "Grain Strong, Small: The Darkroom mô tả hạt khá rõ. Ảnh gửi lên quá nhỏ để đo hạt nên phần này theo mô tả.",
-        "Bù +1/3 đến +2/3 EV: The Darkroom khuyên nên phơi dư, đo sáng theo vùng tối."
+        "WB Shift Red −1, Blue −3: màu xám tông trung của film ở a* −2, b* +5,8, còn Nostalgic Negative cho a* +0,9, b* +2,5; Red −1 bớt ánh hồng của tông hổ phách, Blue −3 thêm vàng.",
+        "Bù +2/3 đến +1 EV: vùng sáng trong ảnh scan sáng hơn Nostalgic Negative khoảng 8 L* (phân vị 95: 91 so với 83) mà gần như không cháy, The Darkroom cũng khuyên nên phơi dư."
       ],
       "avoid": "Không tái tạo được quầng đỏ (halation) quanh nguồn sáng mạnh. Cần Nostalgic Negative (X-Trans V và X-T50/X-M5/X-S20). Chỉnh theo số đo ảnh scan film thật, chưa thử trên máy thật."
     }
@@ -1225,6 +1227,30 @@
         "Grain Strong, Small và Sharpness −1: review mô tả hạt thấy rõ, kém mịn hơn Gold 200 nhưng vẫn nhỏ ở ISO 200."
       ],
       "avoid": "Trong nhà thiếu sáng và ngày âm u không có flash, ảnh dễ xỉn và đục; với WB Daylight, đèn sợi đốt sẽ rất cam. Chỉnh theo số đo ảnh scan, chưa thử trên máy thật; ảnh scan nhỏ nên thông số hạt chỉ là điểm khởi đầu."
+    }
+  },
+  "fuji-superia-premium-400-v2": {
+    "en": {
+      "bestFor": "Green landscapes, travel and everyday daylight, bright overcast or open shade; expose on the bright side.",
+      "tips": [
+        "Why Classic Negative: Fujifilm based it on Superia, and the colour of greys in the scans backs that up. Classic Negative is the only simulation whose shadows are already green, and after one WB shift it matches the scans' shadows, mid-tones and highlights more closely than any other simulation (Nostalgic Negative fits worst, because its warm highlights and warm shadows go the opposite way).",
+        "WB Shift Red −2, Blue −2: the scans' greys sit about 2 a* greener and 1 to 2 b* yellower than Classic Negative across all tones, so whites lose Classic Negative's magenta-blue tint and shadows turn green like the film.",
+        "DR400, Highlight −1, Shadow −1: stock Classic Negative is hard and crushes blacks (darkest 5% near L* 2); the scans are softer with lifted blacks (near L* 8). +1/3 to +2/3 EV for the bright look; the blown white skies in the Hawaii scans come from the scan.",
+        "Color +1, Color Chrome FX Weak, FX Blue Off. Classic Negative mutes greens (about 0.6× Provia) while the scans' foliage looks fresh and saturated, so raise Color to +2 for green landscapes. Skies on the film are pale cyan, as on Classic Negative.",
+        "Grain Weak, Small: Fujifilm rates the film RMS 4. The uploaded scans are too small to judge grain."
+      ],
+      "avoid": "Night and mixed artificial light, and scenes where you want deep blue skies. Needs Classic Negative and Clarity (X-Trans IV/V). Fitted from measured film scans and a simulation comparison, not tested on a real body."
+    },
+    "vi": {
+      "bestFor": "Phong cảnh cây cỏ, du lịch và ảnh đời thường ban ngày, trời âm u sáng hoặc bóng râm; nên chụp dư sáng nhẹ.",
+      "tips": [
+        "Vì sao Classic Negative: Fujifilm dựa giả lập này trên Superia, và màu xám trong ảnh scan xác nhận điều đó. Classic Negative là giả lập duy nhất có bóng tối sẵn ngả xanh lá, và sau một lần chỉnh WB nó khớp vùng tối, tông giữa và vùng sáng của film sát hơn mọi giả lập khác (Nostalgic Negative khớp kém nhất vì vùng sáng và vùng tối ấm, ngược hướng với film).",
+        "WB Shift Red −2, Blue −2: màu xám trong ảnh scan xanh lá hơn khoảng 2 a* và vàng hơn 1 đến 2 b* so với Classic Negative ở mọi vùng tông, nên màu trắng bỏ được ánh hồng-lam của Classic Negative và bóng tối ngả xanh lá như film.",
+        "DR400, Highlight −1, Shadow −1: Classic Negative gốc tương phản gắt và đè đen (5% tối nhất ở khoảng L* 2); ảnh scan mềm hơn, vùng đen nâng (khoảng L* 8). Bù +1/3 đến +2/3 EV cho vẻ sáng; trời trắng cháy trong ảnh Hawaii là do khâu scan.",
+        "Color +1, Color Chrome FX Weak, tắt FX Blue. Classic Negative làm xanh lá nhạt đi (khoảng 0,6 lần Provia) trong khi lá cây trên film tươi và đậm, nên chụp phong cảnh cây cỏ thì tăng Color lên +2. Trời trên film là cyan nhạt, giống Classic Negative.",
+        "Grain Weak, Small: Fujifilm ghi độ hạt RMS 4. Ảnh gửi lên quá nhỏ để đánh giá hạt."
+      ],
+      "avoid": "Ban đêm và ánh đèn hỗn hợp, hoặc khi muốn trời xanh đậm. Cần Classic Negative và Clarity (X-Trans IV/V). Công thức khớp từ số đo ảnh scan film và bảng so sánh giả lập, chưa thử trên máy thật."
     }
   },
   "fujicolor-100-v2": {
