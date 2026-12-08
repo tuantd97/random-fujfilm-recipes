@@ -1169,30 +1169,30 @@
     "en": {
       "bestFor": "Portraits and people in soft or even light: open shade, overcast days, window light and golden hour; also travel and landscapes in daylight.",
       "tips": [
-        "How it was tuned: the 193 Portra 400 scans you sent were measured against Fujifilm's own Classic Negative samples. Only two of those are daylight frames that show the simulation's base look, so treat the offsets below as direction, not exact values.",
-        "WB Shift Red −1 · Blue −4: in daylight Classic Negative turns whites cool-magenta (highlight a* about +2.4, b* about −3) and mid-tones neutral-to-cool (b* about −2.5). Portra's whites are neutral (a* −0.3, b* +0.9) and its mid-tones yellow (b* +4.5), so Blue −4 adds the yellow and Red −1 removes the magenta and adds Portra's slight green in shadows (a* −2.5).",
-        "Color −1 and Color Chrome FX Off: Classic Negative skin is redder and more saturated than Portra's (hue about 51° vs 63°, chroma 29 vs 23), and its overall colour is stronger (chroma 14 vs 12.4). Lowering Color and turning FX off pulls skin back toward Portra's soft golden tone; the yellow from the WB shift also moves skin away from red.",
-        "Color Chrome FX Blue Off: Classic Negative skies are deep blue and saturated (hue about 266°, chroma 23), while Portra skies are pale and lean cyan (hue about 242°, chroma 13).",
-        "Shadow −2, Highlight −2, Clarity −2: Classic Negative has much deeper blacks (5th-percentile brightness about 0.04 vs 0.09 in Portra) and hard contrast; Portra's blacks are lifted and its highlights roll off softly.",
+        "Why Classic Negative: compared with Provia, Portra's colour balance is strong oranges and warm reds with muted greens and skies (Portra/Provia chroma: orange 1.55, yellow 1.23, red 0.86, sky 0.72, green 0.60). Of all ten colour simulations measured on identical SOOC scenes, Classic Negative has the closest pattern (orange 1.14, red 0.89, sky 0.76, green 0.63); it also shifts reds toward orange (+13° hue) as Portra does (+17°). WB and Color can't recreate that hue balance, so the simulation has to supply it.",
+        "WB Shift Red −2 · Blue −3: Classic Negative's neutrals sit neutral-to-magenta (mid a* about +1, highlights a* +3.3, b* about 0), while Portra's are slightly green and yellow (mid a* −2.0, b* +3.9; highlights a* −0.4, b* +1.0). Red −2 removes the magenta and Blue −3 adds the yellow warmth.",
+        "Color 0 and Color Chrome FX Weak: FX Weak deepens the oranges and warm reds Portra is known for, while Color stays at 0 so greens and skies stay muted like the scans.",
+        "Color Chrome FX Blue Off: Portra skies are pale and lean cyan (hue about 243° vs 264° in Provia); deepening blues would move away from that.",
+        "Shadow −2, Highlight −1, Clarity −2: Portra's blacks are clearly lifted (5th-percentile brightness about 24 of 255 vs about 8 in Classic Negative), while its bright tones end at a similar level (95th percentile about 220 vs 217), so Shadow takes the bigger cut and Highlight −1 only softens the roll-off.",
         "DR200: 79% of the Portra frames have under 3% of pixels near white, so DR200 is enough and ISO stays near box speed. Use DR400 for harsh midday sun with bright sky.",
         "Daylight WB keeps skin consistent from frame to frame outdoors. Switch to Auto WB (same shift) indoors, under mixed light or with flash: Daylight under tungsten turns very yellow, a common complaint about Portra on The Darkroom page too.",
         "Exposure 0 to +1/3 EV: use +2/3 EV for the bright, airy 'overexposed Portra' look on skin."
       ],
-      "avoid": "Tungsten and flash indoors with Daylight WB (very yellow; use Auto there). Tuned from scan measurements and a few Fujifilm sample images, not yet tested on a real body; if whites look too yellow, try Blue −3. The scans are small JPEGs, so Grain Weak, Small is a starting point."
+      "avoid": "Tungsten and flash indoors with Daylight WB (very yellow; use Auto there). The scans and the simulation samples show different scenes, so absolute levels are approximate: if it looks too green, try Red −1; if too yellow, Blue −2. Not yet tested on a real body. The scans are small JPEGs, so Grain Weak, Small is a starting point."
     },
     "vi": {
       "bestFor": "Chân dung và người trong ánh sáng mềm hoặc đều: bóng râm, trời mây, ánh sáng cửa sổ, giờ vàng; cũng hợp du lịch và phong cảnh ban ngày.",
       "tips": [
-        "Cách chỉnh: đo 193 ảnh scan Portra 400 và so với ảnh mẫu Classic Negative của chính Fujifilm. Chỉ có hai ảnh mẫu chụp ban ngày cho thấy màu gốc của giả lập, nên các mức chênh dưới đây là hướng chỉnh, chưa phải con số chính xác.",
-        "WB Shift Red −1 · Blue −4: dưới ánh sáng ban ngày, Classic Negative làm trắng ngả lạnh hồng (a* vùng sáng khoảng +2,4, b* khoảng −3) và trung tông trung tính đến hơi lạnh (b* khoảng −2,5). Trắng của Portra trung tính (a* −0,3, b* +0,9) và trung tông ngả vàng (b* +4,5), nên Blue −4 thêm sắc vàng, Red −1 bỏ sắc hồng và tạo chút lục ở vùng tối như Portra (a* −2,5).",
-        "Color −1 và Color Chrome FX Off: da trong Classic Negative đỏ và đậm hơn Portra (hue khoảng 51° so với 63°, chroma 29 so với 23), màu tổng thể cũng đậm hơn (chroma 14 so với 12,4). Giảm Color và tắt FX kéo da về tông vàng ấm, mềm của Portra; sắc vàng từ WB shift cũng giúp da bớt đỏ.",
-        "Color Chrome FX Blue Off: trời trong Classic Negative xanh đậm và rực (hue khoảng 266°, chroma 23), còn trời của Portra nhạt và ngả xanh lơ (hue khoảng 242°, chroma 13).",
-        "Shadow −2, Highlight −2, Clarity −2: Classic Negative có vùng đen sâu hơn nhiều (độ sáng phân vị 5 khoảng 0,04 so với 0,09 ở Portra) và tương phản cứng; vùng đen của Portra được nâng lên và vùng sáng chuyển mềm.",
+        "Vì sao chọn Classic Negative: so với Provia, cân bằng màu của Portra là cam và đỏ ấm đậm, còn lá cây và trời nhạt (tỷ lệ chroma Portra/Provia: cam 1,55, vàng 1,23, đỏ 0,86, trời 0,72, lá 0,60). Trong cả mười giả lập màu đo trên cùng khung hình JPEG gốc, Classic Negative có kiểu phân bố gần nhất (cam 1,14, đỏ 0,89, trời 0,76, lá 0,63) và cũng đẩy đỏ sang cam (hue +13°) giống Portra (+17°). WB và Color không tạo lại được cân bằng sắc độ này, nên phải chọn đúng giả lập.",
+        "WB Shift Red −2 · Blue −3: trung tính của Classic Negative ở mức trung tính đến hơi hồng (a* trung tông khoảng +1, vùng sáng a* +3,3, b* khoảng 0), còn của Portra hơi lục và ngả vàng (trung tông a* −2,0, b* +3,9; vùng sáng a* −0,4, b* +1,0). Red −2 bỏ sắc hồng, Blue −3 thêm độ ấm vàng.",
+        "Color 0 và Color Chrome FX Weak: FX Weak làm đậm cam và đỏ ấm đặc trưng của Portra, còn Color giữ 0 để lá cây và trời vẫn nhạt như ảnh scan.",
+        "Color Chrome FX Blue Off: trời của Portra nhạt và ngả xanh lơ (hue khoảng 243° so với 264° ở Provia); làm đậm màu xanh sẽ xa hơn vẻ đó.",
+        "Shadow −2, Highlight −1, Clarity −2: vùng đen của Portra được nâng rõ (độ sáng phân vị 5 khoảng 24/255 so với khoảng 8 ở Classic Negative), còn vùng sáng kết thúc ở mức tương tự (phân vị 95 khoảng 220 so với 217), nên Shadow giảm mạnh hơn, Highlight −1 chỉ để vùng sáng chuyển mềm.",
         "DR200: 79% số ảnh Portra có dưới 3% điểm ảnh gần trắng, nên DR200 là đủ và ISO gần với ISO gốc của film. Nắng gắt giữa trưa với trời sáng thì dùng DR400.",
         "WB Daylight giữ màu da đồng đều giữa các tấm khi chụp ngoài trời. Chuyển sang WB Auto (giữ nguyên shift) khi chụp trong nhà, ánh sáng hỗn hợp hoặc dùng flash: Daylight dưới đèn sợi đốt sẽ rất vàng, trang The Darkroom cũng có người phản ánh điều này với Portra.",
         "Bù sáng 0 đến +1/3 EV: dùng +2/3 EV nếu muốn kiểu 'Portra dư sáng' sáng và trong trên da."
       ],
-      "avoid": "Đèn sợi đốt và flash trong nhà khi để WB Daylight (rất vàng; hãy dùng Auto). Chỉnh theo số đo ảnh scan và vài ảnh mẫu của Fujifilm, chưa thử trên máy thật; nếu thấy trắng quá vàng thì thử Blue −3. Ảnh scan là JPEG nhỏ nên Grain Weak, Small chỉ là điểm khởi đầu."
+      "avoid": "Đèn sợi đốt và flash trong nhà khi để WB Daylight (rất vàng; hãy dùng Auto). Ảnh scan và ảnh mẫu giả lập là các cảnh khác nhau nên mức tuyệt đối chỉ gần đúng: nếu thấy quá lục thì thử Red −1, quá vàng thì Blue −2. Chưa thử trên máy thật. Ảnh scan là JPEG nhỏ nên Grain Weak, Small chỉ là điểm khởi đầu."
     }
   }
 }

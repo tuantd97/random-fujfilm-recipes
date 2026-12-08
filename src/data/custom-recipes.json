@@ -559,7 +559,7 @@
     "slug": "kodak-portra-400-v2",
     "name": "Kodak Portra 400 v2",
     "emulates": "Kodak Portra 400",
-    "description": "A Classic Negative recipe after 193 Kodak Portra 400 scans, checked against real Classic Negative samples: soft blacks and highlights, restrained natural colour, yellow warmth in the mid-tones with slightly green shadows, near-neutral whites, natural golden skin, olive-teal greens and pale, cyan-leaning skies and water, with fine grain.",
+    "description": "A Classic Negative recipe after 193 Kodak Portra 400 scans, with the base simulation chosen by comparing the scans to straight-out-of-camera samples of every film simulation: lifted blacks, rich oranges and warm skin, muted olive greens, pale cyan-leaning skies, yellow mid-tones with slightly green shadows, near-neutral whites and fine grain.",
     "scenes": [
       "Portraits",
       "Skin tones",
@@ -584,7 +584,7 @@
       },
       {
         "name": "Highlight",
-        "value": "−2"
+        "value": "−1"
       },
       {
         "name": "Shadow",
@@ -592,7 +592,7 @@
       },
       {
         "name": "Color",
-        "value": "−1"
+        "value": "0"
       },
       {
         "name": "White Balance",
@@ -600,11 +600,11 @@
       },
       {
         "name": "WB Shift",
-        "value": "Red −1 · Blue −4"
+        "value": "Red −2 · Blue −3"
       },
       {
         "name": "Color Chrome FX",
-        "value": "Off"
+        "value": "Weak"
       },
       {
         "name": "Color Chrome FX Blue",
