@@ -948,5 +948,45 @@
     ],
     "sourceUrl": "https://thedarkroom.com/film/ektachrome/",
     "custom": true
+  },
+  {
+    "slug": "fuji-pro-400h-v2",
+    "name": "Pro 400H v2",
+    "emulates": "Fujifilm Pro 400H",
+    "description": "A Pro Neg. Std recipe for discontinued Fujifilm Pro 400H, fitted to 45 real scans against every film simulation: cool, slightly minty greys with neutral highlights, low overall saturation, warm skin, muted yellow-leaning greens, pale cyan-leaning skies, lifted blacks and bright, softly rolled-off highlights from shooting it a stop over.",
+    "scenes": [
+      "Portraits",
+      "Skin tones",
+      "Pastel",
+      "Overcast"
+    ],
+    "categories": [
+      "portraits",
+      "overcast",
+      "travel"
+    ],
+    "settings": [
+      { "name": "Film Simulation", "value": "Pro Neg. Std" },
+      { "name": "Dynamic Range", "value": "DR400" },
+      { "name": "Highlight", "value": "−1" },
+      { "name": "Shadow", "value": "−2" },
+      { "name": "Color", "value": "0" },
+      { "name": "White Balance", "value": "Daylight (5500K)" },
+      { "name": "WB Shift", "value": "Red −2 · Blue −1" },
+      { "name": "Color Chrome FX", "value": "Weak" },
+      { "name": "Color Chrome FX Blue", "value": "Off" },
+      { "name": "Sharpness", "value": "−1" },
+      { "name": "Noise Reduction", "value": "−2" },
+      { "name": "Clarity", "value": "−1" },
+      { "name": "Grain Effect", "value": "Weak, Small" },
+      { "name": "ISO", "value": "Auto, ISO 500 to 6400" },
+      { "name": "Exposure Comp.", "value": "+2/3 to +1" }
+    ],
+    "cameras": [
+      "X100VI", "X-T5", "X-T50", "X-E5", "X-M5", "X-H2", "X-H2S", "X-S20",
+      "X-S10", "X-E4", "X-Pro3", "X-T4", "X100V", "X-T30 II"
+    ],
+    "sourceUrl": "https://thedarkroom.com/film/pro400h/",
+    "custom": true
   }
 ]
