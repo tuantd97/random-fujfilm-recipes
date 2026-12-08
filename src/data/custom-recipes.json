@@ -375,7 +375,7 @@
     "slug": "kodak-portra-160-v2",
     "name": "Kodak Portra 160 v2",
     "emulates": "Kodak Portra 160",
-    "description": "A Pro Neg Std recipe after real Kodak Portra 160 scans from The Darkroom: moderate saturation, warm natural skin with slightly olive-yellow midtones, cyan skies, medium contrast with soft highlight roll-off and fine grain.",
+    "description": "A Nostalgic Negative recipe after real Kodak Portra 160 scans from The Darkroom, fitted against the sims-vs-Provia chart: warm natural skin, reds leaning orange, yellow-olive foliage, cyan skies, moderate saturation, soft highlight roll-off and fine grain.",
     "scenes": [
       "Portraits",
       "Skin tones",
@@ -387,15 +387,15 @@
       "travel"
     ],
     "settings": [
-      { "name": "Film Simulation", "value": "Pro Neg. Std" },
+      { "name": "Film Simulation", "value": "Nostalgic Negative" },
       { "name": "Dynamic Range", "value": "DR200" },
       { "name": "Highlight", "value": "−1" },
       { "name": "Shadow", "value": "0" },
-      { "name": "Color", "value": "+1" },
+      { "name": "Color", "value": "−1" },
       { "name": "White Balance", "value": "Daylight (5500K)" },
-      { "name": "WB Shift", "value": "Red +1 · Blue −3" },
+      { "name": "WB Shift", "value": "Red −1 · Blue +1" },
       { "name": "Color Chrome FX", "value": "Weak" },
-      { "name": "Color Chrome FX Blue", "value": "Weak" },
+      { "name": "Color Chrome FX Blue", "value": "Off" },
       { "name": "Sharpness", "value": "−1" },
       { "name": "Noise Reduction", "value": "−4" },
       { "name": "Clarity", "value": "−1" },
