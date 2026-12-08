@@ -1382,5 +1382,35 @@
       ],
       "avoid": "Chân dung: The Darkroom nói Ektar có thể làm da đỏ; nên dùng Portra 160 hoặc Portra 400 v2, hoặc giảm Color còn +2. Dưới đèn sợi đốt thì chuyển sang WB Auto, giữ nguyên shift. Ảnh scan và ảnh mẫu giả lập là các cảnh khác nhau nên mức tuyệt đối chỉ gần đúng. Chưa thử trên máy thật."
     }
+  },
+  "kodak-ektachrome-e100-v2": {
+    "en": {
+      "bestFor": "Sunny or evenly lit daylight: travel, landscapes, architecture, blue skies and water, colourful street scenes. It is a slide-film look, so it wants careful exposure rather than overexposure.",
+      "tips": [
+        "Why Velvia: the 91 scans were compared with every simulation's SOOC JPEGs shot beside Provia on the same scenes. The film's greys are evenly cool from shadows to highlights (a*, b*: shadows 0.0, −1.4; mids 0.0, −1.8; highlights +0.5, −1.9), and Velvia is the simulation that pulls greys cooler in every tone. Its blues also lean toward violet like the film's (sky hue +14° vs Provia, film +9°), giving the lowest hue error of all (3.6°). Ranking neutrals, colour balance and hue together, Velvia won 258 of 300 random resamples of the scans.",
+        "Runner-up: Nostalgic Negative fits the colour balance but is warm in every tone and lifts the blacks, the opposite of this film, so it would need about Blue +4 to cool it down. Fuji X Weekly's E100 recipe uses Reala Ace, and its author notes he wanted more than Color +4; on these scans Reala Ace ranked lower.",
+        "Color −2: relative to Provia the film has rich reds (1.34×) and oranges (1.40×), while Velvia boosts everything by about 1.3×, including greens and skies. Color −2 brings the overall level close to the film. Greens look weaker in the film (0.68×), partly because the scans contain fewer lush foliage scenes than the simulation samples.",
+        "WB Daylight, Red 0 · Blue +1: after Velvia's own cooling, the film's greys still sit about 1.4 b* bluer, which is roughly one step of Blue. Red needs no change (a* gap ≤ 0.5). Blue +2 gives a colder, more clinical E100; Blue 0 gives a more neutral look; Red −1 adds a faint cyan, Red +1 a faint magenta.",
+        "Color Chrome FX Weak keeps depth in saturated reds and oranges; FX Blue Off because Velvia already deepens skies more than the film does (1.14× vs 0.91× Provia).",
+        "DR200 (ISO 250+ on the X-T5) with Highlight −1: 29% of the scans have more than 1% of pixels near white, as slide film clips quickly, but most frames keep their highlights (median 99th-percentile L* 92.6). DR100 at ISO 125 gives harsher, more slide-like highlights if you prefer.",
+        "Shadow 0: the scans have deep blacks (median 5th-percentile L* 5.0), and Velvia already has the deepest blacks of all simulations, so no extra shadow boost is needed.",
+        "Grain Off: The Darkroom rates E100's grain as the finest on its scale. Exposure −1/3 to 0 EV: slide film handles overexposure poorly, so expose for the highlights."
+      ],
+      "avoid": "Indoor or artificial light: The Darkroom's reviewers mention a green cast on film; with this recipe use Auto WB with the same shift indoors. The scans and the simulation samples show different scenes, so levels are approximate. Not yet tested on a real body. The scans are ~1000px JPEGs, so grain is a matter of taste."
+    },
+    "vi": {
+      "bestFor": "Ngày nắng hoặc ánh sáng đều: du lịch, phong cảnh, kiến trúc, trời xanh và mặt nước, phố phường nhiều màu. Đây là màu phim dương bản (slide), nên cần đo sáng cẩn thận, đừng dư sáng.",
+      "tips": [
+        "Vì sao chọn Velvia: 91 ảnh scan được so với ảnh JPEG gốc của mọi giả lập, mỗi giả lập chụp cạnh Provia trên cùng cảnh. Màu xám của film lạnh đều từ vùng tối đến vùng sáng (a*, b*: vùng tối 0,0, −1,4; trung tông 0,0, −1,8; vùng sáng +0,5, −1,9), và Velvia là giả lập kéo màu xám về phía lạnh ở mọi vùng tông. Xanh dương của Velvia cũng ngả tím giống film (sắc trời +14° so với Provia, film +9°), nên sai lệch sắc độ thấp nhất (3,6°). Xếp hạng gộp màu xám, cân bằng màu và sắc độ, Velvia thắng 258 trên 300 lần lấy mẫu lại ngẫu nhiên.",
+        "Á quân: Nostalgic Negative khớp cân bằng màu nhưng ấm ở mọi vùng tông và nâng vùng đen, ngược với film này, nên phải đẩy khoảng Blue +4 mới đủ lạnh. Công thức E100 của Fuji X Weekly dùng Reala Ace, và tác giả nói muốn Color cao hơn +4; trên bộ scan này Reala Ace xếp hạng thấp hơn.",
+        "Color −2: so với Provia, film có đỏ (1,34 lần) và cam (1,40 lần) đậm, còn Velvia đẩy mọi màu lên khoảng 1,3 lần, kể cả lá cây và trời. Color −2 đưa độ bão hòa chung về gần film. Lá cây trong film nhạt hơn (0,68 lần), một phần vì bộ scan ít cảnh cây lá rậm như ảnh mẫu giả lập.",
+        "WB Daylight, Red 0 · Blue +1: dù Velvia đã làm lạnh màu xám, màu xám của film vẫn xanh hơn khoảng 1,4 đơn vị b*, tức khoảng một nấc Blue. Red không cần chỉnh (lệch a* ≤ 0,5). Blue +2 cho E100 lạnh và \"sạch\" hơn; Blue 0 trung tính hơn; Red −1 thêm chút cyan, Red +1 thêm chút hồng tím.",
+        "Color Chrome FX Weak giữ chiều sâu cho đỏ và cam bão hòa; FX Blue Off vì Velvia vốn đã làm trời đậm hơn film (1,14 lần so với 0,91 lần Provia).",
+        "DR200 (ISO 250 trở lên trên X-T5) với Highlight −1: 29% ảnh scan có trên 1% điểm ảnh gần trắng, vì phim slide cháy sáng nhanh, nhưng phần lớn ảnh vẫn giữ được vùng sáng (L* phân vị 99 trung vị 92,6). Muốn vùng sáng gắt kiểu slide hơn thì dùng DR100 ở ISO 125.",
+        "Shadow 0: ảnh scan có vùng đen sâu (L* phân vị 5 trung vị 5,0), và Velvia vốn có vùng đen sâu nhất trong các giả lập, nên không cần đẩy thêm Shadow.",
+        "Tắt Grain: The Darkroom đánh giá hạt E100 mịn nhất trên thang của họ. Bù sáng −1/3 đến 0 EV: phim slide chịu dư sáng kém, nên đo sáng theo vùng sáng."
+      ],
+      "avoid": "Trong nhà hoặc đèn nhân tạo: người dùng trên The Darkroom nói film bị ám xanh lục; với công thức này, trong nhà hãy chuyển WB Auto và giữ nguyên shift. Ảnh scan và ảnh mẫu giả lập là các cảnh khác nhau nên mức tuyệt đối chỉ gần đúng. Chưa thử trên máy thật. Ảnh scan là JPEG khoảng 1000px nên độ hạt là theo gu."
+    }
   }
 }
