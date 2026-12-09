@@ -1024,7 +1024,7 @@
     "slug": "velvia-50-v2",
     "name": "Velvia 50 v2",
     "emulates": "Fujifilm Velvia 50 (RVP 50)",
-    "description": "A Velvia recipe for Fujifilm Velvia 50 slide film, fitted to 22 real scans against every film simulation: saturated oranges and sunsets, deep blue skies, greys with a faint warm-magenta lean, slightly softer contrast than a straight Velvia JPEG, highlights that roll off rather than clip, and no visible grain, with the slightly softer edges of a film scan.",
+    "description": "A Velvia recipe for Fujifilm Velvia 50 slide film, fitted to 22 real scans against every film simulation: saturated oranges and sunsets, deep blue skies, greys with a faint warm-magenta lean, slightly softer contrast than a straight Velvia JPEG, highlights that roll off rather than clip, and no visible grain.",
     "scenes": ["Vivid color", "Daylight", "Golden hour", "Travel"],
     "categories": ["golden-hour", "travel"],
     "settings": [
@@ -1037,7 +1037,7 @@
       { "name": "WB Shift", "value": "Red +1 · Blue −1" },
       { "name": "Color Chrome FX", "value": "Strong" },
       { "name": "Color Chrome FX Blue", "value": "Strong" },
-      { "name": "Sharpness", "value": "−1" },
+      { "name": "Sharpness", "value": "0" },
       { "name": "Noise Reduction", "value": "−2" },
       { "name": "Clarity", "value": "0" },
       { "name": "Grain Effect", "value": "Off" },

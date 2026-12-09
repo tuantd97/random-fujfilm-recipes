@@ -207,7 +207,7 @@
     "description": "Provia phỏng theo 32 ảnh scan Fujichrome Provia 100F (film dương bản), giả lập nền được chọn bằng cách so ảnh scan với ảnh JPEG gốc của mọi giả lập màu: trung tông trung tính sạch, vùng sáng hơi ngả lạnh, độ bão hòa và tương phản vừa phải, da giữ tự nhiên không bị đỏ, và gần như không có hạt."
   },
   "velvia-50-v2": {
-    "description": "Velvia phỏng theo 22 ảnh scan Fujifilm Velvia 50 (film dương bản), giả lập nền được chọn bằng cách so ảnh scan với ảnh JPEG gốc của mọi giả lập màu: cam và hoàng hôn rực, trời xanh đậm, màu xám hơi ngả ấm hồng, tương phản mềm hơn một chút so với JPEG Velvia gốc, vùng sáng chuyển mềm thay vì cháy, và không thấy hạt, cạnh hơi mềm như ảnh scan film."
+    "description": "Velvia phỏng theo 22 ảnh scan Fujifilm Velvia 50 (film dương bản), giả lập nền được chọn bằng cách so ảnh scan với ảnh JPEG gốc của mọi giả lập màu: cam và hoàng hôn rực, trời xanh đậm, màu xám hơi ngả ấm hồng, tương phản mềm hơn một chút so với JPEG Velvia gốc, vùng sáng chuyển mềm thay vì cháy, và không thấy hạt."
   },
   "kodak-tri-x-400-v2": {
     "description": "Acros phỏng theo 95 ảnh scan Kodak Tri-X 400, so với ảnh JPEG gốc của Acros và Monochrome (có và không có kính lọc Ye/R/G): xám trung tính sạch, không ngả tông; tương phản mạnh với trắng sáng và đen sâu nhưng vẫn giữ chi tiết; trời nhạt như chụp không kính lọc; hạt thô, thấy rõ.",
