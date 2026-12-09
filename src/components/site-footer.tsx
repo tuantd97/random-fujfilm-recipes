@@ -17,7 +17,7 @@ export function SiteFooter() {
   const tSources = useTranslations("Sources");
 
   return (
-    <footer className="mt-8 border-t">
+    <footer className="mt-8 border-t pb-[env(safe-area-inset-bottom)]">
       <div className="mx-auto w-full max-w-3xl px-4 py-8 text-sm text-muted-foreground">
         <div className="grid gap-8 sm:grid-cols-[1.4fr_1fr_1fr]">
           <div>

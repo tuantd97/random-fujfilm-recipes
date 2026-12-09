@@ -186,7 +186,7 @@ export function WeatherPanel({ weather }: { weather: WeatherHook }) {
               {loading
                 ? t("loading")
                 : weather.updatedAt
-                  ? t("updatedAt", {
+                  ? t(weather.stale ? "offlineAt" : "updatedAt", {
                       time: weather.updatedAt.toLocaleTimeString(locale === "vi" ? "vi-VN" : "en-GB", {
                         hour: "2-digit",
                         minute: "2-digit",

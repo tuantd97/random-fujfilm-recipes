@@ -43,6 +43,17 @@ Everything runs in the browser and needs no API key:
 - The browser only allows location access on HTTPS or `localhost`. That's fine on Vercel.
 - Recommendation logic: `src/lib/recommend.ts` (weather → weighted signals that match recipe categories and tags).
 
+## Installing and offline use (PWA)
+
+The site is an installable web app, aimed at iPhone and iPad.
+
+- **Install:** open the site in Safari, tap Share, then **Add to Home Screen**. It opens full screen with its own icon.
+- **Offline:** the first time it runs, a service worker (`public/sw-core.js`, started by `src/app/sw.js/route.ts`) saves the app files, the home page, the recipe list, and (in the background) every recipe page in the language you use. Switching language saves that language too. Without a connection you can still draw random recipes, browse and filter, and open any recipe. The weather shows the last saved reading, labelled "Offline".
+- **Updates:** every deploy changes the worker (its version is the git commit, see `appVersion()` in `next.config.ts`). Installed apps check when opened and when you come back to them, then show **"A new version is available · Update"**. Tapping it switches to the new version and reloads.
+- **iOS limits:** no background sync (the app only checks for updates while open), iOS may clear saved files if the device is short on space (they are saved again on the next visit), and there are no push notifications.
+- The worker only runs in production builds. To try it: `yarn build && yarn start`, then open the site and go offline (stop the server). Set `APP_VERSION=anything` at build time to simulate a new deploy.
+- The icons are drawn in `src/app/icons/[name]/route.tsx`; replace them if you want a different look.
+
 ## Requirements
 
 - Node.js **>= 22.12** (Tailwind's Turbopack loader needs `require()` of ES modules). Node 24 LTS is recommended (see `.nvmrc`).

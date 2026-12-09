@@ -8,8 +8,8 @@ import { Link } from "@/i18n/navigation";
 
 export function SiteHeader() {
   return (
-    <header className="sticky top-0 z-40 border-b bg-background/80 backdrop-blur supports-backdrop-filter:bg-background/60">
-      <div className="mx-auto flex h-14 w-full max-w-3xl items-center gap-2 px-4">
+    <header className="sticky top-0 z-40 border-b pt-[env(safe-area-inset-top)] bg-background/80 backdrop-blur supports-backdrop-filter:bg-background/60">
+      <div className="mx-auto flex h-14 w-full max-w-3xl items-center gap-2 px-4 pl-[max(1rem,env(safe-area-inset-left))] pr-[max(1rem,env(safe-area-inset-right))]">
         <Link href="/" className="mr-1 flex items-center gap-2 font-semibold sm:mr-2">
           <Aperture className="size-5" />
           <span className="hidden sm:inline">Random Fuji Recipe</span>

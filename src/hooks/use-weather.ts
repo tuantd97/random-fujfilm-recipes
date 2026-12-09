@@ -14,6 +14,7 @@ import {
 } from "@/lib/weather";
 
 const SAVED_PLACE_KEY = "weather-place";
+const LAST_WEATHER_KEY = "weather-last";
 
 export type WeatherError = "denied" | "location-unavailable" | "network";
 
@@ -23,7 +24,50 @@ export type WeatherState = {
   weather?: Weather;
   error?: WeatherError;
   updatedAt?: Date;
+  /** The weather is the last saved copy, because the network is unavailable. */
+  stale?: boolean;
 };
+
+type Snapshot = { place: Place; weather: Weather; updatedAt: string };
+
+function readSnapshot(): Snapshot | undefined {
+  try {
+    const raw = localStorage.getItem(LAST_WEATHER_KEY);
+    return raw ? (JSON.parse(raw) as Snapshot) : undefined;
+  } catch {
+    return undefined;
+  }
+}
+
+function saveSnapshot(place: Place, weather: Weather) {
+  try {
+    const snapshot: Snapshot = { place, weather, updatedAt: new Date().toISOString() };
+    localStorage.setItem(LAST_WEATHER_KEY, JSON.stringify(snapshot));
+  } catch {
+    // Best effort: without it the app just can't show old weather offline.
+  }
+}
+
+/** The saved weather, when it is for the same spot (or for "where I am" when no spot is given). */
+function snapshotFor(place?: Place): Snapshot | undefined {
+  const snap = readSnapshot();
+  if (!snap) return undefined;
+  if (!place) return snap.place.source === "gps" ? snap : undefined;
+  const same =
+    Math.abs(snap.place.latitude - place.latitude) < 0.001 &&
+    Math.abs(snap.place.longitude - place.longitude) < 0.001;
+  return same ? snap : undefined;
+}
+
+function staleState(snap: Snapshot): WeatherState {
+  return {
+    status: "ready",
+    place: snap.place,
+    weather: snap.weather,
+    updatedAt: new Date(snap.updatedAt),
+    stale: true,
+  };
+}
 
 function readSavedPlace(): Place | undefined {
   try {
@@ -54,10 +98,13 @@ export function useWeather() {
     try {
       const weather = await fetchWeather(place.latitude, place.longitude);
       if (id !== requestId.current) return;
+      saveSnapshot(place, weather);
       setState({ status: "ready", place, weather, updatedAt: new Date() });
     } catch {
       if (id !== requestId.current) return;
-      setState((s) => ({ ...s, place, status: "error", error: "network" }));
+      const snap = snapshotFor(place);
+      if (snap) setState(staleState({ ...snap, place }));
+      else setState((s) => ({ ...s, place, status: "error", error: "network" }));
     }
   }, []);
 
@@ -68,6 +115,11 @@ export function useWeather() {
     } catch (err) {
       if (id !== requestId.current) return;
       const denied = (err as GeolocationPositionError)?.code === 1;
+      const snap = !denied && !navigator.onLine ? snapshotFor() : undefined;
+      if (snap) {
+        setState(staleState(snap));
+        return;
+      }
       setState((s) => ({
         ...s,
         status: "error",
@@ -89,15 +141,14 @@ export function useWeather() {
       ]);
       if (id !== requestId.current) return;
       savePlace(undefined);
-      setState({
-        status: "ready",
-        place: { latitude, longitude, ...named, locale, source: "gps" },
-        weather,
-        updatedAt: new Date(),
-      });
+      const place: Place = { latitude, longitude, ...named, locale, source: "gps" };
+      saveSnapshot(place, weather);
+      setState({ status: "ready", place, weather, updatedAt: new Date() });
     } catch {
       if (id !== requestId.current) return;
-      setState((s) => ({ ...s, status: "error", error: "network" }));
+      const snap = snapshotFor();
+      if (snap) setState(staleState(snap));
+      else setState((s) => ({ ...s, status: "error", error: "network" }));
     }
   }, [locale]);
 

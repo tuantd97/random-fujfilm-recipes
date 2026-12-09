@@ -78,7 +78,8 @@
     "myLocation": "My location",
     "searching": "Searching…",
     "searchError": "Search failed, please try again later.",
-    "searchEmpty": "No matching city."
+    "searchEmpty": "No matching city.",
+    "offlineAt": "Offline · weather saved at {time}"
   },
   "WeatherCodes": {
     "0": "Clear sky",
@@ -318,5 +319,14 @@
       "name": "Arpit Phillips",
       "description": "Recipes from arpitphillips.com: film emulations, designed looks and an artist series."
     }
+  },
+  "Pwa": {
+    "updateAvailable": "A new version is available",
+    "update": "Update",
+    "offline": "Offline",
+    "offlineTitle": "You're offline",
+    "offlineBody": "This page isn't saved on this device yet. The home page and the recipes you've opened still work without a connection.",
+    "offlineHome": "Home",
+    "offlineRecipes": "All recipes"
   }
 }

@@ -78,7 +78,8 @@
     "myLocation": "Vị trí của tôi",
     "searching": "Đang tìm…",
     "searchError": "Không tìm được, thử lại sau nhé.",
-    "searchEmpty": "Không thấy thành phố nào khớp."
+    "searchEmpty": "Không thấy thành phố nào khớp.",
+    "offlineAt": "Offline · thời tiết lưu lúc {time}"
   },
   "WeatherCodes": {
     "0": "Trời quang",
@@ -318,5 +319,14 @@
       "name": "Arpit Phillips",
       "description": "Các công thức từ arpitphillips.com: mô phỏng film, phong cách thiết kế và bộ công thức theo hoạ sĩ."
     }
+  },
+  "Pwa": {
+    "updateAvailable": "Đã có phiên bản mới",
+    "update": "Cập nhật",
+    "offline": "Đang offline",
+    "offlineTitle": "Bạn đang offline",
+    "offlineBody": "Trang này chưa được lưu trên thiết bị. Trang chủ và các công thức bạn đã mở vẫn xem được khi không có mạng.",
+    "offlineHome": "Trang chủ",
+    "offlineRecipes": "Tất cả công thức"
   }
 }
