@@ -220,5 +220,203 @@
   "ilford-hp5-plus-400-v2": {
     "description": "Acros phỏng theo 156 ảnh scan Ilford HP5 Plus 400, so với ảnh JPEG gốc của Acros và Monochrome (có và không có kính lọc Ye/R/G): xám trung tính sạch; tương phản vừa đến thấp, vùng sáng mềm hiếm khi cháy và vùng tối mở hiếm khi bệt đen; trời nhạt như chụp không kính lọc; hạt thấy rõ nhưng không vón cục. Mềm hơn công thức Tri-X 400 v2, gai hơn T-Max 400 v2.",
     "emulates": "Ilford HP5 Plus 400 (đúng ISO)"
+  },
+  "arpit-aps-kodachrome": {
+    "description": "Nhắm tới Kodachrome 64, được chỉnh để độ tương phản đặc trưng rơi vào cảnh chứ không đè lên màu da."
+  },
+  "arpit-aps-portra": {
+    "description": "Nhắm tới sắc Kodak Portra 400, chỉnh cho màu da người Ấn và cảnh chụp ở Mumbai."
+  },
+  "arpit-aps-superia": {
+    "description": "Làm lại Fujicolor Superia X-Tra 400 cho màu da người Ấn và ánh đèn trong nhà ở Mumbai."
+  },
+  "arpit-aps-ultramax": {
+    "description": "Làm lại Kodak UltraMax 400, giữ nét đặc trưng của film và chỉnh cho màu da người Ấn, bảng màu Mumbai."
+  },
+  "arpit-fujifilm-acros-100": {
+    "description": "Đen trắng hạt cực mịn, tông rộng, đen sâu mà vẫn có chi tiết. Film mà giả lập Acros của Fujifilm được đặt theo."
+  },
+  "arpit-ilford-delta-100": {
+    "description": "Phỏng film T-grain ISO 100 của Ilford: hạt mịn, chính xác, dành cho ảnh nghệ thuật; người anh em hiện đại của Acros 100."
+  },
+  "arpit-ilford-delta-3200": {
+    "description": "Phỏng film push tốc độ cao của Ilford: ISO thực khoảng 1000, chụp ở EI 3200, hạt dày nhất và kiểu 'hữu cơ' mượt hơn T-Max P3200."
+  },
+  "arpit-ilford-delta-400": {
+    "description": "Phỏng film T-grain 400 của Ilford: giữ tương phản ổn định xuyên suốt dải push EI 200–3200; bản hiện đại của HP5 Plus 400."
+  },
+  "arpit-ilford-fp4-plus-125": {
+    "description": "Phỏng film tầm trung ISO 125 của Ilford, chuẩn mực từ 1968 và là film dễ tính nhất trong cả bộ sưu tập."
+  },
+  "arpit-ilford-hp5-plus-400": {
+    "description": "Đen trắng phóng sự kiểu Anh: cân bằng, dễ tính, hạt đều và rõ, tương phản vừa, vùng tối sâu mà tự nhiên."
+  },
+  "arpit-ilford-ortho-plus": {
+    "description": "Phỏng film orthochromatic của Ilford: nhạy với xanh dương và xanh lá, 'mù' với màu đỏ."
+  },
+  "arpit-ilford-pan-f-plus-50": {
+    "description": "Phỏng film ISO 50 mịn nhất, sắc nhất của Ilford: độ phân giải và độ tương phản cạnh vượt trội, hợp kiến trúc và sản phẩm."
+  },
+  "arpit-ilford-sfx-200": {
+    "description": "Phỏng film đen trắng nhạy đỏ mở rộng tới 740 nm của Ilford: không phải hồng ngoại thật nhưng đủ cho trời gần như đen."
+  },
+  "arpit-ilford-xp2-super-400": {
+    "description": "Phỏng film đen trắng chromogenic của Ilford (tráng bằng hoá chất C-41): ảnh là mực màu chứ không phải bạc, rất sạch."
+  },
+  "arpit-kodak-t-max-400": {
+    "description": "Phỏng film 400 hạt mịn và sắc nhất của Kodak, bản còn thiếu trong họ T-Max của bộ sưu tập."
+  },
+  "arpit-kodak-tri-x-400": {
+    "description": "Đen trắng phóng viên kinh điển: sần, có lực, đen đậm, hạt nặng và tông rộng."
+  },
+  "arpit-kodak-2383-print": {
+    "description": "Phong cách phim chiếu rạp cổ điển: bóng teal, da và vùng sáng ấm, tương phản và màu đậm hơn âm bản."
+  },
+  "arpit-kodak-double-x-5222": {
+    "description": "Phim âm bản đen trắng điện ảnh được sản xuất liên tục từ 1959; có chất hạt và tương phản riêng."
+  },
+  "arpit-kodak-ektachrome-100d": {
+    "description": "Phim dương bản dùng cho điện ảnh, cấu trúc khác hẳn các film âm bản Vision3 trong bộ sưu tập."
+  },
+  "arpit-kodak-vision3-200t": {
+    "description": "Film tungsten chạy như một film chậm hơn: dành cho cảnh trong nhà nhưng vẫn ra ngoài trời được."
+  },
+  "arpit-kodak-vision3-250d": {
+    "description": "Chất điện ảnh ban ngày sạch, tự nhiên, tương phản thấp."
+  },
+  "arpit-kodak-vision3-500t": {
+    "description": "Film tungsten tốc độ cao cho đêm và cảnh trong nhà: bản sạch, chính xác khác với CineStill 800T cách điệu."
+  },
+  "arpit-kodak-vision3-50d": {
+    "description": "Film điện ảnh hạt mịn nhất, sạch nhất của Kodak: ISO 50 cân bằng ánh sáng ngày, hạt gần như vô hình."
+  },
+  "arpit-austurbane": {
+    "description": "Phong cách thương hiệu và boutique cuối thập niên 2010: khoảng trắng ấm, kim loại dịu, nắng gắt đổ bóng lá lên vữa."
+  },
+  "arpit-bewaremyvelvia-bold": {
+    "description": "Phong cách sáng tạo đậm, bão hoà, kịch tính, lấy cảm hứng từ kiểu Velvia rực của Tom Baumgaertel."
+  },
+  "arpit-bleach-bypass-noir": {
+    "description": "Phong cách đô thị bạc, ít màu, tương phản cao theo kiểu tráng bleach bypass, đẩy về noir."
+  },
+  "arpit-chrome-yellow": {
+    "description": "Thiết kế gốc cho dải vàng đến xanh lá chroma cao, xây dựa trên bảng màu của Van Gogh (Artist series)."
+  },
+  "arpit-clay-season": {
+    "description": "Tông đất trầm ấm: nâu, be, đất nung, nhạt màu nhưng không bị rút kiệt, độ ấm đến từ sắc chứ không từ độ bão hoà."
+  },
+  "arpit-clean-girl": {
+    "description": "Phong cách 'clean girl': sáng, thoáng, thiên trắng, tối giản; da khoẻ ửng hồng, vùng tối nâng nhẹ, không có kết cấu."
+  },
+  "arpit-clerestory": {
+    "description": "Ánh sáng nội thất gothic giàu chất: tia sáng qua cửa sổ cao trên đá lạnh, vùng tối đậm mà giữ được."
+  },
+  "arpit-cold-open": {
+    "description": "Tông lạnh, ít màu, kìm nén: phong cách 'giảm nhẹ độ bão hoà để tạo căng thẳng'."
+  },
+  "arpit-cool-white": {
+    "description": "Nội thất cơ quan hoài cổ tương lai: đèn huỳnh quang trần, kem, bạc hà và vàng mù tạt, ánh sáng đều, không gì bị che."
+  },
+  "arpit-dark-ground": {
+    "description": "Chân dung kiểu tranh cổ Hà Lan: nền ấm gần đen, một ánh sáng chính mềm không phụ, nâu đất và sienna vẫn đọc được."
+  },
+  "arpit-divided-light": {
+    "description": "Thiết kế gốc cho ánh sáng ngày kiểu Tân Ấn tượng: thang tông nâng, không đen, bóng cố ý làm lạnh, dựa trên Signac (Artist series)."
+  },
+  "arpit-fashion-editorial-vogue": {
+    "description": "Phong cách bìa tạp chí thời trang cao cấp: sang trọng, đen đậm, màu sạch có kiểm soát, da mịn, chi tiết sắc, bảng màu trung tính hơi mát."
+  },
+  "arpit-flash-memory": {
+    "description": "Kiểu máy ảnh bỏ túi cuối thập niên 2000, dựng có chủ ý: flash trực tiếp gắt, da sáng quá một stop, nền đen, màu cháy thành mảng phẳng."
+  },
+  "arpit-fresh-install": {
+    "description": "Chất lạc quan công nghệ giai đoạn 2005–2012 làm lại cho máy ảnh: trời xanh khó tin, cỏ xanh hơn cả xanh, giọt nước trên kính."
+  },
+  "arpit-golden-hour-glow": {
+    "description": "Ánh nắng ấm, mịn, tràn đầy: ánh sáng như mật ong, vùng sáng mềm toả, da dịu; 'giờ nắng cuối ngày đóng chai'."
+  },
+  "arpit-hard-shade": {
+    "description": "Thiết kế gốc cho nắng gắt trên công trình có cây: nền đen không màu, trời tối bão hoà, vữa ấm, lá thành khối tối."
+  },
+  "arpit-latitude-zero": {
+    "description": "Thiết kế gốc cho vùng nhiệt đới (Bali, Kerala…): xanh lá sâu không lạnh lẽo và hoàng hôn giữ được dải chuyển màu."
+  },
+  "arpit-matte-editorial": {
+    "description": "Phong cách tạp chí lối sống (Kinfolk) tiết chế, phai, mềm, thoáng: màu nhạt, đen mờ nâng, vùng sáng dịu."
+  },
+  "arpit-north-light": {
+    "description": "Thiết kế gốc cho nội thất và kiến trúc, dựng trên nền Fujifilm làm cho màu chính xác dưới ánh sáng kiểm soát được."
+  },
+  "arpit-open-air": {
+    "description": "Thiết kế gốc cho ánh sáng ngày kiểu Ấn tượng: không đen, bóng mang màu, sắc tím trong vùng tối, dựa trên Monet (Artist series)."
+  },
+  "arpit-pastel-dream": {
+    "description": "Phong cách pastel kẹo ngọt, mềm mại: tông nhẹ, thoáng, màu dịu như phủ đường, da đẹp."
+  },
+  "arpit-pink-chrome": {
+    "description": "Thiết kế gốc cho phong cách xa hoa khát vọng giữa thập niên 2000: hồng rực trên vàng trên đen sâu, da rám nắng giả, bề mặt lấp lánh."
+  },
+  "arpit-raking-light": {
+    "description": "Thiết kế gốc cho tenebrism gắt: một nguồn sáng cao quét ngang, da ửng nóng, nền không màu, dựa trên Caravaggio (Artist series)."
+  },
+  "arpit-reading-room": {
+    "description": "Thiết kế gốc cho nội thất tungsten sang trọng cuối thập niên 80, đầu 90: gỗ gụ, đồng thau dưới đèn ấm, vật bài trí trên mặt bàn bóng."
+  },
+  "arpit-revival-house": {
+    "description": "Ảnh thập niên 70 do phòng sản xuất 2026 dựng lại: ấm, không sắc, in mềm hai đầu, màu 'ngồi xuống' thay vì khoe."
+  },
+  "arpit-salon-light": {
+    "description": "Thiết kế gốc cho chân dung quý tộc ấm: đen sâu dưới trắng sáng, da và lụa mang cả bảng màu, dựa trên Sargent (Artist series)."
+  },
+  "arpit-silent-atlas": {
+    "description": "Bản ảnh tĩnh đồng hành cùng công thức quay phim: tông phim tài liệu du lịch teal và ấm lấy cảm hứng từ 'The Silent Atlas' (dãy Atlas, Maroc)."
+  },
+  "arpit-silver-veil": {
+    "description": "Ngược sáng qua tán cây, loé mờ phủ cả khung, vùng sáng như sữa, đen không bao giờ tới nhưng trung tông vẫn tách bạch."
+  },
+  "arpit-soft-weather": {
+    "description": "Thiết kế gốc cho kiểu ảnh triển lãm đương đại: trời âm u dày, không nắng, bầu trời trắng như mặt phẳng, rơm, xô thơm và đá nhạt."
+  },
+  "arpit-specimen-plate": {
+    "description": "Thiết kế gốc cho ảnh kiểu bách khoa: một vật trên nền nhạt, ánh sáng đều để nhận diện, màu thật, viền đủ sạch để cắt rời."
+  },
+  "arpit-sun-bleached": {
+    "description": "Nắng chan hoà, sáng, trời cyan trên nền ấm: trời và nước mát, da và đất ấm, không có bóng teal bầm làm ảnh cũ."
+  },
+  "arpit-mumbai": {
+    "description": "Phong cách theo địa điểm cho Mumbai ấm, mùa khô, thường ngày: phố ồn ào, nhiều kết cấu, nắng chan hoà, gạch gỉ và các điểm màu nổi."
+  },
+  "arpit-mumbai-monsoon": {
+    "description": "Công thức thiết kế cho gió mùa Mumbai: trời âm u phẳng, phố ướt phản chiếu, mưa mờ và màu sáng nổi trên nền xám."
+  },
+  "arpit-fujicolor-pro-400h": {
+    "description": "Phỏng film Fujicolor Pro 400H đã ngừng sản xuất (2021/2022), được thợ chụp cưới ưa chuộng: hạt cực mịn, da trung tính mát, vai vùng sáng rất dài."
+  },
+  "arpit-fujicolor-superia-400": {
+    "description": "Phỏng 'chất Fuji' kinh điển của film âm bản phổ thông: tương phản và bão hoà vừa, hạt mịn, sắc nét, vùng sáng ánh xanh mát và hơi ám xanh lá-tím."
+  },
+  "arpit-fujifilm-fortia-sp": {
+    "description": "Phỏng film dương bản ISO 50 chỉ bán ở Nhật (2004–2007), bão hoà nhất Fujifilm từng làm, vượt cả Velvia 50."
+  },
+  "arpit-kodachrome-64": {
+    "description": "Kodachrome đúng như Kodak mô tả theo bảng E-55: phim dương bản định hình thế kỷ 20, không phải như trí nhớ của bốn mươi năm slide chiếu."
+  },
+  "arpit-kodak-colorplus-200": {
+    "description": "Film âm bản phổ thông trầm lặng của Kodak: nơi Gold toả sáng thì ColorPlus lùi lại, bớt bão hoà, bớt tương phản và bớt ấm."
+  },
+  "arpit-kodak-ektachrome-e100": {
+    "description": "Phỏng Ektachrome E100 bản hồi sinh 2018: màu trung tính sạch, vùng trắng sáng, hạt cực mịn, tương phản dịu (so với film dương bản)."
+  },
+  "arpit-kodak-ektar-100": {
+    "description": "Phỏng 'film âm bản màu hạt mịn nhất thế giới' của Kodak: bão hoà nhất trong các film âm bản, hạt gần như vô hình, nét thật."
+  },
+  "arpit-kodak-gold-200": {
+    "description": "Chất âm bản ngày nắng của Gold 200: ấm, phai nhẹ, bão hoà mà dịu."
+  },
+  "arpit-kodak-portra-400": {
+    "description": "Tái hiện film âm bản tốc độ cao hạt mịn nhất thế giới theo bảng E-4050: da ấm trung tính, tương phản thấp, dải phơi sáng rộng, hạt khó thấy."
+  },
+  "arpit-kodak-ultramax-400": {
+    "description": "UltraMax đúng như Kodak mô tả theo bảng E-7023: film 400 hiệu thuốc, không phải như ký ức tiệm in ảnh."
   }
 }

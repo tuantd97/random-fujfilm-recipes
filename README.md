@@ -13,7 +13,8 @@ A web app that suggests Fujifilm film simulation recipes based on the weather wh
 - **`/recipes`**: the full list of recipes with filters (search by name/film/description, scene category, film simulation); filters live in the URL
 - **`/recipes/[slug]`**: a detail page per recipe (settings, shooting tips, compatible cameras, categories, similar recipes), prerendered at build time
 - Top header with a menu to switch between Home and Recipes, and an **EN | VI** language switcher
-- **Recipes submenu by film brand**: `/recipes/brand/<slug>` for `kodak`, `fujifilm`, `cine` (CineStill + Kodak Vision3), `ilford-harman`, `other` and `looks`, with the same filters as `/recipes` and a brand tab row that carries them across. The brand is derived from each recipe's `emulates` field in `src/lib/brands.ts`; after `yarn scrape`, check new recipes there (add "look" recipes to `LOOK_SLUGS`).
+- **Two recipe sources**: the Recipes menu lists *All recipes*, *FujiRecipes* (39, from fujirecipes.io) and *Arpit Phillips* (66, from arpitphillips.com Originals and Artist series). Pages: `/recipes/source/fujirecipes` and `/recipes/source/arpit-phillips`, with the same filters as `/recipes` and a tab row that carries them across. Some films exist in both sources with different settings; both are kept and every recipe shows its source.
+- **Film brand filter** (Kodak, Fujifilm, Cine, Ilford & Harman, other brands, looks) on every list (`?brand=<slug>`). It is derived in `src/lib/brands.ts`: from `emulates` for FujiRecipes, from the source's own card labels for Arpit Phillips. Old `/recipes/brand/<slug>` links redirect to the filter.
 - Each recipe has its own shareable link: `/<locale>?r=<slug>` (with a filter: `/<locale>?scene=<scene>&r=<slug>`)
 - English and Vietnamese throughout, including shooting tips, recipe descriptions and setting names
 
@@ -96,6 +97,20 @@ yarn scrape
 ```
 
 Then commit the updated `recipes.json`.
+
+### Arpit Phillips recipes
+
+```bash
+yarn scrape:arpit
+```
+
+`scripts/scrape-arpit.mjs` reads every recipe on the arpitphillips.com Originals page (the Artist series ones are already in it) and writes `src/data/arpit-recipes.json`. It takes only the settings table, a short intro and the card labels (whose film it is, what type), and converts setting and film simulation names to the ones used here so the filters work across sources. The long "why these values" notes are the author's writing and are not copied. The slugs get an `arpit-` prefix.
+
+What the scraper does not produce, and must be added by hand for a new recipe:
+
+- `src/data/arpit-tags.json`: scene categories and three tags per recipe. This assignment is ours, not the author's.
+- `src/data/tips.json` and `src/data/recipes.vi.json`: tips in both languages and the Vietnamese description.
+- Any new setting value wording in `src/lib/setting-values.ts`, and new setting names under `SettingNames` in both message files.
 
 The shooting tips in `src/data/tips.json` and the Vietnamese descriptions in `src/data/recipes.vi.json` are hand-written in our own words and aren't produced by the scraper. The Notes/FAQ articles on fujirecipes.io are the author's copyrighted content and aren't copied; the app only links to the original page. For a new recipe, see **Languages** above (the tips section is hidden if there is no entry).
 

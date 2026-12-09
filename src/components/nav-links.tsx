@@ -11,8 +11,8 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import { Link, usePathname } from "@/i18n/navigation";
-import { brandHref, brands } from "@/lib/brands";
 import { recipes, recipesInScope } from "@/lib/recipes";
+import { sourceHref, sources } from "@/lib/sources";
 import { cn } from "@/lib/utils";
 
 const itemClass =
@@ -36,14 +36,14 @@ function HomeLink({ active }: { active: boolean }) {
 
 function RecipesMenu({ pathname }: { pathname: string }) {
   const t = useTranslations("Nav");
-  const tBrands = useTranslations("Brands");
+  const tSources = useTranslations("Sources");
   const active = pathname.startsWith("/recipes");
   const entries = [
-    { href: brandHref(), name: t("allRecipes"), count: recipes.length },
-    ...brands.map((b) => ({
-      href: brandHref(b.slug),
-      name: tBrands(`${b.slug}.name`),
-      count: recipesInScope({ brand: b.slug }).length,
+    { href: sourceHref(), name: t("allRecipes"), count: recipes.length },
+    ...sources.map((s) => ({
+      href: sourceHref(s.slug),
+      name: tSources(`${s.slug}.name`),
+      count: recipesInScope({ source: s.slug }).length,
     })),
   ];
 

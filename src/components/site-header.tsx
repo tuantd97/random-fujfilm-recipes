@@ -1,6 +1,5 @@
 import { Suspense } from "react";
 import { Aperture } from "lucide-react";
-import { useTranslations } from "next-intl";
 
 import { LanguageSwitcher } from "@/components/language-switcher";
 import { NavLinks, NavLinksFallback } from "@/components/nav-links";
@@ -27,32 +26,5 @@ export function SiteHeader() {
         </div>
       </div>
     </header>
-  );
-}
-
-export function SiteFooter() {
-  const t = useTranslations("Footer");
-  const link = (href: string) =>
-    function FooterLink(chunks: React.ReactNode) {
-      return (
-        <a
-          href={href}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="underline underline-offset-4 hover:text-foreground"
-        >
-          {chunks}
-        </a>
-      );
-    };
-
-  return (
-    <footer className="mx-auto w-full max-w-3xl px-4 py-6 text-center text-xs text-muted-foreground">
-      {t.rich("text", {
-        source: link("https://fujirecipes.io/recipes"),
-        weather: link("https://open-meteo.com"),
-        places: link("https://www.bigdatacloud.com"),
-      })}
-    </footer>
   );
 }

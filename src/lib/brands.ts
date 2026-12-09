@@ -1,8 +1,9 @@
-// Groups recipes by the maker of the film stock they emulate, for the
-// "Recipes" submenu. Derived from `emulates`, so scraped data needs no changes.
+// Groups recipes by the maker of the film stock they emulate, for the brand filter.
+// Derived from `emulates` (fujirecipes.io) or from the card labels (arpitphillips.com),
+// so scraped data needs no changes.
 import type { Recipe } from "@/lib/recipes";
 
-/** Names and descriptions live in the `Brands` messages, keyed by slug. */
+/** Names live in the `Brands` messages, keyed by slug. */
 export type Brand = { slug: string };
 
 export const brands: Brand[] = ["kodak", "fujifilm", "cine", "ilford-harman", "other", "looks"].map(
@@ -28,8 +29,20 @@ const RULES: [brand: string, pattern: RegExp][] = [
   ["other", /agfa|polaroid|lucky|yes!star/i],
 ];
 
-export function brandSlugOf(recipe: Pick<Recipe, "slug" | "emulates">) {
+const ORIGIN_BRANDS: Record<string, string> = {
+  Kodak: "kodak",
+  Fujifilm: "fujifilm",
+  Ilford: "ilford-harman",
+};
+
+export function brandSlugOf(recipe: Pick<Recipe, "slug" | "emulates" | "origin" | "kind">) {
   if (LOOK_SLUGS.has(recipe.slug)) return "looks";
+  if (recipe.origin) {
+    // arpitphillips.com: designed looks and artist series are styles, cinema stock is "cine".
+    if (recipe.kind === "Designed look" || recipe.kind === "Artist series") return "looks";
+    if (recipe.kind === "Cinema stock") return "cine";
+    return ORIGIN_BRANDS[recipe.origin] ?? "looks";
+  }
   const rule = RULES.find(([, pattern]) => pattern.test(recipe.emulates));
   // A newly scraped recipe that matches nothing still lands somewhere sensible.
   return rule?.[0] ?? (recipe.emulates ? "other" : "looks");
@@ -37,8 +50,4 @@ export function brandSlugOf(recipe: Pick<Recipe, "slug" | "emulates">) {
 
 export function findBrand(slug: string | null | undefined) {
   return slug ? brands.find((b) => b.slug === slug) : undefined;
-}
-
-export function brandHref(slug?: string) {
-  return slug ? `/recipes/brand/${slug}` : "/recipes";
 }

@@ -4,25 +4,25 @@ import { useEffect, useRef } from "react";
 import { useTranslations } from "next-intl";
 
 import { Link } from "@/i18n/navigation";
-import { brandHref, brands } from "@/lib/brands";
 import { recipes, recipesInScope } from "@/lib/recipes";
+import { sourceHref, sources } from "@/lib/sources";
 import { cn } from "@/lib/utils";
 
-/** Row of links between the brand pages that carries the current filters along. */
-export function BrandSwitcher({ active, search }: { active?: string; search: string }) {
+/** Tabs between the recipe sources that carry the current filters along. */
+export function SourceSwitcher({ active, search }: { active?: string; search: string }) {
   const t = useTranslations("Catalog");
   const tFilters = useTranslations("Filters");
-  const tBrands = useTranslations("Brands");
+  const tSources = useTranslations("Sources");
   const items = [
     { slug: undefined, name: tFilters("all"), count: recipes.length },
-    ...brands.map((b) => ({
-      slug: b.slug,
-      name: tBrands(`${b.slug}.name`),
-      count: recipesInScope({ brand: b.slug }).length,
+    ...sources.map((s) => ({
+      slug: s.slug,
+      name: tSources(`${s.slug}.name`),
+      count: recipesInScope({ source: s.slug }).length,
     })),
   ];
 
-  // On narrow screens the row scrolls sideways: keep the current brand in view.
+  // On narrow screens the row can scroll sideways: keep the current source in view.
   const navRef = useRef<HTMLElement>(null);
   useEffect(() => {
     const nav = navRef.current;
@@ -34,7 +34,7 @@ export function BrandSwitcher({ active, search }: { active?: string; search: str
   return (
     <nav
       ref={navRef}
-      aria-label={t("brandNav")}
+      aria-label={t("sourceNav")}
       className="relative -mx-4 flex gap-1 overflow-x-auto border-b px-4 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:px-0"
     >
       {items.map((item) => {
@@ -42,7 +42,7 @@ export function BrandSwitcher({ active, search }: { active?: string; search: str
         return (
           <Link
             key={item.slug ?? "all"}
-            href={`${brandHref(item.slug)}${search}`}
+            href={`${sourceHref(item.slug)}${search}`}
             aria-current={current ? "page" : undefined}
             className={cn(
               "-mb-px shrink-0 border-b-2 border-transparent px-2.5 py-2 text-sm font-medium whitespace-nowrap text-muted-foreground transition-colors hover:text-foreground",

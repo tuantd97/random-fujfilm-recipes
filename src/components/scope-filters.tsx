@@ -11,14 +11,17 @@ export type Scope = { scene?: string; tag?: string };
 /**
  * The scene-category row plus a smaller row for the remaining recipe tags.
  * Tag counts are within the selected category; a category change that leaves
- * the selected tag empty drops the tag. With `brand`, counts are within it.
+ * the selected tag empty drops the tag. With `source` and/or `brand`, counts
+ * are within them.
  */
 export function ScopeFilters({
   scene,
   tag,
+  source,
   brand,
   onChange,
 }: Scope & {
+  source?: string;
   brand?: string;
   onChange: (next: Scope) => void;
 }) {
@@ -26,7 +29,7 @@ export function ScopeFilters({
   const text = useRecipeText();
 
   function pickScene(next?: string) {
-    const keepTag = tag && recipesInScope({ scene: next, tag, brand }).length > 0;
+    const keepTag = tag && recipesInScope({ scene: next, tag, source, brand }).length > 0;
     onChange({ scene: next, tag: keepTag ? tag : undefined });
   }
 
@@ -34,10 +37,10 @@ export function ScopeFilters({
     <div className="flex flex-col gap-3">
       <div role="radiogroup" aria-label={t("scenes")} className="flex flex-wrap gap-2">
         <FilterChip active={!scene} onClick={() => pickScene(undefined)}>
-          {t("all")} <span className="opacity-60">{recipesInScope({ brand }).length}</span>
+          {t("all")} <span className="opacity-60">{recipesInScope({ source, brand }).length}</span>
         </FilterChip>
         {scenes.map((s) => {
-          const count = recipesInScope({ scene: s.slug, brand }).length;
+          const count = recipesInScope({ scene: s.slug, source, brand }).length;
           const active = scene === s.slug;
           return (
             <FilterChip
@@ -56,7 +59,7 @@ export function ScopeFilters({
         <span className="mr-1 text-xs font-medium text-muted-foreground">{t("tagLabel")}</span>
         <div role="radiogroup" aria-label={t("tags")} className="contents">
           {extraTags.map((item) => {
-            const count = recipesInScope({ scene, tag: item.slug, brand }).length;
+            const count = recipesInScope({ scene, tag: item.slug, source, brand }).length;
             const active = tag === item.slug;
             return (
               <FilterChip

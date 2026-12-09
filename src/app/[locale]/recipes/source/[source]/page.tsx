@@ -5,73 +5,73 @@ import { getTranslations } from "next-intl/server";
 
 import { CatalogSkeleton } from "@/components/catalog-skeleton";
 import { RecipeCatalog } from "@/components/recipe-catalog";
-import { brands, findBrand } from "@/lib/brands";
 import { parseCatalogParams } from "@/lib/catalog-params";
 import { recipesInScope } from "@/lib/recipes";
+import { findSource, sources } from "@/lib/sources";
 
-type Props = PageProps<"/[locale]/recipes/brand/[brand]">;
+type Props = PageProps<"/[locale]/recipes/source/[source]">;
 
 export function generateStaticParams() {
-  return brands.map((b) => ({ brand: b.slug }));
+  return sources.map((s) => ({ source: s.slug }));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const brand = findBrand((await params).brand);
-  if (!brand) return {};
+  const source = findSource((await params).source);
+  if (!source) return {};
   const t = await getTranslations("Metadata");
-  const tBrands = await getTranslations("Brands");
+  const tSources = await getTranslations("Sources");
   return {
-    title: t("brandTitle", { brand: tBrands(`${brand.slug}.name`) }),
-    description: tBrands(`${brand.slug}.description`),
+    title: t("sourceTitle", { source: tSources(`${source.slug}.name`) }),
+    description: tSources(`${source.slug}.description`),
   };
 }
 
-async function BrandContent({ params, searchParams }: Props) {
-  const brand = findBrand((await params).brand);
-  if (!brand) notFound();
+async function SourceContent({ params, searchParams }: Props) {
+  const source = findSource((await params).source);
+  if (!source) notFound();
   const t = await getTranslations("Catalog");
-  const tBrands = await getTranslations("Brands");
+  const tSources = await getTranslations("Sources");
 
   return (
     <>
       <div>
         <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">
-          {t("brandTitle", { brand: tBrands(`${brand.slug}.name`) })}
+          {t("sourceTitle", { source: tSources(`${source.slug}.name`) })}
         </h1>
         <p className="mt-1 text-muted-foreground">
-          {t("brandCount", { count: recipesInScope({ brand: brand.slug }).length })}{" "}
-          {tBrands(`${brand.slug}.description`)}
+          {t("sourceCount", { count: recipesInScope({ source: source.slug }).length })}{" "}
+          {tSources(`${source.slug}.description`)}
         </p>
       </div>
       <Suspense fallback={<CatalogSkeleton />}>
-        <Catalog brand={brand.slug} searchParams={searchParams} />
+        <Catalog source={source.slug} searchParams={searchParams} />
       </Suspense>
     </>
   );
 }
 
 async function Catalog({
-  brand,
+  source,
   searchParams,
 }: {
-  brand: string;
+  source: string;
   searchParams: Props["searchParams"];
 }) {
   const initialFilters = parseCatalogParams(await searchParams);
   return (
     <RecipeCatalog
-      key={`${brand}:${JSON.stringify(initialFilters)}`}
-      brand={brand}
+      key={`${source}:${JSON.stringify(initialFilters)}`}
+      source={source}
       initialFilters={initialFilters}
     />
   );
 }
 
-export default function BrandPage({ params, searchParams }: Props) {
+export default function SourcePage({ params, searchParams }: Props) {
   return (
     <main className="mx-auto flex w-full max-w-3xl flex-1 flex-col gap-6 px-4 py-6 sm:py-8">
       <Suspense fallback={<CatalogSkeleton />}>
-        <BrandContent params={params} searchParams={searchParams} />
+        <SourceContent params={params} searchParams={searchParams} />
       </Suspense>
     </main>
   );

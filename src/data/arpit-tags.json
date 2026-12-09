@@ -1,0 +1,730 @@
+{
+  "arpit-aps-kodachrome": {
+    "categories": [
+      "street-photography",
+      "travel"
+    ],
+    "scenes": [
+      "Vivid color",
+      "Daylight",
+      "Street"
+    ]
+  },
+  "arpit-aps-portra": {
+    "categories": [
+      "portraits",
+      "street-photography"
+    ],
+    "scenes": [
+      "Portraits",
+      "Skin tones",
+      "Warm tones"
+    ]
+  },
+  "arpit-aps-superia": {
+    "categories": [
+      "portraits",
+      "street-photography"
+    ],
+    "scenes": [
+      "Indoor portraits",
+      "Skin tones",
+      "Mixed light"
+    ]
+  },
+  "arpit-aps-ultramax": {
+    "categories": [
+      "portraits",
+      "street-photography",
+      "travel"
+    ],
+    "scenes": [
+      "Everyday",
+      "Skin tones",
+      "Warm tones"
+    ]
+  },
+  "arpit-fujifilm-acros-100": {
+    "categories": [
+      "black-and-white",
+      "street-photography",
+      "travel"
+    ],
+    "scenes": [
+      "Black & white",
+      "Street",
+      "Documentary"
+    ]
+  },
+  "arpit-ilford-delta-100": {
+    "categories": [
+      "black-and-white",
+      "travel"
+    ],
+    "scenes": [
+      "Black & white",
+      "Architecture",
+      "Daylight"
+    ]
+  },
+  "arpit-ilford-delta-3200": {
+    "categories": [
+      "black-and-white",
+      "night",
+      "street-photography"
+    ],
+    "scenes": [
+      "Black & white",
+      "Night",
+      "Low light"
+    ]
+  },
+  "arpit-ilford-delta-400": {
+    "categories": [
+      "black-and-white",
+      "street-photography"
+    ],
+    "scenes": [
+      "Black & white",
+      "Street",
+      "Low light"
+    ]
+  },
+  "arpit-ilford-fp4-plus-125": {
+    "categories": [
+      "black-and-white",
+      "portraits",
+      "travel"
+    ],
+    "scenes": [
+      "Black & white",
+      "Portraits",
+      "Travel"
+    ]
+  },
+  "arpit-ilford-hp5-plus-400": {
+    "categories": [
+      "black-and-white",
+      "street-photography",
+      "overcast"
+    ],
+    "scenes": [
+      "Black & white",
+      "Documentary",
+      "Overcast"
+    ]
+  },
+  "arpit-ilford-ortho-plus": {
+    "categories": [
+      "black-and-white",
+      "portraits"
+    ],
+    "scenes": [
+      "Black & white",
+      "Portraits",
+      "Moody"
+    ]
+  },
+  "arpit-ilford-pan-f-plus-50": {
+    "categories": [
+      "black-and-white",
+      "travel"
+    ],
+    "scenes": [
+      "Black & white",
+      "Architecture",
+      "Daylight"
+    ]
+  },
+  "arpit-ilford-sfx-200": {
+    "categories": [
+      "black-and-white",
+      "travel"
+    ],
+    "scenes": [
+      "Black & white",
+      "Moody",
+      "Daylight"
+    ]
+  },
+  "arpit-ilford-xp2-super-400": {
+    "categories": [
+      "black-and-white",
+      "street-photography"
+    ],
+    "scenes": [
+      "Black & white",
+      "Street",
+      "Everyday"
+    ]
+  },
+  "arpit-kodak-t-max-400": {
+    "categories": [
+      "black-and-white",
+      "street-photography"
+    ],
+    "scenes": [
+      "Black & white",
+      "Documentary",
+      "Street"
+    ]
+  },
+  "arpit-kodak-tri-x-400": {
+    "categories": [
+      "black-and-white",
+      "street-photography",
+      "portraits"
+    ],
+    "scenes": [
+      "Black & white",
+      "Documentary",
+      "Street"
+    ]
+  },
+  "arpit-kodak-2383-print": {
+    "categories": [
+      "cinematic",
+      "travel",
+      "street-photography"
+    ],
+    "scenes": [
+      "Cinematic",
+      "Warm tones",
+      "Travel"
+    ]
+  },
+  "arpit-kodak-double-x-5222": {
+    "categories": [
+      "black-and-white",
+      "cinematic"
+    ],
+    "scenes": [
+      "Black & white",
+      "Cinematic",
+      "Moody"
+    ]
+  },
+  "arpit-kodak-ektachrome-100d": {
+    "categories": [
+      "cinematic",
+      "travel"
+    ],
+    "scenes": [
+      "Cinematic",
+      "Daylight",
+      "Vivid color"
+    ]
+  },
+  "arpit-kodak-vision3-200t": {
+    "categories": [
+      "cinematic",
+      "night"
+    ],
+    "scenes": [
+      "Cinematic",
+      "Mixed light",
+      "Low light"
+    ]
+  },
+  "arpit-kodak-vision3-250d": {
+    "categories": [
+      "cinematic",
+      "portraits",
+      "travel"
+    ],
+    "scenes": [
+      "Cinematic",
+      "Daylight",
+      "Skin tones"
+    ]
+  },
+  "arpit-kodak-vision3-500t": {
+    "categories": [
+      "cinematic",
+      "night",
+      "street-photography"
+    ],
+    "scenes": [
+      "Cinematic",
+      "Night",
+      "Neon & city lights"
+    ]
+  },
+  "arpit-kodak-vision3-50d": {
+    "categories": [
+      "cinematic",
+      "travel"
+    ],
+    "scenes": [
+      "Cinematic",
+      "Daylight",
+      "Midday sun"
+    ]
+  },
+  "arpit-austurbane": {
+    "categories": [
+      "travel"
+    ],
+    "scenes": [
+      "Architecture",
+      "Warm tones",
+      "Midday sun"
+    ]
+  },
+  "arpit-bewaremyvelvia-bold": {
+    "categories": [
+      "street-photography",
+      "travel"
+    ],
+    "scenes": [
+      "Vivid color",
+      "Street",
+      "Moody"
+    ]
+  },
+  "arpit-bleach-bypass-noir": {
+    "categories": [
+      "street-photography",
+      "cinematic",
+      "night",
+      "overcast"
+    ],
+    "scenes": [
+      "Moody",
+      "Street",
+      "Cinematic"
+    ]
+  },
+  "arpit-chrome-yellow": {
+    "categories": [
+      "travel"
+    ],
+    "scenes": [
+      "Vivid color",
+      "Daylight",
+      "Travel"
+    ]
+  },
+  "arpit-clay-season": {
+    "categories": [
+      "golden-hour",
+      "travel"
+    ],
+    "scenes": [
+      "Warm tones",
+      "Moody",
+      "Golden hour"
+    ]
+  },
+  "arpit-clean-girl": {
+    "categories": [
+      "portraits"
+    ],
+    "scenes": [
+      "Portraits",
+      "Pastel",
+      "Skin tones"
+    ]
+  },
+  "arpit-clerestory": {
+    "categories": [
+      "travel"
+    ],
+    "scenes": [
+      "Architecture",
+      "Moody",
+      "Daylight"
+    ]
+  },
+  "arpit-cold-open": {
+    "categories": [
+      "cinematic",
+      "overcast",
+      "night"
+    ],
+    "scenes": [
+      "Cinematic",
+      "Moody",
+      "Overcast"
+    ]
+  },
+  "arpit-cool-white": {
+    "categories": [
+      "travel"
+    ],
+    "scenes": [
+      "Architecture",
+      "Mixed light",
+      "Everyday"
+    ]
+  },
+  "arpit-dark-ground": {
+    "categories": [
+      "portraits"
+    ],
+    "scenes": [
+      "Portraits",
+      "Moody",
+      "Skin tones"
+    ]
+  },
+  "arpit-divided-light": {
+    "categories": [
+      "travel"
+    ],
+    "scenes": [
+      "Pastel",
+      "Daylight",
+      "Travel"
+    ]
+  },
+  "arpit-fashion-editorial-vogue": {
+    "categories": [
+      "portraits"
+    ],
+    "scenes": [
+      "Portraits",
+      "Skin tones",
+      "Indoor portraits"
+    ]
+  },
+  "arpit-flash-memory": {
+    "categories": [
+      "night",
+      "street-photography"
+    ],
+    "scenes": [
+      "Night",
+      "Everyday",
+      "Low light"
+    ]
+  },
+  "arpit-fresh-install": {
+    "categories": [
+      "travel"
+    ],
+    "scenes": [
+      "Vivid color",
+      "Daylight",
+      "Travel"
+    ]
+  },
+  "arpit-golden-hour-glow": {
+    "categories": [
+      "golden-hour",
+      "portraits"
+    ],
+    "scenes": [
+      "Golden hour",
+      "Warm tones",
+      "Portraits"
+    ]
+  },
+  "arpit-hard-shade": {
+    "categories": [
+      "travel"
+    ],
+    "scenes": [
+      "Architecture",
+      "Midday sun",
+      "Vivid color"
+    ]
+  },
+  "arpit-latitude-zero": {
+    "categories": [
+      "travel",
+      "golden-hour"
+    ],
+    "scenes": [
+      "Travel",
+      "Golden hour",
+      "Vivid color"
+    ]
+  },
+  "arpit-matte-editorial": {
+    "categories": [
+      "portraits",
+      "street-photography"
+    ],
+    "scenes": [
+      "Everyday",
+      "Pastel",
+      "Indoor portraits"
+    ]
+  },
+  "arpit-north-light": {
+    "categories": [
+      "overcast",
+      "portraits"
+    ],
+    "scenes": [
+      "Architecture",
+      "Overcast",
+      "Indoor portraits"
+    ]
+  },
+  "arpit-open-air": {
+    "categories": [
+      "travel"
+    ],
+    "scenes": [
+      "Pastel",
+      "Daylight",
+      "Travel"
+    ]
+  },
+  "arpit-pastel-dream": {
+    "categories": [
+      "portraits"
+    ],
+    "scenes": [
+      "Pastel",
+      "Portraits",
+      "Skin tones"
+    ]
+  },
+  "arpit-pink-chrome": {
+    "categories": [
+      "portraits",
+      "night"
+    ],
+    "scenes": [
+      "Vivid color",
+      "Portraits",
+      "Neon & city lights"
+    ]
+  },
+  "arpit-raking-light": {
+    "categories": [
+      "portraits"
+    ],
+    "scenes": [
+      "Moody",
+      "Portraits",
+      "Skin tones"
+    ]
+  },
+  "arpit-reading-room": {
+    "categories": [
+      "portraits",
+      "night"
+    ],
+    "scenes": [
+      "Indoor portraits",
+      "Warm tones",
+      "Low light"
+    ]
+  },
+  "arpit-revival-house": {
+    "categories": [
+      "cinematic",
+      "street-photography"
+    ],
+    "scenes": [
+      "Cinematic",
+      "Warm tones",
+      "Everyday"
+    ]
+  },
+  "arpit-salon-light": {
+    "categories": [
+      "portraits",
+      "golden-hour"
+    ],
+    "scenes": [
+      "Portraits",
+      "Skin tones",
+      "Warm tones"
+    ]
+  },
+  "arpit-silent-atlas": {
+    "categories": [
+      "cinematic",
+      "travel"
+    ],
+    "scenes": [
+      "Cinematic",
+      "Travel",
+      "Moody"
+    ]
+  },
+  "arpit-silver-veil": {
+    "categories": [
+      "black-and-white",
+      "golden-hour"
+    ],
+    "scenes": [
+      "Black & white",
+      "Moody",
+      "Daylight"
+    ]
+  },
+  "arpit-soft-weather": {
+    "categories": [
+      "overcast",
+      "travel",
+      "street-photography"
+    ],
+    "scenes": [
+      "Overcast",
+      "Moody",
+      "Documentary"
+    ]
+  },
+  "arpit-specimen-plate": {
+    "categories": [
+      "travel"
+    ],
+    "scenes": [
+      "Documentary",
+      "Daylight",
+      "Everyday"
+    ]
+  },
+  "arpit-sun-bleached": {
+    "categories": [
+      "travel",
+      "golden-hour"
+    ],
+    "scenes": [
+      "Midday sun",
+      "Daylight",
+      "Travel"
+    ]
+  },
+  "arpit-mumbai": {
+    "categories": [
+      "street-photography",
+      "travel",
+      "golden-hour"
+    ],
+    "scenes": [
+      "Street",
+      "Vivid color",
+      "Travel"
+    ]
+  },
+  "arpit-mumbai-monsoon": {
+    "categories": [
+      "street-photography",
+      "overcast",
+      "night"
+    ],
+    "scenes": [
+      "Street",
+      "Overcast",
+      "Moody"
+    ]
+  },
+  "arpit-fujicolor-pro-400h": {
+    "categories": [
+      "portraits",
+      "overcast"
+    ],
+    "scenes": [
+      "Portraits",
+      "Pastel",
+      "Skin tones"
+    ]
+  },
+  "arpit-fujicolor-superia-400": {
+    "categories": [
+      "street-photography",
+      "travel"
+    ],
+    "scenes": [
+      "Everyday",
+      "Street",
+      "Daylight"
+    ]
+  },
+  "arpit-fujifilm-fortia-sp": {
+    "categories": [
+      "travel",
+      "golden-hour"
+    ],
+    "scenes": [
+      "Vivid color",
+      "Daylight",
+      "Travel"
+    ]
+  },
+  "arpit-kodachrome-64": {
+    "categories": [
+      "travel",
+      "street-photography"
+    ],
+    "scenes": [
+      "Vivid color",
+      "Daylight",
+      "Travel"
+    ]
+  },
+  "arpit-kodak-colorplus-200": {
+    "categories": [
+      "street-photography",
+      "travel"
+    ],
+    "scenes": [
+      "Everyday",
+      "Daylight",
+      "Street"
+    ]
+  },
+  "arpit-kodak-ektachrome-e100": {
+    "categories": [
+      "travel"
+    ],
+    "scenes": [
+      "Daylight",
+      "Architecture",
+      "Travel"
+    ]
+  },
+  "arpit-kodak-ektar-100": {
+    "categories": [
+      "travel"
+    ],
+    "scenes": [
+      "Vivid color",
+      "Travel",
+      "Daylight"
+    ]
+  },
+  "arpit-kodak-gold-200": {
+    "categories": [
+      "golden-hour",
+      "portraits",
+      "travel"
+    ],
+    "scenes": [
+      "Warm tones",
+      "Golden hour",
+      "Everyday"
+    ]
+  },
+  "arpit-kodak-portra-400": {
+    "categories": [
+      "portraits",
+      "golden-hour",
+      "travel"
+    ],
+    "scenes": [
+      "Portraits",
+      "Skin tones",
+      "Warm tones"
+    ]
+  },
+  "arpit-kodak-ultramax-400": {
+    "categories": [
+      "street-photography",
+      "travel",
+      "portraits"
+    ],
+    "scenes": [
+      "Everyday",
+      "Street",
+      "Warm tones"
+    ]
+  }
+}

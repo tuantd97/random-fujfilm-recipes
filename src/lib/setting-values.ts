@@ -4,6 +4,10 @@ import type { Locale } from "@/i18n/routing";
 
 // Order matters: longer phrases before the words they contain.
 const VI: [RegExp, string][] = [
+  [/Auto White Priority/g, "Ưu tiên trắng tự động"],
+  [/Fluorescent 3 \(Cool White\)/g, "Huỳnh quang 3 (trắng lạnh)"],
+  [/Kelvin \(about 400 K above the room\)/g, "Kelvin (cao hơn đèn trong phòng khoảng 400 K)"],
+  [/Daylight \(or measured to the strobe\)/g, "Ánh sáng ngày (hoặc đo theo đèn strobe)"],
   [/base where possible/g, "ưu tiên ISO gốc"],
   [/avoid Auto/g, "tránh Tự động"],
   [/Auto, base ISO (\d+)/g, "Tự động, ISO gốc $1"],

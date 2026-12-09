@@ -1586,5 +1586,1325 @@
       ],
       "avoid": "Không dành cho kiểu tương phản mạnh, đen sâu: khi đó dùng Tri-X 400 v2 hoặc Acros Street. Ảnh scan đến từ nhiều máy, lab và máy scan khác nhau và phần lớn là cỡ web, nên mức tông chỉ gần đúng và độ hạt được đánh giá từ 5 ảnh cỡ lớn. Ảnh scan và ảnh mẫu giả lập là các cảnh khác nhau. Chưa thử trên máy thật."
     }
+  },
+  "arpit-aps-kodachrome": {
+    "en": {
+      "bestFor": "Hard sun and strong colour, street portraits with deeper skin tones.",
+      "tips": [
+        "Meter the face, not the scene. A blown patch of sky is normal Kodachrome; a muddy face is a failed frame.",
+        "It is built for direct sun with distinct shadows and loses its point in flat overcast light.",
+        "DR200 with a positive Highlight value means a blown sky stays blown, so expose with care."
+      ],
+      "avoid": "Flat overcast light removes what this recipe is built for."
+    },
+    "vi": {
+      "bestFor": "Nắng gắt và màu đậm, chân dung đường phố với màu da sẫm hơn.",
+      "tips": [
+        "Đo sáng theo khuôn mặt, đừng đo theo cả cảnh. Mảng trời cháy là chuyện bình thường của Kodachrome; khuôn mặt tối bùn mới là ảnh hỏng.",
+        "Công thức dành cho nắng trực tiếp có bóng đổ rõ, sang trời âm u phẳng thì mất tác dụng.",
+        "DR200 cùng Highlight dương khiến vùng trời đã cháy là cháy luôn, nên phơi sáng cẩn thận."
+      ],
+      "avoid": "Trời âm u phẳng làm mất đi điều công thức này sinh ra để làm."
+    }
+  },
+  "arpit-aps-portra": {
+    "en": {
+      "bestFor": "Portraits and everyday scenes where skin comes first, especially deeper skin tones.",
+      "tips": [
+        "Built on Reala Ace rather than Classic Chrome on purpose, to keep skin from going muddy.",
+        "Expose skin bright, in the generous Portra way.",
+        "Reala Ace only exists on recent bodies; the source lists a Classic Chrome fallback."
+      ],
+      "avoid": "The author marks this as an original design still waiting for field tests. Needs Reala Ace (firmware 4.00 or later)."
+    },
+    "vi": {
+      "bestFor": "Chân dung và cảnh đời thường lấy màu da làm trọng, nhất là da sẫm.",
+      "tips": [
+        "Cố ý dựng trên Reala Ace thay vì Classic Chrome để da không bị xỉn.",
+        "Phơi sáng cho da sáng, theo kiểu Portra hào phóng.",
+        "Reala Ace chỉ có trên máy đời mới; nguồn có kèm bản dự phòng dùng Classic Chrome."
+      ],
+      "avoid": "Tác giả ghi đây là thiết kế gốc đang chờ chụp thử thực tế. Cần máy có Reala Ace (firmware 4.00 trở lên)."
+    }
+  },
+  "arpit-aps-superia": {
+    "en": {
+      "bestFor": "Indoor portraits under tube light and mixed light, with deeper skin tones.",
+      "tips": [
+        "The cool member of the AP set, tuned for the fluorescent light Mumbai interiors run on.",
+        "Classic Negative with DR400 holds bright windows next to dim rooms.",
+        "Keep ISO high enough for DR400 (ISO 500 or more)."
+      ],
+      "avoid": "The author marks this as an original design still waiting for field tests."
+    },
+    "vi": {
+      "bestFor": "Chân dung trong nhà dưới đèn tuýp và ánh sáng hỗn hợp, màu da sẫm.",
+      "tips": [
+        "Là bản mát của bộ AP, chỉnh cho ánh đèn huỳnh quang trong nhà ở Mumbai.",
+        "Classic Negative kèm DR400 giữ được cửa sổ sáng cạnh căn phòng tối.",
+        "Để ISO đủ cao cho DR400 (từ ISO 500 trở lên)."
+      ],
+      "avoid": "Tác giả ghi đây là thiết kế gốc đang chờ chụp thử thực tế."
+    }
+  },
+  "arpit-aps-ultramax": {
+    "en": {
+      "bestFor": "Everyday colour and street scenes in a warm palette, with deeper skin tones.",
+      "tips": [
+        "Keeps UltraMax's defining behaviour while retuning it for Indian skin and the Mumbai palette.",
+        "Compose around one strong colour: a red door, an orange jacket.",
+        "Expose slightly generous, as with any consumer negative."
+      ],
+      "avoid": "The author marks this as an original design still waiting for field tests."
+    },
+    "vi": {
+      "bestFor": "Ảnh đời thường và đường phố tông ấm, màu da sẫm.",
+      "tips": [
+        "Giữ nét đặc trưng của UltraMax nhưng chỉnh cho da người Ấn và bảng màu Mumbai.",
+        "Bố cục quanh một màu thật mạnh: cánh cửa đỏ, chiếc áo cam.",
+        "Phơi sáng dư nhẹ như mọi film màu phổ thông."
+      ],
+      "avoid": "Tác giả ghi đây là thiết kế gốc đang chờ chụp thử thực tế."
+    }
+  },
+  "arpit-fujifilm-acros-100": {
+    "en": {
+      "bestFor": "Clean, fine-grain black and white in good light.",
+      "tips": [
+        "Plain Acros is the neutral, faithful default; the source suggests Ye for darker skies, R for drama and G for portraits.",
+        "Keep ISO low: Acros is prized for near-invisible grain.",
+        "Clarity 0 is correct; a smooth stock shouldn't look gritty."
+      ],
+      "avoid": "Not for gritty, high-contrast work."
+    },
+    "vi": {
+      "bestFor": "Đen trắng sạch, hạt mịn khi có đủ sáng.",
+      "tips": [
+        "Acros thường là mặc định trung tính, trung thực; nguồn gợi ý thêm lọc Ye cho trời tối hơn, R cho kịch tính, G cho chân dung.",
+        "Giữ ISO thấp vì Acros nổi tiếng với hạt gần như vô hình.",
+        "Clarity 0 là đúng; film mịn thì không nên có cảm giác sần."
+      ],
+      "avoid": "Không hợp ảnh sần, tương phản gắt."
+    }
+  },
+  "arpit-ilford-delta-100": {
+    "en": {
+      "bestFor": "Architecture, landscape details and still life in controlled or good outdoor light.",
+      "tips": [
+        "It is not a low-light film. Treat it like Pan F Plus 50 with a stop more real-world speed.",
+        "A softer, more classic grain alternative at the same speed is Fujifilm Acros 100.",
+        "T-grain gives fine, precise tonality for pictorial work."
+      ],
+      "avoid": "Poor choice in dim light."
+    },
+    "vi": {
+      "bestFor": "Kiến trúc, chi tiết phong cảnh và ảnh tĩnh vật trong ánh sáng tốt.",
+      "tips": [
+        "Không phải film cho thiếu sáng. Dùng như Pan F Plus 50 nhưng nhanh hơn một stop.",
+        "Muốn hạt mềm và cổ điển hơn ở cùng tốc độ thì chọn Fujifilm Acros 100.",
+        "Hạt T-grain cho tông mịn và chính xác, hợp ảnh nghệ thuật."
+      ],
+      "avoid": "Không nên dùng khi thiếu sáng."
+    }
+  },
+  "arpit-ilford-delta-3200": {
+    "en": {
+      "bestFor": "Night, indoors and low-light reportage; a film to shoot in the dark.",
+      "tips": [
+        "Don't be shy about high ISO: the darker it gets, the more the grain shows, as it should.",
+        "Strong grain is the heaviest of any black and white here, with a smoother push character than Kodak's P3200.",
+        "Use it when the light is gone rather than pushing a gentler recipe."
+      ],
+      "avoid": "Not for clean, fine-grain results."
+    },
+    "vi": {
+      "bestFor": "Ảnh đêm, trong nhà và phóng sự thiếu sáng; film để chụp trong bóng tối.",
+      "tips": [
+        "Đừng ngại ISO cao: càng tối hạt càng lộ, đúng chất film.",
+        "Hạt dày nhất trong các công thức đen trắng ở đây, kiểu push mượt hơn P3200 của Kodak.",
+        "Dùng khi hết sáng thay vì ép ISO lên một công thức hiền hơn."
+      ],
+      "avoid": "Không dành cho ảnh sạch, hạt mịn."
+    }
+  },
+  "arpit-ilford-delta-400": {
+    "en": {
+      "bestFor": "Anything from daylight to available light with one recipe.",
+      "tips": [
+        "The film's own range runs EI 200–3200, so it works at both ends without switching.",
+        "For a more forgiving classic reportage look at the same speed, HP5 Plus 400 is the sibling.",
+        "For heavier grain step up to Delta 3200 or Tri-X 400."
+      ],
+      "avoid": "Less forgiving than HP5."
+    },
+    "vi": {
+      "bestFor": "Từ ban ngày đến ánh sáng sẵn có, chỉ cần một công thức.",
+      "tips": [
+        "Dải sử dụng của chính film là EI 200–3200 nên dùng được cả hai đầu mà không cần đổi.",
+        "Muốn vẻ phóng sự cổ điển dễ tính hơn ở cùng tốc độ thì chọn HP5 Plus 400.",
+        "Muốn hạt dày hơn thì lên Delta 3200 hoặc Tri-X 400."
+      ],
+      "avoid": "Kém dễ tính hơn HP5."
+    }
+  },
+  "arpit-ilford-fp4-plus-125": {
+    "en": {
+      "bestFor": "Detail work: architecture, texture, landscape, anything you'd print large.",
+      "tips": [
+        "Give it light and stop worrying: it is a very forgiving film with wide exposure latitude.",
+        "The failure mode is too little light, not too much.",
+        "If you want the film to have an opinion, pick Tri-X or Delta 3200."
+      ],
+      "avoid": "Neutral by design, not a characterful look."
+    },
+    "vi": {
+      "bestFor": "Ảnh chi tiết: kiến trúc, kết cấu, phong cảnh, bất cứ thứ gì định in lớn.",
+      "tips": [
+        "Cho đủ sáng rồi yên tâm: đây là film rất dễ tính, độ rộng phơi sáng lớn.",
+        "Lỗi thường gặp là thiếu sáng chứ không phải thừa sáng.",
+        "Muốn film có 'cá tính' thì chọn Tri-X hoặc Delta 3200."
+      ],
+      "avoid": "Trung tính theo thiết kế, không có chất riêng."
+    }
+  },
+  "arpit-ilford-hp5-plus-400": {
+    "en": {
+      "bestFor": "Classic reportage black and white, from overcast streets to indoor light.",
+      "tips": [
+        "Strong, Small grain gives HP5's prominent but even grain, less clumpy than Tri-X.",
+        "Highlight 0 and Shadow +2 keep medium contrast with natural deep shadows.",
+        "Clarity 0: HP5 is smooth and balanced, so grit would be unfaithful."
+      ],
+      "avoid": "For coarse, punchy contrast pick a Tri-X recipe."
+    },
+    "vi": {
+      "bestFor": "Đen trắng phóng sự cổ điển, từ phố trời mây đến ánh sáng trong nhà.",
+      "tips": [
+        "Hạt Strong, Small cho đúng chất hạt của HP5: rõ nhưng đều, ít vón cục hơn Tri-X.",
+        "Highlight 0 và Shadow +2 giữ tương phản vừa với vùng tối sâu tự nhiên.",
+        "Clarity 0: HP5 mượt và cân bằng, thêm sần là sai chất."
+      ],
+      "avoid": "Muốn tương phản gắt và hạt thô thì chọn công thức Tri-X."
+    }
+  },
+  "arpit-ilford-ortho-plus": {
+    "en": {
+      "bestFor": "Subjects with red, orange or brick, in bright light.",
+      "tips": [
+        "Point it at reds: it only announces itself when something red or orange is in frame.",
+        "Slow and considered: bright light and, ideally, a tripod.",
+        "Watch the sky, the one place the recipe diverges from the real film."
+      ],
+      "avoid": "On a grey street scene it just looks like sharp, neutral black and white."
+    },
+    "vi": {
+      "bestFor": "Chủ thể có màu đỏ, cam hoặc gạch, trong ánh sáng mạnh.",
+      "tips": [
+        "Hướng máy vào màu đỏ: công thức chỉ lộ chất khi có thứ gì đỏ hay cam trong khung.",
+        "Chậm rãi và cân nhắc: ánh sáng mạnh và nên có chân máy.",
+        "Để ý bầu trời, chỗ duy nhất công thức khác với film thật."
+      ],
+      "avoid": "Cảnh phố xám thì chỉ ra đen trắng sắc nét, trung tính."
+    }
+  },
+  "arpit-ilford-pan-f-plus-50": {
+    "en": {
+      "bestFor": "Architecture, product, fine art and controlled-light portraits.",
+      "tips": [
+        "Needs good light; this is not a low-light film.",
+        "For a softer, less etched look, Acros 100 is the alternative.",
+        "Try +Ye or +R on this base for classic architectural sky drama."
+      ],
+      "avoid": "Avoid dim light."
+    },
+    "vi": {
+      "bestFor": "Kiến trúc, sản phẩm, ảnh nghệ thuật và chân dung trong ánh sáng kiểm soát được.",
+      "tips": [
+        "Cần ánh sáng tốt; đây không phải film cho thiếu sáng.",
+        "Muốn mềm và bớt 'khắc' hơn thì dùng Acros 100.",
+        "Thử thêm lọc Ye hoặc R trên nền này để có bầu trời kịch tính kiểu kiến trúc cổ điển."
+      ],
+      "avoid": "Tránh khi thiếu sáng."
+    }
+  },
+  "arpit-ilford-sfx-200": {
+    "en": {
+      "bestFor": "Bright sun with blue sky and foliage, for near-black skies and an unearthly tonal feel.",
+      "tips": [
+        "Bright sun is the design condition: red sensitivity gives near-black skies.",
+        "Meter normally; the filter-factor routine of the real film doesn't carry over.",
+        "Under flat overcast the effect largely disappears."
+      ],
+      "avoid": "In flat light you get a slightly odd regular black and white."
+    },
+    "vi": {
+      "bestFor": "Nắng gắt có trời xanh và cây cối, cho bầu trời gần như đen và tông màu lạ.",
+      "tips": [
+        "Nắng gắt là điều kiện thiết kế: độ nhạy đỏ mở rộng cho trời gần như đen.",
+        "Đo sáng bình thường; thủ tục bù hệ số lọc của film thật không cần ở đây.",
+        "Trời âm u phẳng thì hiệu ứng gần như mất."
+      ],
+      "avoid": "Ánh sáng phẳng cho ra đen trắng hơi lạ."
+    }
+  },
+  "arpit-ilford-xp2-super-400": {
+    "en": {
+      "bestFor": "Clean 400-speed black and white when you don't want the film to show.",
+      "tips": [
+        "Give it light: meter for the shadows and let the highlights ride (DR400 and Highlight −2 catch them).",
+        "Don't push it. If the light is gone, change recipe, not ISO.",
+        "Compared with HP5 (forgiving) and Tri-X (coarse), XP2 is the clean one."
+      ],
+      "avoid": "Not for heavy grain or gritty looks."
+    },
+    "vi": {
+      "bestFor": "Đen trắng 400 sạch khi bạn không muốn thấy film.",
+      "tips": [
+        "Cho đủ sáng: đo theo vùng tối và để vùng sáng tự trôi (DR400 và Highlight −2 sẽ đỡ lại).",
+        "Đừng push. Hết sáng thì đổi công thức, không phải đổi ISO.",
+        "So với HP5 (dễ tính) và Tri-X (thô), XP2 là bản sạch nhất."
+      ],
+      "avoid": "Không hợp hạt dày hay ảnh sần."
+    }
+  },
+  "arpit-kodak-t-max-400": {
+    "en": {
+      "bestFor": "Black and white documentary work with high sharpness and fine grain.",
+      "tips": [
+        "Sharpness +2 is a deliberate break from the rules, no other 400-speed film recipe here gets it.",
+        "There is no soft shoulder, which changes how you expose it: protect the highlights.",
+        "The tone curve is gentler than its closest rival."
+      ],
+      "avoid": "Not warm and loose like Tri-X."
+    },
+    "vi": {
+      "bestFor": "Ảnh tài liệu đen trắng cần độ nét cao và hạt mịn.",
+      "tips": [
+        "Sharpness +2 là cố ý phá quy tắc, không công thức 400 nào khác ở đây dùng mức này.",
+        "Film không có vai sáng mềm, nên cách phơi sáng khác đi: hãy bảo vệ vùng sáng.",
+        "Đường cong tông nhẹ hơn đối thủ gần nhất."
+      ],
+      "avoid": "Không ấm và phóng khoáng như Tri-X."
+    }
+  },
+  "arpit-kodak-tri-x-400": {
+    "en": {
+      "bestFor": "Gritty, punchy reportage black and white.",
+      "tips": [
+        "Clarity +3 is a deliberate exception: Tri-X's tactile mid-tone bite needs it.",
+        "Strong, Large grain is the heavy, clumpy Tri-X grain.",
+        "High ISO is by design; Tri-X is often shot or pushed at 800–1600."
+      ],
+      "avoid": "Not for smooth, clean black and white."
+    },
+    "vi": {
+      "bestFor": "Đen trắng phóng sự sần và có lực.",
+      "tips": [
+        "Clarity +3 là ngoại lệ cố ý: chất 'cắn' ở trung tông của Tri-X cần đến nó.",
+        "Hạt Strong, Large là kiểu hạt thô, vón cục đặc trưng của Tri-X.",
+        "ISO cao là chủ ý; Tri-X hay được chụp hoặc push ở 800–1600."
+      ],
+      "avoid": "Không hợp đen trắng mượt và sạch."
+    }
+  },
+  "arpit-kodak-2383-print": {
+    "en": {
+      "bestFor": "The 'Hollywood' look: teal shadows, warm skin and highlights.",
+      "tips": [
+        "A Vision3 negative printed on 2383 stock: richer contrast and saturation than the raw negative.",
+        "Expose slightly under (−1/3 to 0 EV) to keep colour dense.",
+        "Pair it with warm, golden light for the full effect."
+      ],
+      "avoid": "Not neutral; the grade is strong on purpose."
+    },
+    "vi": {
+      "bestFor": "Chất 'Hollywood': bóng teal, da và vùng sáng ấm.",
+      "tips": [
+        "Là film âm bản Vision3 in trên phim chiếu 2383: tương phản và màu đậm hơn âm bản gốc.",
+        "Phơi sáng thiếu nhẹ (−1/3 đến 0 EV) để giữ màu đặc.",
+        "Kết hợp ánh sáng vàng ấm để ra đủ chất."
+      ],
+      "avoid": "Không trung tính; tông màu mạnh là chủ ý."
+    }
+  },
+  "arpit-kodak-double-x-5222": {
+    "en": {
+      "bestFor": "Black-and-white cinema look with grain and mood.",
+      "tips": [
+        "The stock behind many classic black-and-white films, with its own grain and contrast identity.",
+        "Strong, Large grain and Clarity +1 give a cinematic bite.",
+        "Add the red filter version for dramatic skies."
+      ],
+      "avoid": "Different from the still-photography black-and-white recipes: grainier and more dramatic."
+    },
+    "vi": {
+      "bestFor": "Đen trắng kiểu phim điện ảnh, có hạt và không khí.",
+      "tips": [
+        "Film đứng sau nhiều phim đen trắng kinh điển, với chất hạt và tương phản riêng.",
+        "Hạt Strong, Large và Clarity +1 cho độ 'cắn' điện ảnh.",
+        "Thêm bản lọc đỏ để có bầu trời kịch tính."
+      ],
+      "avoid": "Khác các công thức đen trắng cho ảnh tĩnh: hạt thô và kịch tính hơn."
+    }
+  },
+  "arpit-kodak-ektachrome-100d": {
+    "en": {
+      "bestFor": "Bright daylight with clean, positive-film colour.",
+      "tips": [
+        "A reversal (slide) cinema stock, structurally different from the Vision3 negatives.",
+        "Slide discipline: expose for the highlights, −1/3 to 0 EV.",
+        "Daylight balanced; under tungsten it goes amber."
+      ],
+      "avoid": "Not for dim or tungsten-lit scenes."
+    },
+    "vi": {
+      "bestFor": "Ánh sáng ban ngày với màu sạch kiểu phim dương bản.",
+      "tips": [
+        "Là film điện ảnh dương bản (slide), khác cấu trúc với các film âm bản Vision3.",
+        "Kỷ luật của slide: phơi sáng theo vùng sáng, −1/3 đến 0 EV.",
+        "Cân bằng cho ánh sáng ngày; dưới đèn tungsten sẽ ngả hổ phách."
+      ],
+      "avoid": "Không hợp cảnh thiếu sáng hay đèn tungsten."
+    }
+  },
+  "arpit-kodak-vision3-200t": {
+    "en": {
+      "bestFor": "Interiors that step outside: tungsten and mixed light.",
+      "tips": [
+        "It is the interior stock that also goes outside, the one that crosses over between 50D/250D and 500T.",
+        "Give it light: two stops of highlight headroom make underexposure the real risk.",
+        "If interiors read too teal, nudge +Red / −Blue; don't cool it further."
+      ],
+      "avoid": "Not a daylight-only look."
+    },
+    "vi": {
+      "bestFor": "Cảnh trong nhà ra ngoài trời: đèn tungsten và ánh sáng hỗn hợp.",
+      "tips": [
+        "Là film cho cảnh trong nhà nhưng vẫn dùng được ngoài trời, nằm giữa nhóm 50D/250D và 500T.",
+        "Cho đủ sáng: vùng sáng còn dư hai stop nên rủi ro thật là thiếu sáng.",
+        "Nếu cảnh trong nhà quá teal, thêm Đỏ / bớt Xanh dương; đừng làm lạnh thêm."
+      ],
+      "avoid": "Không phải kiểu chỉ dành cho ánh sáng ngày."
+    }
+  },
+  "arpit-kodak-vision3-250d": {
+    "en": {
+      "bestFor": "Clean, natural, low-contrast daylight cinema.",
+      "tips": [
+        "Soft, directional daylight suits it best: cloudy noon, open shade, backlit faces.",
+        "Highlight −2 with DR400 keeps clouds and windows.",
+        "Slight positive exposure compensation keeps skin bright."
+      ],
+      "avoid": "Not for night or tungsten scenes."
+    },
+    "vi": {
+      "bestFor": "Ánh sáng ngày điện ảnh sạch, tự nhiên, tương phản thấp.",
+      "tips": [
+        "Hợp nhất với ánh sáng ngày mềm, có hướng: trưa nhiều mây, bóng râm, mặt người ngược sáng.",
+        "Highlight −2 cùng DR400 giữ mây và cửa sổ.",
+        "Bù sáng dương nhẹ để da sáng."
+      ],
+      "avoid": "Không hợp cảnh đêm hay đèn tungsten."
+    }
+  },
+  "arpit-kodak-vision3-500t": {
+    "en": {
+      "bestFor": "Night streets and interiors under tungsten light.",
+      "tips": [
+        "Tungsten WB (≈3200K) renders practical lights warm while the air turns blue.",
+        "Meter for the light sources, −1/3 to +1/3 EV, so signs don't clip.",
+        "It is the clean, accurate sibling of the stylised CineStill 800T."
+      ],
+      "avoid": "Too blue in daylight."
+    },
+    "vi": {
+      "bestFor": "Phố đêm và cảnh trong nhà dưới đèn tungsten.",
+      "tips": [
+        "WB tungsten (≈3200K) cho đèn ấm còn không khí ngả xanh.",
+        "Đo sáng theo nguồn sáng, −1/3 đến +1/3 EV, để biển hiệu không cháy.",
+        "Là bản sạch, chính xác của CineStill 800T vốn mang nhiều chất riêng."
+      ],
+      "avoid": "Ban ngày sẽ rất xanh."
+    }
+  },
+  "arpit-kodak-vision3-50d": {
+    "en": {
+      "bestFor": "Bright exteriors and sunny scenes with pristine detail.",
+      "tips": [
+        "Finest-grain, cleanest cinema stock, famous for highlight latitude.",
+        "ISO tops out low (500–1600) because this is a slow, daylight film.",
+        "Great for bright outdoor scenes where you want to hold highlights."
+      ],
+      "avoid": "Daylight only; not for low light."
+    },
+    "vi": {
+      "bestFor": "Cảnh ngoài trời sáng và nắng với chi tiết sạch.",
+      "tips": [
+        "Film điện ảnh hạt mịn nhất, sạch nhất, nổi tiếng với dải sáng rộng.",
+        "ISO tối đa thấp (500–1600) vì đây là film chậm, cân bằng cho ánh sáng ngày.",
+        "Hợp cảnh ngoài trời sáng khi muốn giữ vùng sáng."
+      ],
+      "avoid": "Chỉ dành cho ánh sáng ngày; không hợp thiếu sáng."
+    }
+  },
+  "arpit-austurbane": {
+    "en": {
+      "bestFor": "Brand and boutique interiors: warm whitespace, muted metals, hard light on plaster.",
+      "tips": [
+        "Classic Chrome has natively cool shadows, so warming it with +2 Red is a correction rather than a style.",
+        "Keep the Blue shift small: a heavy yellow lean turns oat plaster into cream and dates the look.",
+        "Grain is off on purpose for a clean commercial finish."
+      ],
+      "avoid": "Not for gritty street work."
+    },
+    "vi": {
+      "bestFor": "Nội thất thương hiệu và boutique: khoảng trắng ấm, kim loại dịu, nắng gắt trên vữa.",
+      "tips": [
+        "Classic Chrome vốn có bóng ngả lạnh, nên +2 Đỏ là để sửa chứ không phải để tạo kiểu.",
+        "Giữ độ lệch Xanh dương nhỏ: ngả vàng nhiều sẽ biến vữa màu yến mạch thành kem và làm ảnh cũ đi.",
+        "Tắt hạt có chủ ý để ảnh sạch, đậm chất thương mại."
+      ],
+      "avoid": "Không hợp ảnh phố sần."
+    }
+  },
+  "arpit-bewaremyvelvia-bold": {
+    "en": {
+      "bestFor": "Bold, saturated, dramatic street and travel frames.",
+      "tips": [
+        "Inspired by the vivid Velvia style of @bewaremyfuji, and its signature multiple exposures suit the punch.",
+        "Go bolder with Color +3 and WB +2R/−3B; calmer with Color +1.",
+        "Color Chrome Effect on top of Velvia is the Fortia-style extreme."
+      ],
+      "avoid": "Too intense for soft portraits."
+    },
+    "vi": {
+      "bestFor": "Ảnh phố và du lịch đậm màu, kịch tính.",
+      "tips": [
+        "Lấy cảm hứng từ phong cách Velvia rực của @bewaremyfuji; kiểu chụp phơi sáng kép đặc trưng của anh rất hợp độ mạnh này.",
+        "Muốn mạnh hơn thì Color +3 và WB +2R/−3B; dịu hơn thì Color +1.",
+        "Color Chrome Effect chồng lên Velvia là kiểu cực đoan giống Fortia."
+      ],
+      "avoid": "Quá gắt cho chân dung mềm."
+    }
+  },
+  "arpit-bleach-bypass-noir": {
+    "en": {
+      "bestFor": "Silvery, desaturated urban drama: noir street and architecture.",
+      "tips": [
+        "It models a real darkroom process: skipped bleach keeps silver, giving low saturation and high contrast.",
+        "Built on the Eterna Bleach Bypass base, often called the most underrated simulation.",
+        "Suits night, rain and concrete."
+      ],
+      "avoid": "Not for warm, sunny holiday pictures."
+    },
+    "vi": {
+      "bestFor": "Kịch tính đô thị màu bạc, ít màu: phố và kiến trúc kiểu noir.",
+      "tips": [
+        "Mô phỏng một quy trình phòng tối thật: bỏ bước tẩy để giữ bạc, cho màu nhạt và tương phản cao.",
+        "Dựng trên nền Eterna Bleach Bypass, thường được coi là giả lập bị đánh giá thấp nhất.",
+        "Hợp đêm, mưa và bê tông."
+      ],
+      "avoid": "Không hợp ảnh nghỉ mát nắng ấm."
+    }
+  },
+  "arpit-chrome-yellow": {
+    "en": {
+      "bestFor": "High-chroma yellow-through-green scenes: sunflowers, fields, autumn foliage.",
+      "tips": [
+        "Built from measuring Van Gogh's palette, which runs from chrome yellow into olive and viridian with almost no red.",
+        "Color stays at 0 because Velvia is already the most saturated base; restraint leaves Color Chrome Effect room to work.",
+        "Color Chrome Effect Strong keeps it from becoming a poster."
+      ],
+      "avoid": "Not for portraits or red-dominated scenes."
+    },
+    "vi": {
+      "bestFor": "Cảnh vàng đến xanh lá rất đậm: hoa hướng dương, đồng, lá thu.",
+      "tips": [
+        "Dựng từ việc đo bảng màu của Van Gogh: từ vàng chrome sang ô-liu và xanh viridian, gần như không có đỏ.",
+        "Color giữ ở 0 vì Velvia đã là nền bão hoà nhất; tiết chế để Color Chrome Effect còn chỗ làm việc.",
+        "Color Chrome Effect Strong giữ ảnh khỏi thành tấm poster."
+      ],
+      "avoid": "Không hợp chân dung hay cảnh nhiều màu đỏ."
+    }
+  },
+  "arpit-clay-season": {
+    "en": {
+      "bestFor": "Earth tones in autumn light: adobe walls, linen, skin, dust and coffee.",
+      "tips": [
+        "Warmth is carried by hue rather than saturation: browns, tans, terracotta, desaturated but not drained.",
+        "If skin goes orange, pull WB Red down to +1 before touching Color.",
+        "For deeper and moodier, lower Shadow to 0 and Exposure −1/3."
+      ],
+      "avoid": "Not for cool or neon scenes."
+    },
+    "vi": {
+      "bestFor": "Tông đất trong ánh sáng mùa thu: tường adobe, vải lanh, da, bụi và cà phê.",
+      "tips": [
+        "Độ ấm đến từ màu sắc chứ không từ độ bão hoà: nâu, be, đất nung, nhạt nhưng không bị rút kiệt.",
+        "Nếu da ngả cam, hạ WB Đỏ xuống +1 trước khi đụng tới Color.",
+        "Muốn sâu và trầm hơn, hạ Shadow về 0 và Exposure −1/3."
+      ],
+      "avoid": "Không hợp cảnh lạnh hay neon."
+    }
+  },
+  "arpit-clean-girl": {
+    "en": {
+      "bestFor": "Bright, airy portraits with white-dominant colour and soft peach skin.",
+      "tips": [
+        "Light is 80% of this look: window light, open shade, overcast. Harsh midday sun fights it.",
+        "Expose bright; DR400 with Highlight −1.5 holds whites at +1.",
+        "Auto White Priority is the engine of the look, not a detail."
+      ],
+      "avoid": "Not for gritty or moody scenes."
+    },
+    "vi": {
+      "bestFor": "Chân dung sáng, thoáng, thiên về trắng, da hồng đào mềm.",
+      "tips": [
+        "Ánh sáng chiếm 80% phong cách này: cửa sổ, bóng râm, trời mây. Nắng gắt trưa làm hỏng nó.",
+        "Phơi sáng sáng; DR400 cùng Highlight −1.5 giữ vùng trắng ở +1.",
+        "Auto White Priority là động cơ của phong cách, không phải chi tiết phụ."
+      ],
+      "avoid": "Không hợp cảnh sần hay trầm."
+    }
+  },
+  "arpit-clerestory": {
+    "en": {
+      "bestFor": "Gothic interiors: a shaft of light through high windows against cold stone.",
+      "tips": [
+        "Clarity 0 matters most: window mullions against blown glass are exactly where Clarity fringes.",
+        "The setting survives the sun going behind a cloud without being touched.",
+        "Sharpness 0: carved stone and wood grain want detail without harshness."
+      ],
+      "avoid": "Not for flat, evenly lit interiors."
+    },
+    "vi": {
+      "bestFor": "Nội thất gothic: tia sáng qua cửa sổ cao đổ lên đá lạnh.",
+      "tips": [
+        "Clarity 0 là quan trọng nhất: song cửa sổ trước kính cháy sáng chính là chỗ Clarity dễ tạo viền.",
+        "Thiết lập vẫn ổn khi mặt trời lẩn sau mây mà không cần chỉnh lại.",
+        "Sharpness 0: đá chạm và vân gỗ cần chi tiết mà không gắt."
+      ],
+      "avoid": "Không hợp nội thất ánh sáng đều, phẳng."
+    }
+  },
+  "arpit-cold-open": {
+    "en": {
+      "bestFor": "Cool, desaturated, tense grades for thriller-like frames.",
+      "tips": [
+        "Colour is pulled back, blues held, shadows that close rather than lift.",
+        "If faces go corpse-grey, lift WB Red to −1 before touching Color.",
+        "For a full thriller, Shadow +2 and Exposure −2/3 (watch shadow noise)."
+      ],
+      "avoid": "Too cold for warm, friendly scenes."
+    },
+    "vi": {
+      "bestFor": "Tông lạnh, ít màu, căng thẳng cho khung hình kiểu phim kinh dị.",
+      "tips": [
+        "Màu bị kéo lùi, giữ xanh dương, vùng tối khép lại thay vì nâng.",
+        "Nếu mặt xám như xác, nâng WB Đỏ lên −1 trước khi đụng Color.",
+        "Muốn hẳn phong cách phim ly kỳ, Shadow +2 và Exposure −2/3 (coi chừng nhiễu vùng tối)."
+      ],
+      "avoid": "Quá lạnh cho cảnh ấm áp, thân thiện."
+    }
+  },
+  "arpit-cool-white": {
+    "en": {
+      "bestFor": "Retro-futurist institutional interiors under fluorescent light.",
+      "tips": [
+        "Overhead fluorescent practicals, cream, mint and mustard, chrome and formica.",
+        "Clarity −1 also helps faces under light landing straight from above, the least flattering direction.",
+        "Grain Weak and Large, in the manner of motion-picture film."
+      ],
+      "avoid": "Not for outdoors or warm tungsten scenes."
+    },
+    "vi": {
+      "bestFor": "Nội thất công sở kiểu hoài cổ tương lai dưới đèn huỳnh quang.",
+      "tips": [
+        "Đèn huỳnh quang trên trần, màu kem, bạc hà và vàng mù tạt, crôm và formica.",
+        "Clarity −1 cũng giúp khuôn mặt dưới ánh sáng rọi thẳng từ trên xuống, hướng kém đẹp nhất.",
+        "Hạt Weak, Large theo kiểu film điện ảnh."
+      ],
+      "avoid": "Không hợp ngoài trời hay cảnh đèn tungsten ấm."
+    }
+  },
+  "arpit-dark-ground": {
+    "en": {
+      "bestFor": "Old Master-style portraits: near-black warm ground, one soft key, no fill.",
+      "tips": [
+        "Exposure −2/3 to −1/3 keeps umber and sienna readable instead of crushing.",
+        "The warm ground comes from pigment, not light, so the WB shift is a light touch.",
+        "Reala Ace keeps skin luminous without being warm."
+      ],
+      "avoid": "Needs a controlled single light source."
+    },
+    "vi": {
+      "bestFor": "Chân dung kiểu tranh cổ điển: nền ấm gần đen, một đèn chính mềm, không đèn phụ.",
+      "tips": [
+        "Exposure −2/3 đến −1/3 giữ sắc nâu đất và sienna đọc được thay vì tối bệt.",
+        "Nền ấm đến từ bột màu chứ không từ ánh sáng, nên độ lệch WB chỉ nhẹ nhàng.",
+        "Reala Ace giữ da sáng mà không bị ấm."
+      ],
+      "avoid": "Cần một nguồn sáng đơn kiểm soát được."
+    }
+  },
+  "arpit-divided-light": {
+    "en": {
+      "bestFor": "Neo-Impressionist daylight with cool, violet shadows.",
+      "tips": [
+        "Same lifted, no-black tone scale as Open Air with deliberately cooled shadows.",
+        "WB shifts toward Blue (+2) because the highlights carry little warmth to lose.",
+        "Color Chrome FX Blue stays Off; violet carries almost half the palette."
+      ],
+      "avoid": "Not for dark, contrasty scenes."
+    },
+    "vi": {
+      "bestFor": "Ánh sáng ngày kiểu Tân Ấn tượng với bóng lạnh ánh tím.",
+      "tips": [
+        "Cùng thang tông nâng, không có đen như Open Air nhưng bóng cố ý làm lạnh.",
+        "WB lệch về Xanh dương (+2) vì vùng sáng ít ấm để mất.",
+        "Color Chrome FX Blue để Off; sắc tím chiếm gần nửa bảng màu."
+      ],
+      "avoid": "Không hợp cảnh tối, tương phản mạnh."
+    }
+  },
+  "arpit-fashion-editorial-vogue": {
+    "en": {
+      "bestFor": "Polished fashion and beauty portraits with clean, controlled colour.",
+      "tips": [
+        "Pro Neg Hi gives the punch; the source notes Pro Neg splits by lighting: Hi for controlled, contrasty light.",
+        "For classic black-and-white couture switch the simulation to Acros.",
+        "For a warmer beauty look try WB +1R/−2B and Color 0."
+      ],
+      "avoid": "Not for casual, flat-light snapshots."
+    },
+    "vi": {
+      "bestFor": "Chân dung thời trang và làm đẹp bóng bẩy, màu sạch, kiểm soát tốt.",
+      "tips": [
+        "Pro Neg Hi mang lại độ mạnh; nguồn lưu ý dòng Pro Neg chia theo ánh sáng: Hi cho ánh sáng kiểm soát, tương phản cao.",
+        "Muốn thời trang đen trắng cổ điển thì đổi giả lập sang Acros.",
+        "Muốn vẻ làm đẹp ấm hơn, thử WB +1R/−2B và Color 0."
+      ],
+      "avoid": "Không hợp ảnh chụp nhanh dưới ánh sáng phẳng."
+    }
+  },
+  "arpit-flash-memory": {
+    "en": {
+      "bestFor": "Direct-flash snapshots: late-2000s compact-camera look.",
+      "tips": [
+        "Auto white balance breaks the usual fixed-WB rule on purpose: the drift between flash and room light is part of the look.",
+        "Harsh direct flash, skin a stop too bright, background falling to black.",
+        "Sharpening you can see is intentional."
+      ],
+      "avoid": "Not for soft, natural light."
+    },
+    "vi": {
+      "bestFor": "Ảnh chụp nhanh dùng flash trực tiếp: chất máy compact cuối thập niên 2000.",
+      "tips": [
+        "Auto white balance phá quy tắc WB cố định có chủ ý: sự trôi giữa flash và đèn phòng là một phần của phong cách.",
+        "Flash trực tiếp gắt, da sáng hơn một stop, nền rơi về đen.",
+        "Độ nét 'lộ' là chủ ý."
+      ],
+      "avoid": "Không hợp ánh sáng mềm, tự nhiên."
+    }
+  },
+  "arpit-fresh-install": {
+    "en": {
+      "bestFor": "Impossibly blue skies and greener-than-green grass, 2005–2012 tech-optimism look.",
+      "tips": [
+        "Grain Off: it's glossy digital imagery, and grain over a clean sky reads as noise.",
+        "Clarity 0 on purpose: smooth bokeh works against local contrast.",
+        "Velvia base for the saturated skies."
+      ],
+      "avoid": "Not for subtle or moody scenes."
+    },
+    "vi": {
+      "bestFor": "Trời xanh khó tin, cỏ xanh hơn cả xanh: chất lạc quan công nghệ 2005–2012.",
+      "tips": [
+        "Tắt hạt: đây là ảnh kỹ thuật số bóng bẩy, hạt trên bầu trời sạch chỉ giống nhiễu.",
+        "Clarity 0 có chủ ý: bokeh mượt đi ngược với tương phản cục bộ.",
+        "Nền Velvia cho bầu trời bão hoà."
+      ],
+      "avoid": "Không hợp cảnh tinh tế hay trầm."
+    }
+  },
+  "arpit-golden-hour-glow": {
+    "en": {
+      "bestFor": "The last hour of sun: honeyed light, soft radiant highlights, gentle skin.",
+      "tips": [
+        "A look rather than a film: the last hour of sun, intensified.",
+        "DR400 with a warm daylight WB keeps the highlights creamy.",
+        "Backlight and low sun show it best."
+      ],
+      "avoid": "Needs warm, low sun to make sense."
+    },
+    "vi": {
+      "bestFor": "Giờ nắng cuối ngày: ánh sáng như mật ong, vùng sáng mềm toả sáng, da dịu.",
+      "tips": [
+        "Đây là một phong cách chứ không phải một cuộn film: giờ nắng cuối, được tăng cường.",
+        "DR400 cùng WB ngày ấm giữ vùng sáng mịn như kem.",
+        "Ngược sáng và nắng thấp cho thấy rõ nhất."
+      ],
+      "avoid": "Cần nắng thấp, ấm mới có nghĩa."
+    }
+  },
+  "arpit-hard-shade": {
+    "en": {
+      "bestFor": "Hard sun on built form with a tree in it.",
+      "tips": [
+        "Black floor that holds no colour, dark saturated sky, warm plaster and earth above.",
+        "Highlight −2 keeps lit plaster at a normal white instead of clipping on this hard Velvia base.",
+        "Foliage reads as a dark mass rather than as greenery."
+      ],
+      "avoid": "Not for soft, overcast light."
+    },
+    "vi": {
+      "bestFor": "Nắng gắt trên khối công trình có cây trong khung.",
+      "tips": [
+        "Nền đen không giữ màu, bầu trời tối bão hoà, vữa và đất ấm ở phía trên.",
+        "Highlight −2 giữ vữa dưới nắng ở mức trắng bình thường thay vì cháy trên nền Velvia gắt này.",
+        "Tán lá đọc thành một khối tối chứ không phải màu xanh."
+      ],
+      "avoid": "Không hợp ánh sáng mềm, trời âm u."
+    }
+  },
+  "arpit-latitude-zero": {
+    "en": {
+      "bestFor": "The tropics: Bali, Kerala and similar, for the two good hours of light a day.",
+      "tips": [
+        "Built around deep greens that aren't clinical and sunsets that hold their gradient.",
+        "DR400 handles sun in frame and specular water (ISO floor 500).",
+        "Grain Weak, Small: dense foliage plus heavy grain turns to mush."
+      ],
+      "avoid": "Not for flat, grey light."
+    },
+    "vi": {
+      "bestFor": "Vùng nhiệt đới: Bali, Kerala và những nơi tương tự, trong hai giờ ánh sáng đẹp mỗi ngày.",
+      "tips": [
+        "Dựng quanh xanh lá sâu không lạnh lẽo và hoàng hôn giữ được dải chuyển.",
+        "DR400 xử lý nắng trong khung và mặt nước phản chiếu (ISO tối thiểu 500).",
+        "Hạt Weak, Small: lá dày cộng hạt nặng sẽ thành bột."
+      ],
+      "avoid": "Không hợp ánh sáng xám, phẳng."
+    }
+  },
+  "arpit-matte-editorial": {
+    "en": {
+      "bestFor": "Muted, airy lifestyle-magazine look with matte blacks.",
+      "tips": [
+        "Warmer and cosier: WB +2R/−2B. Cooler, Scandi: WB −1R/+1B.",
+        "Eterna already moves blues toward cyan, so cool shifts can overdo it.",
+        "For a more faded look, Shadow −2 and Highlight −2 with Exposure +1."
+      ],
+      "avoid": "Not for punchy, high-contrast work."
+    },
+    "vi": {
+      "bestFor": "Phong cách tạp chí lối sống tiết chế, thoáng, đen mờ matte.",
+      "tips": [
+        "Ấm và ấm cúng hơn: WB +2R/−2B. Mát kiểu Scandi: WB −1R/+1B.",
+        "Eterna đã đẩy xanh dương về cyan nên thêm lạnh dễ quá tay.",
+        "Muốn phai hơn: Shadow −2 và Highlight −2, Exposure +1."
+      ],
+      "avoid": "Không hợp ảnh mạnh, tương phản cao."
+    }
+  },
+  "arpit-north-light": {
+    "en": {
+      "bestFor": "Interiors and architecture in even, directionless light.",
+      "tips": [
+        "Built on Pro Neg Std, the base Fujifilm made for accurate colour under controlled light.",
+        "WB is fixed so a set of frames, a room from six angles, cuts together.",
+        "Named for the light architects and painters prefer: even and honest about materials."
+      ],
+      "avoid": "Less suited to dramatic, contrasty scenes."
+    },
+    "vi": {
+      "bestFor": "Nội thất và kiến trúc trong ánh sáng đều, không hướng.",
+      "tips": [
+        "Dựng trên Pro Neg Std, nền Fujifilm làm cho màu chính xác dưới ánh sáng kiểm soát được.",
+        "WB cố định để cả loạt ảnh, một căn phòng từ sáu góc, ghép với nhau được.",
+        "Đặt tên theo ánh sáng kiến trúc sư và hoạ sĩ ưa chuộng: đều và trung thực với vật liệu."
+      ],
+      "avoid": "Ít hợp cảnh kịch tính, tương phản mạnh."
+    }
+  },
+  "arpit-open-air": {
+    "en": {
+      "bestFor": "Impressionist daylight: no black in the frame and shadows that carry colour.",
+      "tips": [
+        "DR400 with Shadow −2 gives the biggest shadow lift in the bank; here the lift is the point.",
+        "Violet in the darks, a general high-key lift.",
+        "The ISO floor lands at 500 with DR400."
+      ],
+      "avoid": "Not for contrasty or dark scenes."
+    },
+    "vi": {
+      "bestFor": "Ánh sáng ngày kiểu Ấn tượng: không có đen trong khung, bóng mang màu.",
+      "tips": [
+        "DR400 cùng Shadow −2 nâng vùng tối nhiều nhất trong bộ sưu tập; ở đây nâng chính là mục đích.",
+        "Sắc tím trong vùng tối, tổng thể sáng nâng.",
+        "ISO tối thiểu rơi vào 500 với DR400."
+      ],
+      "avoid": "Không hợp cảnh tương phản hay tối."
+    }
+  },
+  "arpit-pastel-dream": {
+    "en": {
+      "bestFor": "Soft, sweet candy-pastel portraits.",
+      "tips": [
+        "Light airy tones and gentle colour that read sugared rather than saturated.",
+        "Soft window light or open shade suits it best.",
+        "Flattering skin tones are the focus."
+      ],
+      "avoid": "Not for harsh sun or gritty scenes."
+    },
+    "vi": {
+      "bestFor": "Chân dung màu phấn ngọt ngào, mềm mại.",
+      "tips": [
+        "Tông nhẹ, thoáng và màu dịu giống kẹo hơn là bão hoà.",
+        "Cửa sổ mềm hoặc bóng râm hợp nhất.",
+        "Màu da đẹp là trọng tâm."
+      ],
+      "avoid": "Không hợp nắng gắt hay cảnh sần."
+    }
+  },
+  "arpit-pink-chrome": {
+    "en": {
+      "bestFor": "Mid-2000s luxury glamour: hot pink over gold over deep black.",
+      "tips": [
+        "Sharpness +2 with Clarity −1 is the era's retouching in two controls: smooth skin, crisp jewellery.",
+        "DR100 at base ISO 125 keeps the black point down.",
+        "Gloss on everything and no green anywhere."
+      ],
+      "avoid": "Not for natural, green landscapes."
+    },
+    "vi": {
+      "bestFor": "Glamour sang trọng giữa thập niên 2000: hồng rực trên vàng trên đen sâu.",
+      "tips": [
+        "Sharpness +2 kèm Clarity −1 là cách chỉnh ảnh thời đó chỉ bằng hai nút: da mịn, trang sức sắc.",
+        "DR100 ở ISO gốc 125 giữ điểm đen thấp.",
+        "Bóng loáng khắp nơi, không có màu xanh lá nào."
+      ],
+      "avoid": "Không hợp phong cảnh xanh tự nhiên."
+    }
+  },
+  "arpit-raking-light": {
+    "en": {
+      "bestFor": "Hard tenebrism: one high source raking across the subject.",
+      "tips": [
+        "Flesh runs hot where the light lands and the ground keeps no colour.",
+        "DR100 on purpose: a DR mode would lift almost the whole dark picture.",
+        "Shadow +1 on an already hard base for the most aggressive shadows."
+      ],
+      "avoid": "Needs a single hard light source."
+    },
+    "vi": {
+      "bestFor": "Kiểu tenebrism gắt: một nguồn sáng cao quét ngang chủ thể.",
+      "tips": [
+        "Da ửng nóng ở nơi ánh sáng chạm tới và nền không giữ màu.",
+        "DR100 có chủ ý: chế độ DR sẽ nâng gần như cả bức ảnh vốn tối.",
+        "Shadow +1 trên nền vốn đã gắt cho bóng đậm nhất."
+      ],
+      "avoid": "Cần một nguồn sáng gắt duy nhất."
+    }
+  },
+  "arpit-reading-room": {
+    "en": {
+      "bestFor": "Upscale tungsten interiors of the late 1980s and early 1990s: mahogany and brass.",
+      "tips": [
+        "DR400 protects the yellow highlight: a clipped bare practical would turn neutral white and kill the look.",
+        "A black that never arrives and a white that never quite gets there.",
+        "Kelvin WB sits about 400 K above the room's tungsten."
+      ],
+      "avoid": "Not for daylight or neutral scenes."
+    },
+    "vi": {
+      "bestFor": "Nội thất tungsten sang trọng cuối thập niên 80, đầu 90: gỗ gụ và đồng thau.",
+      "tips": [
+        "DR400 bảo vệ vùng sáng màu vàng: bóng đèn trần bị cháy sẽ thành trắng trung tính và phá mất phong cách.",
+        "Màu đen không bao giờ tới và màu trắng không bao giờ trọn vẹn.",
+        "WB Kelvin đặt cao hơn tungsten của căn phòng khoảng 400 K."
+      ],
+      "avoid": "Không hợp ánh sáng ngày hay cảnh trung tính."
+    }
+  },
+  "arpit-revival-house": {
+    "en": {
+      "bestFor": "The 1970s picture as a modern production department reconstructs it.",
+      "tips": [
+        "Grain Weak and Large references projected motion-picture film, with coarser grain than a 35mm still.",
+        "Color Chrome Effect Weak keeps colour grounded, like photochemical film.",
+        "Warm, un-crisp, softly printed at both ends."
+      ],
+      "avoid": "Not for sharp, clinical images."
+    },
+    "vi": {
+      "bestFor": "Bức ảnh thập niên 70 do một phòng sản xuất hiện đại dựng lại.",
+      "tips": [
+        "Hạt Weak, Large mô phỏng film chiếu rạp, hạt thô hơn ảnh tĩnh 35mm.",
+        "Color Chrome Effect Weak giữ màu 'chân đất' như film hoá học.",
+        "Ấm, không sắc nét, in mềm cả hai đầu."
+      ],
+      "avoid": "Không hợp ảnh sắc, lạnh lùng."
+    }
+  },
+  "arpit-salon-light": {
+    "en": {
+      "bestFor": "Warm society portraits: a deep black under a bright white.",
+      "tips": [
+        "WB +2 Red / −1 Blue is a uniform warm shift, smaller than Raking Light's.",
+        "DR200 gives one stop of highlight protection for a white dress or lit shoulder.",
+        "Skin and silk carry the whole palette."
+      ],
+      "avoid": "Not for scenes with greens or cool colours."
+    },
+    "vi": {
+      "bestFor": "Chân dung quý tộc ấm: đen sâu dưới trắng sáng.",
+      "tips": [
+        "WB +2 Đỏ / −1 Xanh dương là độ lệch ấm đồng đều, nhỏ hơn Raking Light.",
+        "DR200 cho một stop bảo vệ vùng sáng cho váy trắng hay bờ vai ngược sáng.",
+        "Da và lụa mang cả bảng màu."
+      ],
+      "avoid": "Không hợp cảnh có xanh lá hay màu lạnh."
+    }
+  },
+  "arpit-silent-atlas": {
+    "en": {
+      "bestFor": "Overcast misty mountains, golden hour and dusty, earth-toned villages.",
+      "tips": [
+        "Warm amber and terracotta mid-tones with cool teal shadows and muted filmic saturation.",
+        "In direct harsh sun use DR400 and Highlight −2 (the ISO floor rises to 500).",
+        "In warm interior light ease WB to +2R/−2B to stop it going too orange."
+      ],
+      "avoid": "Too warm for cool, clinical scenes."
+    },
+    "vi": {
+      "bestFor": "Núi sương mù trời âm u, giờ vàng và làng quê bụi, tông đất.",
+      "tips": [
+        "Trung tông hổ phách và đất nung ấm cùng bóng teal lạnh, độ bão hoà phim dịu.",
+        "Dưới nắng gắt dùng DR400 và Highlight −2 (ISO tối thiểu tăng lên 500).",
+        "Trong nhà ánh sáng ấm, hạ WB xuống +2R/−2B để khỏi quá cam."
+      ],
+      "avoid": "Quá ấm cho cảnh lạnh, vô cảm."
+    }
+  },
+  "arpit-silver-veil": {
+    "en": {
+      "bestFor": "Backlight through trees: veiling flare, milky highlights, blacks that never arrive.",
+      "tips": [
+        "The first designed black-and-white look rather than a film emulation.",
+        "Clarity −2 is the closest control the camera has to veiling flare.",
+        "Grain Strong, Small, like a printed fine-art reference."
+      ],
+      "avoid": "Not for crisp, high-contrast black and white."
+    },
+    "vi": {
+      "bestFor": "Ngược sáng qua tán cây: loé mờ phủ khung, vùng sáng như sữa, đen không bao giờ tới.",
+      "tips": [
+        "Phong cách đen trắng thiết kế đầu tiên, không phải mô phỏng một cuộn film.",
+        "Clarity −2 là nút gần nhất mà máy có để tạo hiệu ứng loé mờ.",
+        "Hạt Strong, Small như ảnh nghệ thuật in ra."
+      ],
+      "avoid": "Không hợp đen trắng sắc nét, tương phản cao."
+    }
+  },
+  "arpit-soft-weather": {
+    "en": {
+      "bestFor": "Heavy overcast, no sun, low-chroma fields with one or two saturated notes.",
+      "tips": [
+        "Built on Pro Neg Hi, the simulation Fujifilm made specifically for flat light.",
+        "Daylight WB with +1 Red corrects the overcast blue without warming the picture; Shade overcorrects into gold.",
+        "Grain Weak, Small: enough to stop the file feeling clinical."
+      ],
+      "avoid": "Needs flat, overcast light."
+    },
+    "vi": {
+      "bestFor": "Trời âm u dày, không nắng, nền ít sắc độ cùng một hai điểm bão hoà.",
+      "tips": [
+        "Dựng trên Pro Neg Hi, giả lập Fujifilm làm riêng cho ánh sáng phẳng.",
+        "WB Ngày kèm +1 Đỏ sửa màu xanh của trời âm u mà không làm ảnh ấm lên; Shade chỉnh quá tay thành vàng.",
+        "Hạt Weak, Small: đủ để ảnh không bị lạnh lẽo."
+      ],
+      "avoid": "Cần ánh sáng phẳng, trời âm u."
+    }
+  },
+  "arpit-specimen-plate": {
+    "en": {
+      "bestFor": "Encyclopedia-style product shots: one object on a pale sweep in even light.",
+      "tips": [
+        "Sharpness +2: edge definition is the deliverable, and the X-T5 has no low-pass filter.",
+        "Grain Off: a large flat pale field gives grain nothing to sit in.",
+        "White balance can be measured to the strobe."
+      ],
+      "avoid": "Not for atmospheric or mood-driven pictures."
+    },
+    "vi": {
+      "bestFor": "Ảnh sản phẩm kiểu bách khoa: một vật trên nền nhạt, ánh sáng đều.",
+      "tips": [
+        "Sharpness +2: độ nét viền là thứ cần giao, và X-T5 không có bộ lọc thông thấp.",
+        "Tắt hạt: nền phẳng, nhạt, rộng không có chỗ cho hạt.",
+        "WB có thể đo theo đèn strobe."
+      ],
+      "avoid": "Không hợp ảnh lấy không khí làm chính."
+    }
+  },
+  "arpit-sun-bleached": {
+    "en": {
+      "bestFor": "Sun-drenched, high-key scenes with cyan sky over warm ground: poolside, coast, white walls.",
+      "tips": [
+        "A tasteful descendant of teal-and-orange: cool skies and water, warm skin and earth.",
+        "More Mediterranean: Color Chrome FX Blue Strong and Color +2. Hazier: Clarity −2 and Exposure +1.",
+        "If skin runs too warm against the sky, WB Red to +1 and Blue −4."
+      ],
+      "avoid": "Needs sun; in flat light turn Color Chrome FX Blue off or use Clay Season."
+    },
+    "vi": {
+      "bestFor": "Cảnh nắng chan hoà, sáng, trời cyan trên nền ấm: bên hồ bơi, bờ biển, tường trắng.",
+      "tips": [
+        "Hậu duệ tinh tế của teal-and-orange: trời và nước mát, da và đất ấm.",
+        "Địa Trung Hải hơn: Color Chrome FX Blue Strong và Color +2. Mờ ảo hơn: Clarity −2 và Exposure +1.",
+        "Nếu da quá ấm so với trời, đưa WB Đỏ lên +1 và giữ Xanh dương −4."
+      ],
+      "avoid": "Cần nắng; trời phẳng thì tắt Color Chrome FX Blue hoặc dùng Clay Season."
+    }
+  },
+  "arpit-mumbai": {
+    "en": {
+      "bestFor": "Mumbai's warm, dry-season everyday street: rust, brick, terracotta and colour-pop accents.",
+      "tips": [
+        "Golden hour or haze: WB +4R/−3B and Shadow 0 for warmer, glowier frames.",
+        "Cleaner, less gritty: Clarity 0 and Grain Weak, Small.",
+        "For wet monsoon weather switch to Mumbai Monsoon."
+      ],
+      "avoid": "Not for rainy, flat days."
+    },
+    "vi": {
+      "bestFor": "Phố thường ngày Mumbai ấm, mùa khô: gỉ sắt, gạch, đất nung và các điểm màu nổi.",
+      "tips": [
+        "Giờ vàng hoặc sương mù: WB +4R/−3B và Shadow 0 cho khung hình ấm, rực hơn.",
+        "Sạch, bớt sần: Clarity 0 và hạt Weak, Small.",
+        "Trời mưa gió mùa thì chuyển sang Mumbai Monsoon."
+      ],
+      "avoid": "Không hợp ngày mưa, ánh sáng phẳng."
+    }
+  },
+  "arpit-mumbai-monsoon": {
+    "en": {
+      "bestFor": "Mumbai monsoon: flat overcast, wet reflective streets, rain haze and bright accents.",
+      "tips": [
+        "Rain-deepened greens and colour accents (umbrellas, yellow taxis, signs) against grey.",
+        "Handheld in low light: rely on IBIS, keep around 1/50 s and let Auto ISO climb.",
+        "For rain at night with neon, switch to the CineStill 800T approach."
+      ],
+      "avoid": "Not for sunny days."
+    },
+    "vi": {
+      "bestFor": "Gió mùa Mumbai: trời âm u phẳng, phố ướt phản chiếu, mưa mờ và các điểm màu sáng.",
+      "tips": [
+        "Xanh lá đậm hơn nhờ mưa và các điểm màu (ô, taxi vàng, biển hiệu) nổi trên nền xám.",
+        "Cầm tay khi thiếu sáng: nhờ IBIS, giữ khoảng 1/50 giây và để Auto ISO tự tăng.",
+        "Mưa đêm có neon thì chuyển sang cách làm của CineStill 800T."
+      ],
+      "avoid": "Không hợp ngày nắng."
+    }
+  },
+  "arpit-fujicolor-pro-400h": {
+    "en": {
+      "bestFor": "Portraits, weddings and overcast or mixed light: forgiving, cool-neutral and flattering.",
+      "tips": [
+        "Slight overexposure is safe; film shooters often rated it 200–320 for smoother gradation.",
+        "It has one of the longest highlight shoulders of any colour negative.",
+        "Distinctive cyan-green cast with controlled shadow saturation."
+      ],
+      "avoid": "The film is discontinued; the recipe imitates its look, not its exact behaviour."
+    },
+    "vi": {
+      "bestFor": "Chân dung, đám cưới và ánh sáng âm u hoặc hỗn hợp: dễ tính, trung tính mát, dễ nhìn.",
+      "tips": [
+        "Phơi sáng dư nhẹ là an toàn; người chụp film hay để EI 200–320 cho dải chuyển mượt hơn.",
+        "Có vai vùng sáng dài nhất trong các film âm bản màu.",
+        "Sắc cyan-xanh lá đặc trưng, độ bão hoà vùng tối được kiểm soát."
+      ],
+      "avoid": "Film đã ngừng sản xuất; công thức bắt chước chất ảnh chứ không phải hành vi chính xác của film."
+    }
+  },
+  "arpit-fujicolor-superia-400": {
+    "en": {
+      "bestFor": "Outdoors in daylight, where Superia's fine grain and cool character shine.",
+      "tips": [
+        "Grain rises indoors: bump Grain to Strong, Small for a grittier low-light Superia.",
+        "Wide latitude: box speed to +1/3 over is clean, and it tolerates more.",
+        "Targets X-Tra 400; the 100 and 200 are finer and a touch warmer."
+      ],
+      "avoid": "Not for very dim light."
+    },
+    "vi": {
+      "bestFor": "Ngoài trời ban ngày, nơi hạt mịn và chất mát của Superia toả sáng.",
+      "tips": [
+        "Trong nhà hạt tăng lên: nâng hạt lên Strong, Small để có Superia sần hơn khi thiếu sáng.",
+        "Dải phơi sáng rộng: ở ISO gốc đến dư +1/3 vẫn sạch, và chịu được nhiều hơn.",
+        "Nhắm tới X-Tra 400; bản 100 và 200 mịn và ấm hơn một chút."
+      ],
+      "avoid": "Không hợp khi quá tối."
+    }
+  },
+  "arpit-fujifilm-fortia-sp": {
+    "en": {
+      "bestFor": "Cherry blossom and autumn foliage; gloriously unusable for much else.",
+      "tips": [
+        "Velvia plus Color Chrome Effect Strong deliberately breaks the usual 'never stack them' rule: Fortia was the over-saturation extreme.",
+        "DR100 with ISO 125–1600 mirrors the ISO 50 slide film's low speed.",
+        "Watch the highlights: slide film clips easily."
+      ],
+      "avoid": "Skin goes orange, so avoid portraits."
+    },
+    "vi": {
+      "bestFor": "Hoa anh đào và lá thu; đẹp đến mức gần như không dùng được cho gì khác.",
+      "tips": [
+        "Velvia cộng Color Chrome Effect Strong cố tình phá quy tắc 'đừng chồng hai thứ' vì Fortia chính là cực đoan của độ bão hoà.",
+        "DR100 cùng ISO 125–1600 phản ánh tốc độ thấp của film dương bản ISO 50.",
+        "Để ý vùng sáng: film dương bản dễ cháy."
+      ],
+      "avoid": "Da ra màu cam nên tránh chân dung."
+    }
+  },
+  "arpit-kodachrome-64": {
+    "en": {
+      "bestFor": "Bright, directional daylight: flags, markets, painted walls, landscapes.",
+      "tips": [
+        "Expose for the highlights and mean it: DR200 with Highlight +1 means a blown sky stays blown.",
+        "Make −1/3 EV your default rather than the exception.",
+        "Kodak's own table puts K64 at 1/125 at f/11 in bright sun."
+      ],
+      "avoid": "The least forgiving colour recipe here; avoid flat or dim light."
+    },
+    "vi": {
+      "bestFor": "Ánh sáng ngày có hướng, sáng: cờ, chợ, tường sơn, phong cảnh.",
+      "tips": [
+        "Phơi sáng theo vùng sáng và làm cho đúng nghĩa: DR200 cùng Highlight +1 khiến trời cháy là cháy luôn.",
+        "Lấy −1/3 EV làm mặc định chứ không phải ngoại lệ.",
+        "Bảng của chính Kodak đặt K64 ở 1/125 giây f/11 dưới nắng sáng."
+      ],
+      "avoid": "Công thức màu kém dễ tính nhất ở đây; tránh ánh sáng phẳng hoặc yếu."
+    }
+  },
+  "arpit-kodak-colorplus-200": {
+    "en": {
+      "bestFor": "Quiet everyday snapshots, including flat light where Gold would struggle.",
+      "tips": [
+        "Lower contrast and a smaller warm shift hold up in overcast, which is where much video lives.",
+        "Meter for the shadows: its failure mode is underexposure; it tolerates two to three stops over.",
+        "Less saturated and less warm than Gold 200."
+      ],
+      "avoid": "Doesn't aim to sell a mood."
+    },
+    "vi": {
+      "bestFor": "Ảnh chụp nhanh đời thường, kể cả ánh sáng phẳng khi Gold khó chịu.",
+      "tips": [
+        "Tương phản thấp và độ lệch ấm nhỏ giúp đứng vững khi trời âm u, nơi video hay được quay.",
+        "Đo sáng theo vùng tối: lỗi thường gặp là thiếu sáng; film chịu dư 2–3 stop.",
+        "Ít bão hoà và ít ấm hơn Gold 200."
+      ],
+      "avoid": "Không nhằm tạo cảm xúc riêng."
+    }
+  },
+  "arpit-kodak-ektachrome-e100": {
+    "en": {
+      "bestFor": "Daylight travel and architecture with clean, neutral colour.",
+      "tips": [
+        "Daylight or flash only by design: under tungsten it goes deep amber, like the film.",
+        "Slide discipline: expose for highlights, EC near 0.",
+        "For a push look try Highlight 0, Shadow 0 and EC −1/3."
+      ],
+      "avoid": "Not for tungsten light."
+    },
+    "vi": {
+      "bestFor": "Du lịch và kiến trúc ban ngày với màu sạch, trung tính.",
+      "tips": [
+        "Chỉ dành cho ánh sáng ngày hoặc flash: dưới đèn tungsten sẽ ngả hổ phách đậm, giống film.",
+        "Kỷ luật slide: phơi sáng theo vùng sáng, EC gần 0.",
+        "Muốn kiểu push, thử Highlight 0, Shadow 0 và EC −1/3."
+      ],
+      "avoid": "Không hợp đèn tungsten."
+    }
+  },
+  "arpit-kodak-ektar-100": {
+    "en": {
+      "bestFor": "Landscape, travel, product and architecture.",
+      "tips": [
+        "Expose accurately: Ektar is less forgiving of heavy overexposure than Portra.",
+        "Color +3 is why it suits scenery better than close portraits.",
+        "Long exposures are essentially free on this film."
+      ],
+      "avoid": "Not ideal for close portraits."
+    },
+    "vi": {
+      "bestFor": "Phong cảnh, du lịch, sản phẩm và kiến trúc.",
+      "tips": [
+        "Phơi sáng chính xác: Ektar kém dễ tính hơn Portra khi dư sáng nhiều.",
+        "Color +3 khiến nó hợp cảnh vật hơn chân dung cận.",
+        "Phơi sáng lâu gần như không bị phạt trên film này."
+      ],
+      "avoid": "Không lý tưởng cho chân dung cận."
+    }
+  },
+  "arpit-kodak-gold-200": {
+    "en": {
+      "bestFor": "Sunny daylight with Gold's warm, softly faded, saturated-yet-gentle look.",
+      "tips": [
+        "Best in sunny daylight; reduce the Red shift in flat light.",
+        "Validated against several real scans across lighting conditions.",
+        "If you grade F-Log or HLG later, treat it as a LUT target, not a bake-in."
+      ],
+      "avoid": "Needs warm light; weaker in flat light."
+    },
+    "vi": {
+      "bestFor": "Ngày nắng với chất Gold: ấm, hơi phai, bão hoà mà dịu.",
+      "tips": [
+        "Đẹp nhất khi nắng; ánh sáng phẳng thì giảm độ lệch Đỏ.",
+        "Đã đối chiếu với nhiều bản scan thật trong các điều kiện ánh sáng khác nhau.",
+        "Nếu sau này chỉnh màu F-Log hay HLG thì coi đây là đích LUT, đừng 'nướng' vào ảnh."
+      ],
+      "avoid": "Cần ánh sáng ấm; yếu hơn khi ánh sáng phẳng."
+    }
+  },
+  "arpit-kodak-portra-400": {
+    "en": {
+      "bestFor": "Portraits with skin-first colour: warm-neutral, low contrast, wide latitude.",
+      "tips": [
+        "Overexpose freely: the film is optimised for generous exposure; +2/3 is the sweet spot, +1 in flat light.",
+        "Expose skin bright; the datasheet's forehead density targets sit high.",
+        "WB is fixed at Daylight for repeatability across frames."
+      ],
+      "avoid": "Under tungsten or fluorescent the real film needs correction; so does this recipe."
+    },
+    "vi": {
+      "bestFor": "Chân dung lấy màu da làm trọng: trung tính ấm, tương phản thấp, dải phơi sáng rộng.",
+      "tips": [
+        "Cứ phơi sáng dư thoải mái: film được tối ưu cho phơi sáng hào phóng; +2/3 là điểm vàng, +1 khi ánh sáng phẳng.",
+        "Phơi sáng cho da sáng; mục tiêu mật độ trán trong bảng dữ liệu đặt ở mức cao.",
+        "WB cố định ở Daylight để các khung hình đồng nhất."
+      ],
+      "avoid": "Dưới đèn tungsten hay huỳnh quang film thật cần bù lọc; công thức cũng vậy."
+    }
+  },
+  "arpit-kodak-ultramax-400": {
+    "en": {
+      "bestFor": "Drugstore-400 colour: warm, saturated accents in a muted frame.",
+      "tips": [
+        "Overexpose slightly: +1/3 to +2/3 is where it wants to live, as it was engineered against underexposure.",
+        "Color +4 on a low-saturation base pops single objects: a red door, an orange jacket.",
+        "Compose for one strong colour rather than a colourful whole frame."
+      ],
+      "avoid": "Less suited to subtle, muted scenes."
+    },
+    "vi": {
+      "bestFor": "Màu kiểu film 400 hiệu thuốc: điểm nhấn ấm, bão hoà trong khung nhạt.",
+      "tips": [
+        "Phơi sáng dư nhẹ: +1/3 đến +2/3 là nơi film thoải mái nhất vì Kodak thiết kế để chống thiếu sáng.",
+        "Color +4 trên nền ít bão hoà làm một vật nổi bật: cánh cửa đỏ, chiếc áo cam.",
+        "Bố cục quanh một màu mạnh thay vì cả khung nhiều màu."
+      ],
+      "avoid": "Ít hợp cảnh tinh tế, màu dịu."
+    }
   }
 }

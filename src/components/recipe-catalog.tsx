@@ -6,13 +6,13 @@ import { ChevronRight, Search, X } from "lucide-react";
 import { useTranslations } from "next-intl";
 
 import { CATALOG_URL_KEY } from "@/components/back-to-catalog";
-import { BrandSwitcher } from "@/components/brand-switcher";
 import { ScopeFilters } from "@/components/scope-filters";
+import { SourceSwitcher } from "@/components/source-switcher";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { useRecipeText } from "@/hooks/use-recipe-text";
 import { Link } from "@/i18n/navigation";
-import { brandSlugOf } from "@/lib/brands";
+import { brandSlugOf, brands } from "@/lib/brands";
 import { parseCatalogParams } from "@/lib/catalog-params";
 import {
   filmSimulationOf,
@@ -20,16 +20,18 @@ import {
   filterForTag,
   filterRecipes,
   recipesInScope,
+  sourceOf,
   type RecipeFilters,
 } from "@/lib/recipes";
 import { cn } from "@/lib/utils";
 
-/** The filters as a URL query string ("" when none). The brand lives in the path instead. */
-function toSearch({ query, scene, tag, filmSimulation }: RecipeFilters) {
+/** The filters as a URL query string ("" when none). The source lives in the path instead. */
+function toSearch({ query, scene, tag, brand, filmSimulation }: RecipeFilters) {
   const params = new URLSearchParams();
   if (query) params.set("q", query);
   if (scene) params.set("scene", scene);
   if (tag) params.set("tag", tag);
+  if (brand) params.set("brand", brand);
   if (filmSimulation) params.set("sim", filmSimulation);
   return params.toString() ? `?${params}` : "";
 }
@@ -74,15 +76,16 @@ function rememberUrl(url: string) {
 
 export function RecipeCatalog({
   initialFilters,
-  brand,
+  source,
 }: {
   initialFilters: RecipeFilters;
-  /** Set on a brand page; limits the list and every count to that brand. */
-  brand?: string;
+  /** Set on a source page; limits the list and every count to that source. */
+  source?: string;
 }) {
   const [filters, setFilters] = useState<RecipeFilters>(initialFilters);
   const t = useTranslations("Catalog");
   const tBrands = useTranslations("Brands");
+  const tSources = useTranslations("Sources");
   const tDetail = useTranslations("Detail");
   const text = useRecipeText();
   // Next keeps visited pages alive, so follow the URL when it changes from outside
@@ -97,19 +100,23 @@ export function RecipeCatalog({
   }
   // Search what's on screen: the translated description and tag names.
   const results = filterRecipes(
-    { ...filters, brand },
+    { ...filters, source },
     (r) =>
       `${r.name} ${text.emulates(r)} ${r.emulates} ${text.description(r)} ${r.scenes.map(text.tagName).join(" ")}`,
   ).sort((a, b) => a.name.localeCompare(b.name));
-  const inBrand = recipesInScope({ brand });
-  // Only offer simulations this brand uses, plus whatever is already selected.
+  const inSource = recipesInScope({ source });
+  // Only offer simulations and brands this source has, plus whatever is already selected.
   const simulations = filmSimulations.filter(
-    (sim) => sim === filters.filmSimulation || inBrand.some((r) => filmSimulationOf(r) === sim),
+    (sim) => sim === filters.filmSimulation || inSource.some((r) => filmSimulationOf(r) === sim),
+  );
+  const brandOptions = brands.filter(
+    (b) => b.slug === filters.brand || inSource.some((r) => brandSlugOf(r) === b.slug),
   );
   const hasFilters = !!(
     filters.query?.trim() ||
     filters.scene ||
     filters.tag ||
+    filters.brand ||
     filters.filmSimulation
   );
 
@@ -133,7 +140,8 @@ export function RecipeCatalog({
       update({ tag: target.tag });
     } else {
       const keepTag =
-        filters.tag && recipesInScope({ scene: target.scene, tag: filters.tag, brand }).length > 0;
+        filters.tag && recipesInScope({ scene: target.scene, tag: filters.tag, source, brand: filters.brand })
+          .length > 0;
       update({ scene: target.scene, tag: keepTag ? filters.tag : undefined });
     }
     window.scrollTo({ top: 0, behavior: "smooth" });
@@ -141,7 +149,7 @@ export function RecipeCatalog({
 
   return (
     <div className="flex flex-col gap-5">
-      <BrandSwitcher active={brand} search={toSearch(filters)} />
+      <SourceSwitcher active={source} search={toSearch(filters)} />
 
       <div className="flex flex-col gap-3">
         <div className="flex flex-col gap-2 sm:flex-row">
@@ -157,6 +165,19 @@ export function RecipeCatalog({
             />
           </div>
           <select
+            value={filters.brand ?? ""}
+            onChange={(e) => update({ brand: e.target.value || undefined })}
+            aria-label={t("brandLabel")}
+            className="h-8 cursor-pointer rounded-lg border border-input bg-background px-2.5 text-sm outline-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 dark:bg-input/30"
+          >
+            <option value="">{t("allBrands")}</option>
+            {brandOptions.map((b) => (
+              <option key={b.slug} value={b.slug}>
+                {tBrands(`${b.slug}.name`)} ({recipesInScope({ source, brand: b.slug }).length})
+              </option>
+            ))}
+          </select>
+          <select
             value={filters.filmSimulation ?? ""}
             onChange={(e) => update({ filmSimulation: e.target.value || undefined })}
             aria-label={t("simLabel")}
@@ -171,19 +192,31 @@ export function RecipeCatalog({
           </select>
         </div>
 
-        <ScopeFilters scene={filters.scene} tag={filters.tag} brand={brand} onChange={update} />
+        <ScopeFilters
+          scene={filters.scene}
+          tag={filters.tag}
+          source={source}
+          brand={filters.brand}
+          onChange={update}
+        />
       </div>
 
       <div className="flex items-center justify-between gap-2 text-sm text-muted-foreground">
         <p aria-live="polite">
-          {t("resultCount", { shown: results.length, total: inBrand.length })}
+          {t("resultCount", { shown: results.length, total: inSource.length })}
         </p>
         {hasFilters && (
           <Button
             variant="ghost"
             size="sm"
             onClick={() =>
-              update({ query: "", scene: undefined, tag: undefined, filmSimulation: undefined })
+              update({
+                query: "",
+                scene: undefined,
+                tag: undefined,
+                brand: undefined,
+                filmSimulation: undefined,
+              })
             }
           >
             <X /> {t("clear")}
@@ -226,9 +259,9 @@ export function RecipeCatalog({
                       </Link>
                     </h2>
                     {sim && <span className="font-mono text-xs text-muted-foreground">{sim}</span>}
-                    {!brand && (
+                    {!source && tSources.has(`${sourceOf(recipe)}.name`) && (
                       <span className="rounded border px-1.5 text-[11px] text-muted-foreground">
-                        {tBrands(`${brandSlugOf(recipe)}.name`)}
+                        {tSources(`${sourceOf(recipe)}.name`)}
                       </span>
                     )}
                   </div>

@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "scrape": "node scripts/scrape-recipes.mjs"
+    "scrape": "node scripts/scrape-recipes.mjs",
+    "scrape:arpit": "node scripts/scrape-arpit.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.9.0",

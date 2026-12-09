@@ -2,7 +2,7 @@ import { useTranslations } from "next-intl";
 
 import { useRecipeText } from "@/hooks/use-recipe-text";
 import { cn } from "@/lib/utils";
-import type { Recipe } from "@/lib/recipes";
+import { sourceOf, type Recipe } from "@/lib/recipes";
 
 /** Compact, selectable summary of a recipe used in the top-3 lists. */
 export function RecipePickCard({
@@ -22,6 +22,8 @@ export function RecipePickCard({
   const filmSimulation = recipe.settings.find((s) => s.name === "Film Simulation")?.value;
   const t = useTranslations("Detail");
   const tReasons = useTranslations("Reasons");
+  const tSources = useTranslations("Sources");
+  const sourceKey = `${sourceOf(recipe)}.name`;
   const text = useRecipeText();
   const emulates = text.emulates(recipe);
   const chips =
@@ -50,6 +52,11 @@ export function RecipePickCard({
         </span>
         {filmSimulation && (
           <span className="truncate font-mono text-xs text-muted-foreground">{filmSimulation}</span>
+        )}
+        {tSources.has(sourceKey) && (
+          <span className="ml-auto shrink-0 text-[11px] text-muted-foreground">
+            {tSources(sourceKey)}
+          </span>
         )}
       </div>
       <div>

@@ -7,13 +7,14 @@ import { getLocale, getTranslations } from "next-intl/server";
 import { BackToCatalog } from "@/components/back-to-catalog";
 import { RecipeDetail } from "@/components/recipe-detail";
 import { Link } from "@/i18n/navigation";
-import { brandHref, brandSlugOf, findBrand } from "@/lib/brands";
+import { brandSlugOf, findBrand } from "@/lib/brands";
 import {
   descriptionOf,
   filmSimulationOf,
   findRecipe,
   recipes,
   scenes,
+  sourceOf,
   type Recipe,
 } from "@/lib/recipes";
 
@@ -26,7 +27,14 @@ export async function generateMetadata({
 }: PageProps<"/[locale]/recipes/[slug]">): Promise<Metadata> {
   const recipe = findRecipe((await params).slug);
   if (!recipe) return {};
-  return { title: recipe.name, description: descriptionOf(recipe, await getLocale()) };
+  // Two sources can describe the same film, so the title says which one this is.
+  const tSources = await getTranslations("Sources");
+  const source = sourceOf(recipe);
+  const title =
+    source === "fujirecipes" || !tSources.has(`${source}.name`)
+      ? recipe.name
+      : `${recipe.name} · ${tSources(`${source}.name`)}`;
+  return { title, description: descriptionOf(recipe, await getLocale()) };
 }
 
 /** Recipes sharing the most scene categories, with a bonus for the same film simulation. */
@@ -60,22 +68,37 @@ async function RecipeContent({
   const t = await getTranslations("Detail");
   const tBrands = await getTranslations("Brands");
   const tScenes = await getTranslations("Scenes");
+  const tSources = await getTranslations("Sources");
+  const source = sourceOf(recipe);
 
   return (
     <>
       <RecipeDetail recipe={recipe} titleAs="h1" />
 
-      {brand && (
-        <p className="text-sm text-muted-foreground">
-          {t("brand")}{" "}
-          <Link
-            href={brandHref(brand.slug)}
-            className="font-medium text-foreground underline underline-offset-4"
-          >
-            {tBrands(`${brand.slug}.name`)}
-          </Link>
-        </p>
-      )}
+      <p className="flex flex-wrap gap-x-4 gap-y-1 text-sm text-muted-foreground">
+        {tSources.has(`${source}.name`) && (
+          <span>
+            {t("source")}{" "}
+            <Link
+              href={`/recipes/source/${source}`}
+              className="font-medium text-foreground underline underline-offset-4"
+            >
+              {tSources(`${source}.name`)}
+            </Link>
+          </span>
+        )}
+        {brand && (
+          <span>
+            {t("brand")}{" "}
+            <Link
+              href={`/recipes?brand=${brand.slug}`}
+              className="font-medium text-foreground underline underline-offset-4"
+            >
+              {tBrands(`${brand.slug}.name`)}
+            </Link>
+          </span>
+        )}
+      </p>
 
       {categories.length > 0 && (
         <section className="flex flex-col gap-2">

@@ -1,0 +1,5014 @@
+[
+  {
+    "slug": "arpit-aps-kodachrome",
+    "name": "AP's Kodachrome",
+    "emulates": "",
+    "description": "An original targeting Kodachrome 64, the stock that made the world's picture of India. Retuned so its famous contrast falls on the scene rather than on Indian skin.",
+    "origin": "Kodak",
+    "kind": "Colour slide",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Classic Chrome"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR200"
+      },
+      {
+        "name": "Highlight",
+        "value": "0"
+      },
+      {
+        "name": "Shadow",
+        "value": "−1"
+      },
+      {
+        "name": "Color",
+        "value": "+2"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +3 · Blue −3"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Strong"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Weak"
+      },
+      {
+        "name": "Sharpness",
+        "value": "+1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "0"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 250–6400"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "0 to +1/3 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/aps-kodachrome/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-aps-portra",
+    "name": "AP's Portra",
+    "emulates": "",
+    "description": "An original portrait recipe targeting Kodak Portra 400's rendering, tuned for Indian skin tones and shooting in Mumbai. Built on REALA ACE, not Classic Chrome, a deliberate departure from every popular Portra recipe, for reasons the datasheets make hard to argue with.",
+    "origin": "Kodak",
+    "kind": "Colour negative",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Reala Ace"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "−2"
+      },
+      {
+        "name": "Shadow",
+        "value": "−1"
+      },
+      {
+        "name": "Color",
+        "value": "+2"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +2 · Blue −2"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Weak"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Weak"
+      },
+      {
+        "name": "Sharpness",
+        "value": "−1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "0"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 500–6400"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "+1/3 to +2/3 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/aps-portra/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-aps-superia",
+    "name": "AP's Superia",
+    "emulates": "",
+    "description": "An original re-derivation of Fujicolor Superia X-Tra 400, retuned for Indian skin tones and for the light Mumbai actually runs on indoors. This is the cool member of the AP set, and the first recipe in the bank built for tube light.",
+    "origin": "Fujifilm",
+    "kind": "Colour negative",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Classic Negative"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "−1.5"
+      },
+      {
+        "name": "Shadow",
+        "value": "−1"
+      },
+      {
+        "name": "Color",
+        "value": "+2"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +1 · Blue −1"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Strong"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Strong"
+      },
+      {
+        "name": "Sharpness",
+        "value": "0"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "0"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 500–6400"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "+1/3 to +2/3 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/aps-superia/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-aps-ultramax",
+    "name": "AP's UltraMax",
+    "emulates": "",
+    "description": "An original re-derivation of Kodak UltraMax 400, retuned for Indian skin tones and the Mumbai colour palette. Keeps UltraMax's defining behaviour.",
+    "origin": "Kodak",
+    "kind": "Colour negative",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Classic Chrome"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "−1"
+      },
+      {
+        "name": "Shadow",
+        "value": "−1"
+      },
+      {
+        "name": "Color",
+        "value": "+3"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +2 · Blue −3"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Strong"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Weak"
+      },
+      {
+        "name": "Sharpness",
+        "value": "0"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "0"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Strong, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 500–6400"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "+1/3 to +2/3 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/aps-ultramax/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-fujifilm-acros-100",
+    "name": "Fujifilm Neopan Acros 100",
+    "emulates": "Fujifilm Neopan Acros 100",
+    "description": "The definitive fine-grain B&W. Fujifilm's Acros film simulation is named after and modelled on this very film, so this is about as faithful as a recipe gets: ultra-fine grain, smooth wide tonality, deep-but-detailed blacks, sharp.",
+    "origin": "Fujifilm",
+    "kind": "Black and white",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Acros"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR200"
+      },
+      {
+        "name": "Highlight",
+        "value": "−1"
+      },
+      {
+        "name": "Shadow",
+        "value": "+1"
+      },
+      {
+        "name": "Monochromatic Color",
+        "value": "0"
+      },
+      {
+        "name": "Sharpness",
+        "value": "+1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "0"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 250–3200"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "−1/3 to +1/3 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/fujifilm-acros-100/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-ilford-delta-100",
+    "name": "Ilford Delta 100",
+    "emulates": "Ilford Delta 100",
+    "description": "Reproduces Ilford's medium-speed T-grain (tabular grain) precision stock: ISO 100, fine grain, built for pictorial and fine-art work, the modern-emulsion sibling to Acros 100 at the same box speed.",
+    "origin": "Ilford",
+    "kind": "Black and white",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Acros"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR200"
+      },
+      {
+        "name": "Highlight",
+        "value": "0"
+      },
+      {
+        "name": "Shadow",
+        "value": "+1"
+      },
+      {
+        "name": "Monochromatic Color",
+        "value": "0"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red 0 · Blue 0"
+      },
+      {
+        "name": "Sharpness",
+        "value": "+1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "0"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 250–1600"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "0 to +1/3 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/ilford-delta-100/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-ilford-delta-3200",
+    "name": "Ilford Delta 3200",
+    "emulates": "Ilford Delta 3200",
+    "description": "Reproduces Ilford's high-speed push stock: true ISO ~1000, designed to be shot and developed at EI 3200, the heaviest, most prominent grain of any B&W in the bank, with a smoother, more \"organic\" push character than Kodak's T-Max P3200.",
+    "origin": "Ilford",
+    "kind": "Black and white",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Acros"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "0"
+      },
+      {
+        "name": "Shadow",
+        "value": "+2"
+      },
+      {
+        "name": "Monochromatic Color",
+        "value": "WC 0 · MG 0"
+      },
+      {
+        "name": "White Balance",
+        "value": "Auto"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red 0 · Blue 0"
+      },
+      {
+        "name": "Sharpness",
+        "value": "0"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "+1"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Strong, Large"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 500–12800"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "0 to +2/3 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/ilford-delta-3200/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-ilford-delta-400",
+    "name": "Ilford Delta 400",
+    "emulates": "Ilford Delta 400",
+    "description": "Reproduces Ilford's fast T-grain (tabular grain) 400-speed stock: ISO 400, built to hold a documented normal-development contrast target (Gbar 0.62) across a native push range of EI 200-3200 in the same roll. The modern-emulsion counterpart to HP5 Plus 400 at the same box speed.",
+    "origin": "Ilford",
+    "kind": "Black and white",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Acros"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "−1"
+      },
+      {
+        "name": "Shadow",
+        "value": "+1"
+      },
+      {
+        "name": "Monochromatic Color",
+        "value": "0"
+      },
+      {
+        "name": "White Balance",
+        "value": "Auto"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red 0 · Blue 0"
+      },
+      {
+        "name": "Sharpness",
+        "value": "+1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "0"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Strong, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 500–6400"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "0 to +1/3 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/ilford-delta-400/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-ilford-fp4-plus-125",
+    "name": "Ilford FP4 Plus 125",
+    "emulates": "Ilford FP4 Plus 125",
+    "description": "Ilford's medium-speed fine-art standard since 1968, and, on the numbers, the most forgiving film in this entire bank. Movie-mode translation in the movie-mode settings.",
+    "origin": "Ilford",
+    "kind": "Black and white",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Acros"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "−1"
+      },
+      {
+        "name": "Shadow",
+        "value": "0"
+      },
+      {
+        "name": "Monochromatic Color",
+        "value": "0"
+      },
+      {
+        "name": "White Balance",
+        "value": "Auto"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red 0 · Blue 0"
+      },
+      {
+        "name": "Sharpness",
+        "value": "+1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "0"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 500–3200"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "0 to +2/3 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/ilford-fp4-plus-125/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-ilford-hp5-plus-400",
+    "name": "Ilford HP5 Plus 400",
+    "emulates": "Ilford HP5 Plus 400",
+    "description": "The classic British reportage B&W: balanced, forgiving, with even visible grain, medium contrast, and deep-but-natural shadows that \"let shadows be shadows.\" Smoother and more flexible than Tri-X.",
+    "origin": "Ilford",
+    "kind": "Black and white",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Acros"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR200"
+      },
+      {
+        "name": "Highlight",
+        "value": "0"
+      },
+      {
+        "name": "Shadow",
+        "value": "+2"
+      },
+      {
+        "name": "Monochromatic Color",
+        "value": "0"
+      },
+      {
+        "name": "Sharpness",
+        "value": "0"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "0"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Strong, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 250–12800"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "0 to +2/3 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/ilford-hp5-plus-400/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-ilford-ortho-plus",
+    "name": "Ilford Ortho Plus 80",
+    "emulates": "Ilford Ortho Plus 80",
+    "description": "An orthochromatic film. Sensitive to blue and green, blind to red.",
+    "origin": "Ilford",
+    "kind": "Black and white",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Acros + G (green filter)"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR200"
+      },
+      {
+        "name": "Highlight",
+        "value": "0"
+      },
+      {
+        "name": "Shadow",
+        "value": "+1"
+      },
+      {
+        "name": "Monochromatic Color",
+        "value": "0"
+      },
+      {
+        "name": "White Balance",
+        "value": "Auto"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red 0 · Blue 0"
+      },
+      {
+        "name": "Sharpness",
+        "value": "+2"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "0"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 250–800"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "0 to +1/3 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/ilford-ortho-plus/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-ilford-pan-f-plus-50",
+    "name": "Ilford Pan F Plus 50",
+    "emulates": "Ilford Pan F Plus 50",
+    "description": "Reproduces the slowest, finest-grained, sharpest B&W stock in Ilford's range: an extremely fine-grain ISO 50 film prized for outstanding resolution, sharpness, and edge contrast, the fine-art/architecture/product pole of the B&W lineup.",
+    "origin": "Ilford",
+    "kind": "Black and white",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Acros"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR200"
+      },
+      {
+        "name": "Highlight",
+        "value": "0"
+      },
+      {
+        "name": "Shadow",
+        "value": "+1"
+      },
+      {
+        "name": "Monochromatic Color",
+        "value": "WC 0 · MG 0"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red 0 · Blue 0"
+      },
+      {
+        "name": "Sharpness",
+        "value": "+2"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "+2"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 250–400"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "0 to +1/3 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/ilford-pan-f-plus-50/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-ilford-sfx-200",
+    "name": "Ilford SFX 200",
+    "emulates": "Ilford SFX 200",
+    "description": "A medium-speed B&W with extended red sensitivity up to 740 nm, not true infrared, but far enough past the visible band to produce near-black skies and an unusual, slightly unearthly tonal architecture.",
+    "origin": "Ilford",
+    "kind": "Black and white",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Acros + R (red filter)"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR200"
+      },
+      {
+        "name": "Highlight",
+        "value": "+1"
+      },
+      {
+        "name": "Shadow",
+        "value": "+1"
+      },
+      {
+        "name": "Monochromatic Color",
+        "value": "0"
+      },
+      {
+        "name": "White Balance",
+        "value": "Auto"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red 0 · Blue 0"
+      },
+      {
+        "name": "Sharpness",
+        "value": "0"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "0"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 250–800"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "0 to +1/3 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/ilford-sfx-200/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-ilford-xp2-super-400",
+    "name": "Ilford XP2 Super 400",
+    "emulates": "Ilford XP2 Super 400",
+    "description": "The odd one out in the B&W bank: XP2 Super is a chromogenic black-and-white film, a dye image, not a silver one, processed in C-41 colour chemistry alongside colour negative film. That single fact drives every value below.",
+    "origin": "Ilford",
+    "kind": "Black and white",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Acros"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "−2"
+      },
+      {
+        "name": "Shadow",
+        "value": "−1"
+      },
+      {
+        "name": "Monochromatic Color",
+        "value": "0"
+      },
+      {
+        "name": "White Balance",
+        "value": "Auto"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red 0 · Blue 0"
+      },
+      {
+        "name": "Sharpness",
+        "value": "+1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "0"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 500–800"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "+1/3 to +1 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/ilford-xp2-super-400/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-kodak-t-max-400",
+    "name": "Kodak T-Max 400 (Ektapan 400)",
+    "emulates": "Kodak T-Max 400 (Ektapan 400)",
+    "description": "The world's finest-grained and sharpest 400-speed black-and-white film by Kodak's own claim, and the last member of the T-Max family this bank was missing.",
+    "origin": "Kodak",
+    "kind": "Black and white",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Acros"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "−1.5"
+      },
+      {
+        "name": "Shadow",
+        "value": "0"
+      },
+      {
+        "name": "Monochromatic Color",
+        "value": "0"
+      },
+      {
+        "name": "White Balance",
+        "value": "Auto"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red 0 · Blue 0"
+      },
+      {
+        "name": "Sharpness",
+        "value": "+2"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "0"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 500–6400"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "0 to +1/3 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/kodak-t-max-400/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-kodak-tri-x-400",
+    "name": "Kodak Tri-X 400",
+    "emulates": "Kodak Tri-X 400",
+    "description": "The iconic photojournalism B&W: gritty, punchy, deep rich blacks with heavy, distinctive grain and a wide tonal range. Supersedes the earlier reference recipe at this collection as a research-derived original.",
+    "origin": "Kodak",
+    "kind": "Black and white",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Acros + Ye (yellow filter)"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR200"
+      },
+      {
+        "name": "Highlight",
+        "value": "+1"
+      },
+      {
+        "name": "Shadow",
+        "value": "+2"
+      },
+      {
+        "name": "Monochromatic Color",
+        "value": "0"
+      },
+      {
+        "name": "Sharpness",
+        "value": "+1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "+3"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Strong, Large"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 250–12800"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "+1/3 to +1 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/kodak-tri-x-400/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-kodak-2383-print",
+    "name": "Kodak 2383 Print",
+    "emulates": "Kodak 2383 Print",
+    "description": "The classic theatrical film-print look, the \"Hollywood\" teal-shadow / warm-skin grade you get when a Vision3 negative is printed on Kodak 2383 release-print stock: richer contrast and saturation than the raw negative, cool teal shadows, warm highlights and skin. Very popular, very aesthetic.",
+    "origin": "Kodak",
+    "kind": "Cinema stock",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Classic Negative"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR200"
+      },
+      {
+        "name": "Highlight",
+        "value": "0"
+      },
+      {
+        "name": "Shadow",
+        "value": "+2"
+      },
+      {
+        "name": "Color",
+        "value": "+2"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +2 · Blue −2"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Strong"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Weak"
+      },
+      {
+        "name": "Sharpness",
+        "value": "0"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "0"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 250–6400"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "−1/3 to 0 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/kodak-2383-print/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-kodak-double-x-5222",
+    "name": "Kodak Double-X 5222",
+    "emulates": "Kodak Double-X 5222",
+    "description": "The classic black-and-white cinema negative, in continuous production since 1959, and the stock behind Raging Bull, Schindler's List, Manhattan, and much of the \"moody intensity of Old Hollywood and film noir.\" Distinct from the bank's still-photography B&W family (Acros, HP5, Tri-X, etc.).",
+    "origin": "Kodak",
+    "kind": "Cinema stock",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Acros"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR200"
+      },
+      {
+        "name": "Highlight",
+        "value": "0"
+      },
+      {
+        "name": "Shadow",
+        "value": "+2"
+      },
+      {
+        "name": "Monochromatic Color",
+        "value": "WC 0 · MG 0"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red 0 · Blue 0"
+      },
+      {
+        "name": "Sharpness",
+        "value": "+1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "+1"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Strong, Large"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 250–12800"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "0 to +2/3 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/kodak-double-x-5222/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-kodak-ektachrome-100d",
+    "name": "Kodak Ektachrome 100D",
+    "emulates": "Kodak Ektachrome 100D",
+    "description": "A color reversal (slide/positive) motion-picture stock. Structurally different from every Vision3 stock in this collection (which are all negatives).",
+    "origin": "Kodak",
+    "kind": "Cinema stock",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Provia / Standard"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR200"
+      },
+      {
+        "name": "Highlight",
+        "value": "0"
+      },
+      {
+        "name": "Shadow",
+        "value": "0"
+      },
+      {
+        "name": "Color",
+        "value": "+2"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +1 · Blue −1"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Strong"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Weak"
+      },
+      {
+        "name": "Sharpness",
+        "value": "+1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "0"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 250–800"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "−1/3 to 0 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/kodak-ektachrome-100d/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-kodak-vision3-200t",
+    "name": "Kodak Vision3 200T",
+    "emulates": "Kodak Vision3 200T",
+    "description": "The tungsten stock that behaves like a slower film. Kodak's own pitch is \"two films in one.\"",
+    "origin": "Kodak",
+    "kind": "Cinema stock",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Eterna / Cinema"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "−2"
+      },
+      {
+        "name": "Shadow",
+        "value": "0"
+      },
+      {
+        "name": "Color",
+        "value": "+2"
+      },
+      {
+        "name": "White Balance",
+        "value": "Incandescent (≈3200K)"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red 0 · Blue 0"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Strong"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Weak"
+      },
+      {
+        "name": "Sharpness",
+        "value": "0"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "0"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 500–6400"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "0 to +1/3 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/kodak-vision3-200t/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-kodak-vision3-250d",
+    "name": "Kodak Vision3 250D",
+    "emulates": "Kodak Vision3 250D",
+    "description": "Daylight cinema. Reproduces the clean, natural, low-contrast daylight motion-picture look.",
+    "origin": "Kodak",
+    "kind": "Cinema stock",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Eterna / Cinema"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "−2"
+      },
+      {
+        "name": "Shadow",
+        "value": "0"
+      },
+      {
+        "name": "Color",
+        "value": "+2"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +1 · Blue −1"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Strong"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Weak"
+      },
+      {
+        "name": "Sharpness",
+        "value": "−1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "0"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 500–6400"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "0 to +1/3 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/kodak-vision3-250d/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-kodak-vision3-500t",
+    "name": "Kodak Vision3 500T",
+    "emulates": "Kodak Vision3 500T",
+    "description": "Tungsten cinema, the high-speed night / interior motion-picture stock. A clean, accurate rendering (distinct from the stylised CineStill 800T, which is this film with the remjet removed for halation glow).",
+    "origin": "Kodak",
+    "kind": "Cinema stock",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Eterna / Cinema"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "−2"
+      },
+      {
+        "name": "Shadow",
+        "value": "+1"
+      },
+      {
+        "name": "Color",
+        "value": "+2"
+      },
+      {
+        "name": "White Balance",
+        "value": "Incandescent (≈3200K)"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red 0 · Blue +1"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Strong"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Weak"
+      },
+      {
+        "name": "Sharpness",
+        "value": "−1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "0"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 500–12800"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "−1/3 to +1/3 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/kodak-vision3-500t/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-kodak-vision3-50d",
+    "name": "Kodak Vision3 50D",
+    "emulates": "Kodak Vision3 50D",
+    "description": "Kodak's finest-grain, cleanest cinema stock, a low-speed (EI 50), daylight-balanced negative prized by cinematographers for pristine, near-invisible grain and \"unrivaled highlight latitude.\" Sean Baker's Red Rocket and countless bright-exterior productions lean on it.",
+    "origin": "Kodak",
+    "kind": "Cinema stock",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Eterna / Cinema"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "−2"
+      },
+      {
+        "name": "Shadow",
+        "value": "0"
+      },
+      {
+        "name": "Color",
+        "value": "+2"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red 0 · Blue 0"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Strong"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Weak"
+      },
+      {
+        "name": "Sharpness",
+        "value": "0"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "0"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 500–1600"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "0 to +1/3 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/kodak-vision3-50d/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-austurbane",
+    "name": "Austurbane",
+    "emulates": "",
+    "description": "An original design for the late-2010s brand-and-boutique look: warm-neutral whitespace, muted metals, hard light throwing a leaf shadow across plaster, and materials you can feel. Built on the one simulation Fujifilm itself points at fashion, interior and product work.",
+    "origin": "Original design",
+    "kind": "Designed look",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Classic Chrome"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR200"
+      },
+      {
+        "name": "Highlight",
+        "value": "−1"
+      },
+      {
+        "name": "Shadow",
+        "value": "0"
+      },
+      {
+        "name": "Color",
+        "value": "0"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +2 · Blue −1"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Strong"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Off"
+      },
+      {
+        "name": "Sharpness",
+        "value": "+1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "+2"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Off"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 250–3200"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "+1/3 to +2/3 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/austurbane/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-bewaremyvelvia-bold",
+    "name": "BewareMyVelvia (Bold)",
+    "emulates": "BewareMyVelvia (Bold)",
+    "description": "A bold, saturated, dramatic, high-contrast creative look inspired by the vivid Velvia style of Tom Baumgaertel (@bewaremyfuji). Deep punchy colour and inky blacks, made for graphic, high-impact frames (and multiple-exposure work).See creative README.",
+    "origin": "Fujifilm",
+    "kind": "Designed look",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Velvia / Vivid"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR200"
+      },
+      {
+        "name": "Highlight",
+        "value": "0"
+      },
+      {
+        "name": "Shadow",
+        "value": "+2"
+      },
+      {
+        "name": "Color",
+        "value": "+2"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +1 · Blue −2"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Strong"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Weak"
+      },
+      {
+        "name": "Sharpness",
+        "value": "+1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "+2"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 250–6400"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "−1/3 to 0 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/bewaremyvelvia-bold/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-bleach-bypass-noir",
+    "name": "Bleach Bypass Noir",
+    "emulates": "",
+    "description": "A silvery, desaturated, high-contrast urban drama look, the bleach-bypass process feel (skipped bleach = retained silver: low saturation and high contrast) pushed toward noir street/architecture. Uses the bank's first Eterna Bleach Bypass base, the community's consensus most-underrated film sim.",
+    "origin": "Original design",
+    "kind": "Designed look",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Eterna Bleach Bypass"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "0"
+      },
+      {
+        "name": "Shadow",
+        "value": "+2"
+      },
+      {
+        "name": "Color",
+        "value": "+1"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red −2 · Blue +1"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Weak"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Off"
+      },
+      {
+        "name": "Sharpness",
+        "value": "+1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "+2"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Strong, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 500–12800"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "−2/3 to 0 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/bleach-bypass-noir/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-chrome-yellow",
+    "name": "Chrome Yellow",
+    "emulates": "",
+    "description": "An original design for the high-chroma yellow-through-green register: the most saturated corpus measured in this bank, built on a palette that runs from chrome yellow into olive and viridian, with a real violet-blue minority and almost no red.",
+    "origin": "Original design",
+    "kind": "Artist series",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Velvia / Vivid"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR200"
+      },
+      {
+        "name": "Highlight",
+        "value": "−2"
+      },
+      {
+        "name": "Shadow",
+        "value": "−1"
+      },
+      {
+        "name": "Color",
+        "value": "0"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red −1 · Blue −2"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Strong"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Weak"
+      },
+      {
+        "name": "Sharpness",
+        "value": "+1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "+1"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 250–3200"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "0 to +1/3 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/chrome-yellow/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-clay-season",
+    "name": "Clay Season",
+    "emulates": "",
+    "description": "Muted earth tones, the warm-moody grade that trade sources name as the 2026 counterpart to cold desaturation: browns, tans, terracotta and clay, desaturated but not drained, with warmth carried by hue rather than by saturation. Autumn light, adobe walls, linen, skin, dust, coffee.",
+    "origin": "Original design",
+    "kind": "Designed look",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Nostalgic Negative"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "−1.5"
+      },
+      {
+        "name": "Shadow",
+        "value": "−1"
+      },
+      {
+        "name": "Color",
+        "value": "−1"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +2 · Blue −2"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Weak"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Off"
+      },
+      {
+        "name": "Sharpness",
+        "value": "−1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "−1"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 500–6400"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "0 to +1/3 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/clay-season/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-clean-girl",
+    "name": "Clean Girl",
+    "emulates": "",
+    "description": "The clean girl aesthetic: bright, airy, white-dominant, minimal. Crisp neutral whites (linen, walls, ceramics), luminous healthy skin with a soft peach glow, gently lifted shadows, and zero texture.",
+    "origin": "Original design",
+    "kind": "Designed look",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Astia / Soft"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "−1.5"
+      },
+      {
+        "name": "Shadow",
+        "value": "−1"
+      },
+      {
+        "name": "Color",
+        "value": "+1"
+      },
+      {
+        "name": "White Balance",
+        "value": "Auto White Priority"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +1 · Blue −1"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Weak"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Off"
+      },
+      {
+        "name": "Sharpness",
+        "value": "−1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "0"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Off"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 500–1600"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "+2/3 to +1⅓ EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/clean-girl/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-clerestory",
+    "name": "Clerestory",
+    "emulates": "",
+    "description": "Rich gothic interior light: a shaft through a high window against cold stone, deep saturated darks that hold, and a setting that survives the sun going behind a cloud without being touched. Named for the row of high windows that throws light down a nave.",
+    "origin": "Original design",
+    "kind": "Designed look",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Classic Chrome"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "−1.5"
+      },
+      {
+        "name": "Shadow",
+        "value": "+1"
+      },
+      {
+        "name": "Color",
+        "value": "+2"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +1 · Blue 0"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Strong"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Weak"
+      },
+      {
+        "name": "Sharpness",
+        "value": "0"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "0"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 500–12800"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "−1/3 to 0 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/clerestory/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-cold-open",
+    "name": "Cold Open",
+    "emulates": "",
+    "description": "Cool, desaturated, contained, the tension grade. Trade commentary describes the current mood palette as \"subtle desaturation for tension\", and this is that look built properly: colour pulled back, blues held, and shadows that close rather than lift.",
+    "origin": "Original design",
+    "kind": "Designed look",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Eterna / Cinema"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "−1"
+      },
+      {
+        "name": "Shadow",
+        "value": "+1"
+      },
+      {
+        "name": "Color",
+        "value": "−2"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red −2 · Blue +2"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Off"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Weak"
+      },
+      {
+        "name": "Sharpness",
+        "value": "0"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "0"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 500–12800"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "−1/3 to 0 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/cold-open/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-cool-white",
+    "name": "Cool White",
+    "emulates": "",
+    "description": "The retro-futurist institutional interior: overhead fluorescent practicals, cream and mint and mustard, chrome and formica, everything evenly lit and nothing hidden. Named for the lamp designation that makes it.",
+    "origin": "Original design",
+    "kind": "Designed look",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Astia / Soft"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR200"
+      },
+      {
+        "name": "Highlight",
+        "value": "−1.5"
+      },
+      {
+        "name": "Shadow",
+        "value": "−1"
+      },
+      {
+        "name": "Color",
+        "value": "0"
+      },
+      {
+        "name": "White Balance",
+        "value": "Fluorescent 3 (Cool White)"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +1 · Blue +1"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Weak"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Off"
+      },
+      {
+        "name": "Sharpness",
+        "value": "−1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "−1"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Large"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 250–6400"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "+1/3 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/cool-white/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-dark-ground",
+    "name": "Dark Ground",
+    "emulates": "",
+    "description": "The Old Master portrait: a near-black warm ground, one soft key and no fill, umber and burnt sienna that stay readable instead of crushing, and skin that is luminous without being warm. Named for the dark underpainting a Dutch portrait is built on.",
+    "origin": "Original design",
+    "kind": "Designed look",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Reala Ace"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR200"
+      },
+      {
+        "name": "Highlight",
+        "value": "0"
+      },
+      {
+        "name": "Shadow",
+        "value": "−1"
+      },
+      {
+        "name": "Color",
+        "value": "0"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +1 · Blue −1"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Strong"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Off"
+      },
+      {
+        "name": "Sharpness",
+        "value": "0"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "−1"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 250–3200"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "−2/3 to −1/3 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/dark-ground/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-divided-light",
+    "name": "Divided Light",
+    "emulates": "",
+    "description": "An original design for the Neo-Impressionist daylight look: the same lifted, no-black tone scale as Open Air with the shadows deliberately cooled, violet carrying nearly half the palette, and a white point close to paper.",
+    "origin": "Original design",
+    "kind": "Artist series",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Astia / Soft"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "−1.5"
+      },
+      {
+        "name": "Shadow",
+        "value": "−2"
+      },
+      {
+        "name": "Color",
+        "value": "+1"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red 0 · Blue +2"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Weak"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Off"
+      },
+      {
+        "name": "Sharpness",
+        "value": "−1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "0"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 500–6400"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "+2/3 to +1 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/divided-light/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-fashion-editorial-vogue",
+    "name": "Fashion Editorial (\"Vogue\")",
+    "emulates": "",
+    "description": "A polished high-fashion magazine cover / editorial look: refined and luxurious, with deep rich blacks, clean controlled colour, and flawless smooth skin, crisp detail, a sophisticated cool-neutral palette.",
+    "origin": "Original design",
+    "kind": "Designed look",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Pro Neg. Hi"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "0"
+      },
+      {
+        "name": "Shadow",
+        "value": "+2"
+      },
+      {
+        "name": "Color",
+        "value": "−1"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red −1 · Blue +1"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Weak"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Off"
+      },
+      {
+        "name": "Sharpness",
+        "value": "+1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "−1"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 500–6400"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "0 to +1/3 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/fashion-editorial-vogue/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-flash-memory",
+    "name": "Flash Memory",
+    "emulates": "",
+    "description": "The late-2000s point-and-shoot look, built on purpose: harsh direct flash, skin a stop too bright, the background gone to black, colour that clips into flat blocks, and sharpening you can see.",
+    "origin": "Original design",
+    "kind": "Designed look",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Provia / Standard"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR100"
+      },
+      {
+        "name": "Highlight",
+        "value": "+2"
+      },
+      {
+        "name": "Shadow",
+        "value": "+2"
+      },
+      {
+        "name": "Color",
+        "value": "+2"
+      },
+      {
+        "name": "White Balance",
+        "value": "Auto"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +2 · Blue −1"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Off"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Off"
+      },
+      {
+        "name": "Sharpness",
+        "value": "+2"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "0"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 800–6400"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "0"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/flash-memory/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-fresh-install",
+    "name": "Fresh Install",
+    "emulates": "",
+    "description": "The optimistic-technology look of 2005 to 2012, rebuilt for a camera: impossible blue skies, grass greener than grass, water beading on glass, bokeh you could drink. Named for the moment a machine boots up clean and the wallpaper is a meadow.",
+    "origin": "Original design",
+    "kind": "Designed look",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Velvia / Vivid"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR200"
+      },
+      {
+        "name": "Highlight",
+        "value": "−1"
+      },
+      {
+        "name": "Shadow",
+        "value": "−1"
+      },
+      {
+        "name": "Color",
+        "value": "0"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red −1 · Blue +1"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Strong"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Weak"
+      },
+      {
+        "name": "Sharpness",
+        "value": "+1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "0"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Off"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 250–3200"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "+1/3 to +2/3 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/fresh-install/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-golden-hour-glow",
+    "name": "Golden Hour Glow",
+    "emulates": "Golden Hour Glow",
+    "description": "A warm, creamy, sun-drenched glow. Honeyed light, soft radiant highlights, gentle skin: the look of the last hour of sun, bottled.",
+    "origin": "Kodak",
+    "kind": "Designed look",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Astia / Soft"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "−2"
+      },
+      {
+        "name": "Shadow",
+        "value": "−1"
+      },
+      {
+        "name": "Color",
+        "value": "+2"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +4 · Blue −5"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Strong"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Off"
+      },
+      {
+        "name": "Sharpness",
+        "value": "−1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "−2"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 500–6400"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "+1/3 to +1 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/golden-hour-glow/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-hard-shade",
+    "name": "Hard Shade",
+    "emulates": "",
+    "description": "An original design for hard sun on built form with a tree in it: a black floor that holds no colour at all, a dark saturated sky across a quarter of the frame, warm plaster and earth above, and foliage that reads as a dark mass rather than as greenery.",
+    "origin": "Original design",
+    "kind": "Designed look",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Velvia / Vivid"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR200"
+      },
+      {
+        "name": "Highlight",
+        "value": "−2"
+      },
+      {
+        "name": "Shadow",
+        "value": "0"
+      },
+      {
+        "name": "Color",
+        "value": "−1"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red 0 · Blue −2"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Weak"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Weak"
+      },
+      {
+        "name": "Sharpness",
+        "value": "+1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "0"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 250–3200"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "−2/3 to −1 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/hard-shade/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-latitude-zero",
+    "name": "Latitude Zero",
+    "emulates": "",
+    "description": "An original design for the tropics: Bali, Kerala, and the belt they sit in. Built for the two hours a day the light is actually good there, and built around the two things a tropical frame lives or dies on, deep greens that are not clinical and a sunset that holds its gradient.",
+    "origin": "Original design",
+    "kind": "Designed look",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Classic Negative"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "−1.5"
+      },
+      {
+        "name": "Shadow",
+        "value": "+1"
+      },
+      {
+        "name": "Color",
+        "value": "+1"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +2 · Blue 0"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Strong"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Weak"
+      },
+      {
+        "name": "Sharpness",
+        "value": "0"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "−1"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 500–6400"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "0 to +1/3 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/latitude-zero/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-matte-editorial",
+    "name": "Matte Editorial",
+    "emulates": "",
+    "description": "A muted, faded, soft, airy lifestyle-magazine look (Kinfolk / minimalist editorial): desaturated tones, matte lifted blacks, gentle highlights, a calm, expensive-looking restraint.",
+    "origin": "Original design",
+    "kind": "Designed look",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Eterna / Cinema"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "−2"
+      },
+      {
+        "name": "Shadow",
+        "value": "−2"
+      },
+      {
+        "name": "Color",
+        "value": "−2"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +1 · Blue −1"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Weak"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Off"
+      },
+      {
+        "name": "Sharpness",
+        "value": "−1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "−2"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 500–6400"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "+1/3 to +2/3 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/matte-editorial/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-north-light",
+    "name": "North Light",
+    "emulates": "",
+    "description": "An original design for interiors and architecture, built on the one base Fujifilm made for accurate colour under controlled light and which nothing in this bank had used. Named for the light architects and painters have always preferred: even, directionless, and honest about materials.",
+    "origin": "Original design",
+    "kind": "Designed look",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Pro Neg. Std"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "−1.5"
+      },
+      {
+        "name": "Shadow",
+        "value": "0"
+      },
+      {
+        "name": "Color",
+        "value": "+1"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red 0 · Blue 0"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Weak"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Weak"
+      },
+      {
+        "name": "Sharpness",
+        "value": "+1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "+1"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 500–6400"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "0 to +1/3 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/north-light/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-open-air",
+    "name": "Open Air",
+    "emulates": "",
+    "description": "An original design for the Impressionist daylight look: no black anywhere in the frame, shadows that carry colour instead of losing it, violet in the darks and a general high-key lift.",
+    "origin": "Original design",
+    "kind": "Artist series",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Astia / Soft"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "−1.5"
+      },
+      {
+        "name": "Shadow",
+        "value": "−2"
+      },
+      {
+        "name": "Color",
+        "value": "0"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red 0 · Blue −1"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Weak"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Off"
+      },
+      {
+        "name": "Sharpness",
+        "value": "−1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "0"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 500–6400"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "+1/3 to +2/3 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/open-air/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-pastel-dream",
+    "name": "Pastel Dream",
+    "emulates": "",
+    "description": "A soft, sweet, candy-pastel look. Light airy tones, gentle colour that reads sugared rather than saturated, flattering skin.",
+    "origin": "Original design",
+    "kind": "Designed look",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Astia / Soft"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "−2"
+      },
+      {
+        "name": "Shadow",
+        "value": "−2"
+      },
+      {
+        "name": "Color",
+        "value": "+2"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red −1 · Blue −2"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Off"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Off"
+      },
+      {
+        "name": "Sharpness",
+        "value": "−1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "−2"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 500–6400"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "+2/3 to +1⅓ EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/pastel-dream/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-pink-chrome",
+    "name": "Pink Chrome",
+    "emulates": "",
+    "description": "An original design for the mid-2000s aspirational-luxury register: hot pink over gold over deep black, spray-tanned skin, bedazzled surfaces, gloss on everything and no green anywhere.",
+    "origin": "Original design",
+    "kind": "Designed look",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Velvia / Vivid"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR100"
+      },
+      {
+        "name": "Highlight",
+        "value": "−1"
+      },
+      {
+        "name": "Shadow",
+        "value": "0"
+      },
+      {
+        "name": "Color",
+        "value": "0"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +2 · Blue −1"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Strong"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Off"
+      },
+      {
+        "name": "Sharpness",
+        "value": "+2"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "−1"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Off"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 125–3200"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "−1/3 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/pink-chrome/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-raking-light",
+    "name": "Raking Light",
+    "emulates": "",
+    "description": "An original design for hard tenebrism: one high source raking across the subject, flesh that runs hot where the light lands, and a ground that keeps no colour at all.",
+    "origin": "Original design",
+    "kind": "Artist series",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Classic Chrome"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR100"
+      },
+      {
+        "name": "Highlight",
+        "value": "0"
+      },
+      {
+        "name": "Shadow",
+        "value": "+1"
+      },
+      {
+        "name": "Color",
+        "value": "+2"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +3 · Blue −2"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Strong"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Off"
+      },
+      {
+        "name": "Sharpness",
+        "value": "0"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "−1"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 125–3200"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "−1 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/raking-light/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-reading-room",
+    "name": "Reading Room",
+    "emulates": "",
+    "description": "An original design for the upscale tungsten interior of the late 1980s and early 1990s: mahogany and brass under warm practicals, staged objects on a polished surface, a black that never arrives and a white that never quite gets there.",
+    "origin": "Original design",
+    "kind": "Designed look",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Astia / Soft"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "−2"
+      },
+      {
+        "name": "Shadow",
+        "value": "−1"
+      },
+      {
+        "name": "Color",
+        "value": "0"
+      },
+      {
+        "name": "White Balance",
+        "value": "Kelvin (about 400 K above the room)"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +2 · Blue +2"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Strong"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Off"
+      },
+      {
+        "name": "Sharpness",
+        "value": "−1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "−2"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 500–6400"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "−1/3 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/reading-room/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-revival-house",
+    "name": "Revival House",
+    "emulates": "",
+    "description": "The 1970s picture as a 2026 production department reconstructs it: warm, un-crisp, softly printed at both ends, colour that sits down rather than announces itself. Named for the repertory cinema where you still watch a faded release print.",
+    "origin": "Original design",
+    "kind": "Designed look",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Nostalgic Negative"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "−1.5"
+      },
+      {
+        "name": "Shadow",
+        "value": "−1"
+      },
+      {
+        "name": "Color",
+        "value": "0"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red 0 · Blue 0"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Weak"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Off"
+      },
+      {
+        "name": "Sharpness",
+        "value": "−2"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "−2"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Large"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 500–6400"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "0 to +1/3 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/revival-house/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-salon-light",
+    "name": "Salon Light",
+    "emulates": "",
+    "description": "An original design for the warm society portrait: a deep black under a bright white, skin and silk carrying the whole palette, and not one pixel of green, cyan or violet in the reference.",
+    "origin": "Original design",
+    "kind": "Artist series",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Pro Neg. Hi"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR200"
+      },
+      {
+        "name": "Highlight",
+        "value": "−1"
+      },
+      {
+        "name": "Shadow",
+        "value": "+1"
+      },
+      {
+        "name": "Color",
+        "value": "+1"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +2 · Blue −1"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Strong"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Off"
+      },
+      {
+        "name": "Sharpness",
+        "value": "+1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "−1"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 250–3200"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "−1/3 to −2/3 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/salon-light/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-silent-atlas",
+    "name": "Silent Atlas",
+    "emulates": "",
+    "description": "The stills companion to the the movie-mode settings video recipe, a cinematic documentary teal-and-warm travel-film grade inspired by Merlin Krumme's \"The Silent Atlas\" (Atlas Mountains, Morocco): warm amber/terracotta midtones and skin, cool teal shadows, deep rich blacks, soft misty highlights, muted filmic saturation.",
+    "origin": "Original design",
+    "kind": "Designed look",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Classic Negative"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR200"
+      },
+      {
+        "name": "Highlight",
+        "value": "−1"
+      },
+      {
+        "name": "Shadow",
+        "value": "+2"
+      },
+      {
+        "name": "Color",
+        "value": "+2"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +3 · Blue −2"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Strong"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Weak"
+      },
+      {
+        "name": "Sharpness",
+        "value": "−1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "0"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Large"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 250–6400"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "0 to +1/3 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/silent-atlas/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-silver-veil",
+    "name": "Silver Veil",
+    "emulates": "",
+    "description": "Backlight through trees, veiling flare across the whole frame, highlights that go milky rather than white, blacks that never arrive, and mid-tones that still separate. The bank's first designed black-and-white look rather than a film emulation.",
+    "origin": "Original design",
+    "kind": "Designed look",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Acros + G (green filter)"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "−2"
+      },
+      {
+        "name": "Shadow",
+        "value": "−2"
+      },
+      {
+        "name": "Monochromatic Color",
+        "value": "WC 0 · MG 0"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red 0 · Blue 0"
+      },
+      {
+        "name": "Sharpness",
+        "value": "−1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "−2"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Strong, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 500–12800"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "+2/3 to +1 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/silver-veil/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-soft-weather",
+    "name": "Soft Weather",
+    "emulates": "",
+    "description": "The register contemporary prize and gallery photography actually lives in: heavy overcast, no sun anywhere, a white sky held as a surface, a low-chroma field of straw and sage and pale stone, and one or two saturated things surviving inside it.",
+    "origin": "Original design",
+    "kind": "Designed look",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Pro Neg. Hi"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR200"
+      },
+      {
+        "name": "Highlight",
+        "value": "−1.5"
+      },
+      {
+        "name": "Shadow",
+        "value": "−1"
+      },
+      {
+        "name": "Color",
+        "value": "−1"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +1 · Blue 0"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Strong"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Weak"
+      },
+      {
+        "name": "Sharpness",
+        "value": "0"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "−1"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 250–6400"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "+1/3 to +2/3 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/soft-weather/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-specimen-plate",
+    "name": "Specimen Plate",
+    "emulates": "",
+    "description": "An original design for the encyclopedia photograph: one object on a pale sweep under even light, lit for identification rather than for mood, with colour that reads true and an edge clean enough to cut out.",
+    "origin": "Original design",
+    "kind": "Designed look",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Pro Neg. Std"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR200"
+      },
+      {
+        "name": "Highlight",
+        "value": "−1"
+      },
+      {
+        "name": "Shadow",
+        "value": "0"
+      },
+      {
+        "name": "Color",
+        "value": "+2"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight (or measured to the strobe)"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red 0 · Blue −1"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Strong"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Off"
+      },
+      {
+        "name": "Sharpness",
+        "value": "+2"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "0"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Off"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 250–3200"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "+1 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/specimen-plate/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-sun-bleached",
+    "name": "Sun Bleached",
+    "emulates": "",
+    "description": "Sun-drenched, high-key, cyan sky over warm ground, the look trade sources describe as the tasteful descendant of teal-and-orange: cool skies and water, warm skin and earth, without the crushed teal shadows that date a grade. Poolside, coastline, white walls in hard sun, desert afternoons.",
+    "origin": "Original design",
+    "kind": "Designed look",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Classic Chrome"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "−1"
+      },
+      {
+        "name": "Shadow",
+        "value": "−1"
+      },
+      {
+        "name": "Color",
+        "value": "+1"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +2 · Blue −4"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Weak"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Weak"
+      },
+      {
+        "name": "Sharpness",
+        "value": "−1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "−1"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 500–6400"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "+2/3 to +1 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/sun-bleached/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-fujicolor-pro-400h",
+    "name": "Fujicolor Pro 400H",
+    "emulates": "Fujicolor Pro 400H",
+    "description": "Reproduces the discontinued (2021/2022) wedding-photographer favourite: extraordinarily fine grain, cool-to-neutral skin, controlled shadow saturation with a distinctive cyan-green cast, and one of the longest highlight shoulders of any colour negative.",
+    "origin": "Fujifilm",
+    "kind": "Colour negative",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Pro Neg. Hi"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "−2"
+      },
+      {
+        "name": "Shadow",
+        "value": "−1"
+      },
+      {
+        "name": "Color",
+        "value": "0"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red −1 · Blue +2"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Off"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Weak"
+      },
+      {
+        "name": "Sharpness",
+        "value": "−1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "0"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 500–6400"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "0 to +1/3 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/fujicolor-pro-400h/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-fujicolor-superia-400",
+    "name": "Fujicolor Superia X-Tra 400",
+    "emulates": "Fujicolor Superia X-Tra 400",
+    "description": "Reproduces the classic cool, green-leaning \"Fuji look\" consumer-negative: medium contrast/saturation, fine grain, sharp, with Superia's signature cool blue highlights and slight green-magenta cast.",
+    "origin": "Fujifilm",
+    "kind": "Colour negative",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Classic Negative"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR200"
+      },
+      {
+        "name": "Highlight",
+        "value": "−1"
+      },
+      {
+        "name": "Shadow",
+        "value": "+1"
+      },
+      {
+        "name": "Color",
+        "value": "+2"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red −1 · Blue +1"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Weak"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Weak"
+      },
+      {
+        "name": "Sharpness",
+        "value": "0"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "0"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 250–6400"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "0 to +1/3 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/fujicolor-superia-400/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-fujifilm-fortia-sp",
+    "name": "Fujichrome Fortia SP",
+    "emulates": "Fujichrome Fortia SP",
+    "description": "Fujifilm's most saturated emulsion ever made, a Japan-only ISO 50 reversal film (2004-2007) that out-punched Velvia 50. Built for cherry blossom and autumn foliage, and gloriously unusable for anything else.",
+    "origin": "Fujifilm",
+    "kind": "Colour slide",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Velvia / Vivid"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR100"
+      },
+      {
+        "name": "Highlight",
+        "value": "0"
+      },
+      {
+        "name": "Shadow",
+        "value": "0"
+      },
+      {
+        "name": "Color",
+        "value": "+1"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +2 · Blue −1"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Strong"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Weak"
+      },
+      {
+        "name": "Sharpness",
+        "value": "+2"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "0"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Off"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 125–1600"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "−1/3 to −2/3 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/fujifilm-fortia-sp/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-kodachrome-64",
+    "name": "Kodachrome 64",
+    "emulates": "Kodachrome 64",
+    "description": "The faithful Kodachrome, the 20th century's defining colour transparency as Kodak specified it, not as forty years of projected slides remember it.",
+    "origin": "Kodak",
+    "kind": "Colour slide",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Classic Chrome"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR200"
+      },
+      {
+        "name": "Highlight",
+        "value": "+1"
+      },
+      {
+        "name": "Shadow",
+        "value": "+1"
+      },
+      {
+        "name": "Color",
+        "value": "+2"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +2 · Blue −3"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Strong"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Weak"
+      },
+      {
+        "name": "Sharpness",
+        "value": "+2"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "0"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 250–800"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "−1/3 to 0 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/kodachrome-64/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-kodak-colorplus-200",
+    "name": "Kodak ColorPlus 200",
+    "emulates": "Kodak ColorPlus 200",
+    "description": "Kodak's quiet consumer negative, the budget roll that isn't trying to sell you a mood. Where Gold 200 glows, ColorPlus sits back: less saturated, lower contrast, and less warm, with the same Kodak family character underneath.",
+    "origin": "Kodak",
+    "kind": "Colour negative",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Classic Chrome"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "−2"
+      },
+      {
+        "name": "Shadow",
+        "value": "−0.5"
+      },
+      {
+        "name": "Color",
+        "value": "+1"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +2 · Blue −3"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Weak"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Off"
+      },
+      {
+        "name": "Sharpness",
+        "value": "−2"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "0"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Strong, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 500–6400"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "+1/3 to +2/3 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/kodak-colorplus-200/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-kodak-ektachrome-e100",
+    "name": "Ektachrome E100",
+    "emulates": "Ektachrome E100",
+    "description": "Reproduces the 2018-revival Ektachrome E100 transparency look: clean neutral colour, bright low-D-min whites, extremely fine grain, gentle (for a slide film) contrast. Cooler and more restrained than any Fujichrome.",
+    "origin": "Kodak",
+    "kind": "Colour slide",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Provia / Standard"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR200"
+      },
+      {
+        "name": "Highlight",
+        "value": "−1"
+      },
+      {
+        "name": "Shadow",
+        "value": "−0.5"
+      },
+      {
+        "name": "Color",
+        "value": "+1"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red −1 · Blue +1"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Weak"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Weak"
+      },
+      {
+        "name": "Sharpness",
+        "value": "+1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "0"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 250–6400"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "0 to +1/3 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/kodak-ektachrome-e100/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-kodak-ektar-100",
+    "name": "Kodak Ektar 100",
+    "emulates": "Kodak Ektar 100",
+    "description": "Reproduces \"the world's finest grain color negative film\": the most saturated colour negative in the bank, with near-invisible grain and genuine edge sharpness.",
+    "origin": "Kodak",
+    "kind": "Colour negative",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Velvia / Vivid"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR200"
+      },
+      {
+        "name": "Highlight",
+        "value": "−1.5"
+      },
+      {
+        "name": "Shadow",
+        "value": "−1"
+      },
+      {
+        "name": "Color",
+        "value": "+3"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red 0 · Blue −1"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Strong"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Weak"
+      },
+      {
+        "name": "Sharpness",
+        "value": "+1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "0"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 250–3200"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "0 to +1/3 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/kodak-ektar-100/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-kodak-gold-200",
+    "name": "Kodak Gold 200",
+    "emulates": "Kodak Gold 200",
+    "description": "Reproduces Gold 200's warm, softly-faded, saturated-yet-gentle sunny-day negative look.",
+    "origin": "Kodak",
+    "kind": "Colour negative",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Classic Chrome"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "−2"
+      },
+      {
+        "name": "Shadow",
+        "value": "+0.5"
+      },
+      {
+        "name": "Color",
+        "value": "+3"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +3 · Blue −5"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Weak"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Off"
+      },
+      {
+        "name": "Sharpness",
+        "value": "−2"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "0"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Strong, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 500–6400"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "+2/3 to +1 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/kodak-gold-200/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-kodak-portra-400",
+    "name": "Kodak Portra 400",
+    "emulates": "Kodak Portra 400",
+    "description": "Reproduces the emulsion the sheet describes: the world's finest-grain high-speed colour negative. Warm-neutral skin, low contrast, wide latitude, grain you barely see.",
+    "origin": "Kodak",
+    "kind": "Colour negative",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Classic Chrome"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "−1.5"
+      },
+      {
+        "name": "Shadow",
+        "value": "−1"
+      },
+      {
+        "name": "Color",
+        "value": "+1"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +2 · Blue −4"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Weak"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Off"
+      },
+      {
+        "name": "Sharpness",
+        "value": "−1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "0"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 500–6400"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "+1/3 to +1 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/kodak-portra-400/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-kodak-ultramax-400",
+    "name": "Kodak UltraMax 400",
+    "emulates": "Kodak UltraMax 400",
+    "description": "The faithful UltraMax, the drugstore 400 as Kodak specified it, not as the print-shop memory of it goes.",
+    "origin": "Kodak",
+    "kind": "Colour negative",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Classic Chrome"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "−1"
+      },
+      {
+        "name": "Shadow",
+        "value": "0"
+      },
+      {
+        "name": "Color",
+        "value": "+4"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +2 · Blue −4"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Weak"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Off"
+      },
+      {
+        "name": "Sharpness",
+        "value": "0"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "0"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Strong, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 500–6400"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "+1/3 to +2/3 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/kodak-ultramax-400/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-mumbai",
+    "name": "Mumbai (General)",
+    "emulates": "",
+    "description": "An original place-look for Mumbai's warm, dry-season, everyday character: the chaotic, textured, sun-drenched street. Earthy rust/brick/terracotta tones, deep dry-season blue skies, and vivid colour-pop accents (tarps, signage, saris, taxis), with warm skin and a hint of golden haze.",
+    "origin": "Original design",
+    "kind": "Designed look",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Classic Negative"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "−1.5"
+      },
+      {
+        "name": "Shadow",
+        "value": "+1"
+      },
+      {
+        "name": "Color",
+        "value": "+3"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +3 · Blue −2"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Strong"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Weak"
+      },
+      {
+        "name": "Sharpness",
+        "value": "+1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "+1"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Strong, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 500–6400"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "−1/3 to +1/3 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/mumbai/",
+    "source": "arpit-phillips"
+  },
+  {
+    "slug": "arpit-mumbai-monsoon",
+    "name": "Mumbai Monsoon",
+    "emulates": "",
+    "description": "An original recipe designed for Mumbai monsoon conditions: flat overcast light, wet reflective streets, rain haze, rain-deepened greens, and bright colour accents (umbrellas, black-&-yellow taxis, signage) against a grey backdrop, often in low light.",
+    "origin": "Original design",
+    "kind": "Designed look",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Classic Negative"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "−2"
+      },
+      {
+        "name": "Shadow",
+        "value": "+1"
+      },
+      {
+        "name": "Color",
+        "value": "+1"
+      },
+      {
+        "name": "White Balance",
+        "value": "6500K"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +2 · Blue −2"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Strong"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Weak"
+      },
+      {
+        "name": "Sharpness",
+        "value": "−1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−4"
+      },
+      {
+        "name": "Clarity",
+        "value": "0"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Strong, Large"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, ISO 500–12800"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "−1/3 to +1/3 EV"
+      }
+    ],
+    "cameras": [
+      "X-T5",
+      "X100VI",
+      "X-H2",
+      "X-T50"
+    ],
+    "sourceUrl": "https://arpitphillips.com/recipes/originals/mumbai-monsoon/",
+    "source": "arpit-phillips"
+  }
+]

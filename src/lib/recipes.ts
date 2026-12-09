@@ -1,4 +1,6 @@
 import data from "@/data/recipes.json";
+import arpitData from "@/data/arpit-recipes.json";
+import arpitTags from "@/data/arpit-tags.json";
 import customData from "@/data/custom-recipes.json";
 import sceneData from "@/data/scenes.json";
 import tipsData from "@/data/tips.json";
@@ -24,6 +26,12 @@ export type Recipe = {
   sourceUrl: string;
   /** Hand-made recipe from `custom-recipes.json`, not scraped from fujirecipes.io. */
   custom?: boolean;
+  /** Set on recipes from arpitphillips.com; the rest come from fujirecipes.io. */
+  source?: string;
+  /** arpitphillips.com card labels: whose film it is ("Kodak", "Original design"…). */
+  origin?: string;
+  /** arpitphillips.com card labels: "Colour negative", "Cinema stock", "Designed look"… */
+  kind?: string;
 };
 
 export type Scene = {
@@ -45,8 +53,24 @@ export type RecipeTips = {
  */
 export const SHOW_CUSTOM_RECIPES = false;
 
+// The scene categories and tags of the arpitphillips.com recipes are our own assignment
+// (`arpit-tags.json`), so that file survives `yarn scrape:arpit`.
+const arpitRecipes: Recipe[] = arpitData.map((r) => ({
+  ...r,
+  ...arpitTags[r.slug as keyof typeof arpitTags],
+}));
+
 // Custom recipes live in their own file because `yarn scrape` overwrites recipes.json.
-export const recipes: Recipe[] = [...data, ...(SHOW_CUSTOM_RECIPES ? customData : [])];
+export const recipes: Recipe[] = [
+  ...data,
+  ...arpitRecipes,
+  ...(SHOW_CUSTOM_RECIPES ? customData : []),
+];
+
+/** Which website a recipe comes from: "fujirecipes", "arpit-phillips" or "custom". */
+export function sourceOf(recipe: Pick<Recipe, "source" | "custom">) {
+  return recipe.source ?? (recipe.custom ? "custom" : "fujirecipes");
+}
 export const scenes: Scene[] = sceneData;
 
 const tips: Record<string, { en: RecipeTips; vi: RecipeTips } | undefined> = tipsData;
@@ -90,8 +114,10 @@ export type RecipeFilters = {
   /** Slug of one of `extraTags`. */
   tag?: string;
   filmSimulation?: string;
-  /** Slug from `brands`; set by the brand pages. */
+  /** Slug from `brands`: the maker of the film a recipe emulates. */
   brand?: string;
+  /** Slug from `sources`; set by the source pages. */
+  source?: string;
 };
 
 const normalize = (s: string) =>
@@ -102,12 +128,12 @@ const normalize = (s: string) =>
  * callers can search the language on screen.
  */
 export function filterRecipes(
-  { query, scene, tag, filmSimulation, brand }: RecipeFilters,
+  { query, scene, tag, filmSimulation, brand, source }: RecipeFilters,
   textOf: (r: Recipe) => string = (r) =>
     `${r.name} ${r.emulates} ${r.description} ${r.scenes.join(" ")}`,
 ) {
   const q = query ? normalize(query.trim()) : "";
-  return recipesInScope({ scene, tag, brand }).filter((r) => {
+  return recipesInScope({ scene, tag, brand, source }).filter((r) => {
     if (filmSimulation && filmSimulationOf(r) !== filmSimulation) return false;
     if (!q) return true;
     return normalize(textOf(r)).includes(q);
@@ -119,15 +145,17 @@ export function recipesInScene(sceneSlug?: string) {
   return recipesInScope({ scene: sceneSlug });
 }
 
-/** Recipes matching a scene category, tag and/or brand; every recipe when none is set. */
+/** Recipes matching a scene category, tag, brand and/or source; every recipe when none is set. */
 export function recipesInScope({
   scene,
   tag,
   brand,
-}: Pick<RecipeFilters, "scene" | "tag" | "brand">) {
-  if (!scene && !tag && !brand) return recipes;
+  source,
+}: Pick<RecipeFilters, "scene" | "tag" | "brand" | "source">) {
+  if (!scene && !tag && !brand && !source) return recipes;
   return recipes.filter(
     (r) =>
+      (!source || sourceOf(r) === source) &&
       (!brand || brandSlugOf(r) === brand) &&
       (!scene || r.categories.includes(scene)) &&
       (!tag || r.scenes.some((t) => tagSlug(t) === tag)),
@@ -189,7 +217,10 @@ export function filterHrefForTag(name: string) {
 const SETTING_GROUPS: { label: string; names: string[] }[] = [
   { label: "base", names: ["Film Simulation", "Dynamic Range"] },
   { label: "tone", names: ["Highlight", "Shadow"] },
-  { label: "color", names: ["Color", "Color Chrome FX", "Color Chrome FX Blue"] },
+  {
+    label: "color",
+    names: ["Color", "Monochromatic Color", "Color Chrome FX", "Color Chrome FX Blue"],
+  },
   { label: "white-balance", names: ["White Balance", "WB Shift"] },
   { label: "detail", names: ["Sharpness", "Noise Reduction", "Clarity", "Grain Effect"] },
   { label: "exposure", names: ["ISO", "Exposure Comp."] },

@@ -4,7 +4,7 @@
     "description": "Pick a Fujifilm film simulation recipe for today's weather, or at random.",
     "recipesTitle": "All recipes",
     "recipesDescription": "All {count} Fujifilm film simulation recipes, filterable by shooting condition and film simulation.",
-    "brandTitle": "{brand} recipes"
+    "sourceTitle": "{source} recipes"
   },
   "Nav": {
     "main": "Main navigation",
@@ -18,7 +18,13 @@
     "system": "System"
   },
   "Footer": {
-    "text": "Recipe data from <source>fujirecipes.io</source>. Weather by <weather>Open-Meteo</weather>, place names by <places>BigDataCloud</places>. Not affiliated with Fujifilm."
+    "tagline": "Fujifilm film simulation recipes picked for the weather where you are.",
+    "explore": "Explore",
+    "credits": "Credits",
+    "weather": "Weather: Open-Meteo",
+    "places": "Place names: BigDataCloud",
+    "madeBy": "© 2026 Random Fuji Recipe · Made by <ig>@tuan.tang.foto</ig>",
+    "disclaimer": "Not affiliated with Fujifilm."
   },
   "Home": {
     "title": "Which recipe should you shoot today?",
@@ -179,9 +185,6 @@
   "Catalog": {
     "title": "All recipes",
     "intro": "{count} Fujifilm film simulation recipes. Filter by shooting condition or film simulation, and open one to see every setting.",
-    "brandTitle": "{brand} recipes",
-    "brandCount": "{count, plural, one {# recipe} other {# recipes}}.",
-    "brandNav": "Film brand",
     "searchPlaceholder": "Search name, film, description…",
     "searchLabel": "Search recipes",
     "simLabel": "Filter by film simulation",
@@ -190,7 +193,12 @@
     "clear": "Clear filters",
     "empty": "No recipe matches these filters.",
     "bestFor": "Best light:",
-    "filterBy": "Filter by {tag}"
+    "filterBy": "Filter by {tag}",
+    "sourceTitle": "{source} recipes",
+    "sourceCount": "{count, plural, one {# recipe} other {# recipes}}.",
+    "sourceNav": "Recipe source",
+    "brandLabel": "Filter by film brand",
+    "allBrands": "All film brands"
   },
   "Detail": {
     "emulates": "Emulates {film}",
@@ -211,7 +219,10 @@
     "similar": "Similar recipes",
     "back": "Recipe list",
     "copyTitle": "{name} — Fujifilm recipe",
-    "copySource": "Source: {url}"
+    "copySource": "Source: {url}",
+    "source": "Source:",
+    "readArpit": "Read the full derivation on arpitphillips.com",
+    "viewArpit": "View on arpitphillips.com"
   },
   "NotFound": {
     "title": "Page not found",
@@ -241,7 +252,8 @@
     "clarity": "Clarity",
     "grain-effect": "Grain Effect",
     "iso": "ISO",
-    "exposure-comp": "Exposure Comp."
+    "exposure-comp": "Exposure Comp.",
+    "monochromatic-color": "Monochromatic Color"
   },
   "Scenes": {
     "night": "Night & City Lights",
@@ -279,28 +291,32 @@
   },
   "Brands": {
     "kodak": {
-      "name": "Kodak",
-      "description": "Recipes emulating Kodak film: Portra, Gold, Ektar, Tri-X, Kodachrome…"
+      "name": "Kodak"
     },
     "fujifilm": {
-      "name": "Fujifilm",
-      "description": "Recipes emulating Fujifilm's own film: Provia, Velvia, Superia, Pro 400H…"
+      "name": "Fujifilm"
     },
     "cine": {
-      "name": "Cine",
-      "description": "Motion-picture film: CineStill and Kodak Vision3."
+      "name": "Cine"
     },
     "ilford-harman": {
-      "name": "Ilford & Harman",
-      "description": "Recipes emulating Ilford and Harman film."
+      "name": "Ilford & Harman"
     },
     "other": {
-      "name": "Other brands",
-      "description": "Other stocks such as Agfa, Polaroid, Lucky and Yes!Star."
+      "name": "Other brands"
     },
     "looks": {
-      "name": "Looks",
-      "description": "Style-based recipes that don't emulate one particular film."
+      "name": "Looks"
+    }
+  },
+  "Sources": {
+    "fujirecipes": {
+      "name": "FujiRecipes",
+      "description": "Recipes from fujirecipes.io."
+    },
+    "arpit-phillips": {
+      "name": "Arpit Phillips",
+      "description": "Recipes from arpitphillips.com: film emulations, designed looks and an artist series."
     }
   }
 }

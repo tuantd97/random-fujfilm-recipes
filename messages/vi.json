@@ -4,7 +4,7 @@
     "description": "Chọn công thức màu Fujifilm theo thời tiết hôm nay, hoặc bốc ngẫu nhiên.",
     "recipesTitle": "Tất cả công thức",
     "recipesDescription": "Đầy đủ {count} công thức màu Fujifilm, lọc theo điều kiện chụp và film simulation.",
-    "brandTitle": "Công thức {brand}"
+    "sourceTitle": "Công thức {source}"
   },
   "Nav": {
     "main": "Điều hướng chính",
@@ -18,7 +18,13 @@
     "system": "Theo hệ thống"
   },
   "Footer": {
-    "text": "Dữ liệu công thức từ <source>fujirecipes.io</source>. Thời tiết từ <weather>Open-Meteo</weather>, tên địa danh từ <places>BigDataCloud</places>. Không liên kết với Fujifilm."
+    "tagline": "Gợi ý công thức màu Fujifilm theo thời tiết nơi bạn đang đứng.",
+    "explore": "Khám phá",
+    "credits": "Nguồn dữ liệu",
+    "weather": "Thời tiết: Open-Meteo",
+    "places": "Địa danh: BigDataCloud",
+    "madeBy": "© 2026 Random Fuji Recipe · Làm bởi <ig>@tuan.tang.foto</ig>",
+    "disclaimer": "Không liên kết với Fujifilm."
   },
   "Home": {
     "title": "Hôm nay chụp công thức nào?",
@@ -179,9 +185,6 @@
   "Catalog": {
     "title": "Tất cả công thức",
     "intro": "{count} công thức màu Fujifilm. Lọc theo điều kiện chụp hoặc film simulation, bấm vào một công thức để xem đầy đủ thông số.",
-    "brandTitle": "Công thức {brand}",
-    "brandCount": "{count} công thức.",
-    "brandNav": "Hãng film",
     "searchPlaceholder": "Tìm theo tên, film, mô tả…",
     "searchLabel": "Tìm công thức",
     "simLabel": "Lọc theo film simulation",
@@ -190,7 +193,12 @@
     "clear": "Xoá bộ lọc",
     "empty": "Không có công thức nào khớp bộ lọc.",
     "bestFor": "Ánh sáng hợp:",
-    "filterBy": "Lọc theo {tag}"
+    "filterBy": "Lọc theo {tag}",
+    "sourceTitle": "Công thức {source}",
+    "sourceCount": "{count} công thức.",
+    "sourceNav": "Nguồn công thức",
+    "brandLabel": "Lọc theo hãng film",
+    "allBrands": "Mọi hãng film"
   },
   "Detail": {
     "emulates": "Mô phỏng {film}",
@@ -211,7 +219,10 @@
     "similar": "Công thức tương tự",
     "back": "Danh sách công thức",
     "copyTitle": "{name} — công thức màu Fujifilm",
-    "copySource": "Nguồn: {url}"
+    "copySource": "Nguồn: {url}",
+    "source": "Nguồn:",
+    "readArpit": "Đọc phần giải thích đầy đủ trên arpitphillips.com",
+    "viewArpit": "Xem trên arpitphillips.com"
   },
   "NotFound": {
     "title": "Không tìm thấy trang",
@@ -241,7 +252,8 @@
     "clarity": "Độ trong (Clarity)",
     "grain-effect": "Hiệu ứng hạt (Grain Effect)",
     "iso": "ISO",
-    "exposure-comp": "Bù sáng (Exposure Comp.)"
+    "exposure-comp": "Bù sáng (Exposure Comp.)",
+    "monochromatic-color": "Màu đơn sắc (Monochromatic Color)"
   },
   "Scenes": {
     "night": "Đêm & đèn phố",
@@ -279,28 +291,32 @@
   },
   "Brands": {
     "kodak": {
-      "name": "Kodak",
-      "description": "Mô phỏng các film Kodak: Portra, Gold, Ektar, Tri-X, Kodachrome…"
+      "name": "Kodak"
     },
     "fujifilm": {
-      "name": "Fujifilm",
-      "description": "Mô phỏng các film của chính Fujifilm: Provia, Velvia, Superia, Pro 400H…"
+      "name": "Fujifilm"
     },
     "cine": {
-      "name": "Điện ảnh",
-      "description": "Film điện ảnh: CineStill và Kodak Vision3."
+      "name": "Điện ảnh"
     },
     "ilford-harman": {
-      "name": "Ilford & Harman",
-      "description": "Mô phỏng film Ilford và Harman."
+      "name": "Ilford & Harman"
     },
     "other": {
-      "name": "Hãng khác",
-      "description": "Các film khác như Agfa, Polaroid, Lucky, Yes!Star."
+      "name": "Hãng khác"
     },
     "looks": {
-      "name": "Phong cách",
-      "description": "Công thức theo phong cách, không mô phỏng một cuộn film cụ thể."
+      "name": "Phong cách"
+    }
+  },
+  "Sources": {
+    "fujirecipes": {
+      "name": "FujiRecipes",
+      "description": "Các công thức từ fujirecipes.io."
+    },
+    "arpit-phillips": {
+      "name": "Arpit Phillips",
+      "description": "Các công thức từ arpitphillips.com: mô phỏng film, phong cách thiết kế và bộ công thức theo hoạ sĩ."
     }
   }
 }

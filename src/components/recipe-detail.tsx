@@ -26,7 +26,7 @@ import {
 import { Separator } from "@/components/ui/separator";
 import { useRecipeText } from "@/hooks/use-recipe-text";
 import { Link } from "@/i18n/navigation";
-import { filterHrefForTag, groupSettings, type Recipe } from "@/lib/recipes";
+import { filterHrefForTag, groupSettings, sourceOf, type Recipe } from "@/lib/recipes";
 
 export function RecipeDetail({
   recipe,
@@ -45,6 +45,11 @@ export function RecipeDetail({
   const text = useRecipeText();
   const tips = text.tips(recipe.slug);
   const emulates = text.emulates(recipe);
+  const tSources = useTranslations("Sources");
+  // Which wording fits the link to the original page.
+  const source = sourceOf(recipe);
+  const readKey = recipe.custom ? "readCustom" : source === "arpit-phillips" ? "readArpit" : "readSource";
+  const viewKey = recipe.custom ? "viewCustom" : source === "arpit-phillips" ? "viewArpit" : "viewSource";
 
   /** The settings as plain text, in the language on screen. */
   function settingsText() {
@@ -70,9 +75,11 @@ export function RecipeDetail({
   return (
     <Card className="w-full animate-in fade-in-0 slide-in-from-bottom-2 duration-300">
       <CardHeader>
-        {emulates && (
+        {(emulates || tSources.has(`${source}.name`)) && (
           <p className="text-xs font-medium tracking-wider text-muted-foreground uppercase">
-            {t("emulates", { film: emulates })}
+            {emulates && t("emulates", { film: emulates })}
+            {emulates && tSources.has(`${source}.name`) && " · "}
+            {tSources.has(`${source}.name`) && tSources(`${source}.name`)}
           </p>
         )}
         <CardTitle className="text-2xl font-semibold sm:text-3xl">
@@ -156,7 +163,7 @@ export function RecipeDetail({
               rel="noopener noreferrer"
               className="mt-3 inline-flex items-center gap-1 text-xs text-muted-foreground underline underline-offset-4 hover:text-foreground"
             >
-              {recipe.custom ? t("readCustom") : t("readSource")}
+              {t(readKey)}
               <ExternalLink className="size-3" />
             </a>
           </section>
@@ -196,7 +203,7 @@ export function RecipeDetail({
             render={<a href={recipe.sourceUrl} target="_blank" rel="noopener noreferrer" />}
             nativeButton={false}
           >
-            {recipe.custom ? t("viewCustom") : t("viewSource")}
+            {t(viewKey)}
             <ExternalLink />
           </Button>
         </div>

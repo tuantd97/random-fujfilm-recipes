@@ -10,7 +10,7 @@ import {
   type ForecastHighlight,
   type ForecastSlot,
 } from "@/lib/forecast-slots";
-import { filmSimulationOf, type Recipe } from "@/lib/recipes";
+import { filmSimulationOf, sourceOf, type Recipe } from "@/lib/recipes";
 import type { Recommendation } from "@/lib/recommend";
 import { cn } from "@/lib/utils";
 
@@ -35,6 +35,8 @@ function RecipeRow({
   onSelect: () => void;
 }) {
   const tReasons = useTranslations("Reasons");
+  const tSources = useTranslations("Sources");
+  const sourceKey = `${sourceOf(recipe)}.name`;
   return (
     <button
       type="button"
@@ -54,7 +56,14 @@ function RecipeRow({
         {rank}
       </span>
       <span className="min-w-0 flex-1">
-        <span className="block truncate text-sm font-medium">{recipe.name}</span>
+        <span className="block truncate text-sm font-medium">
+          {recipe.name}
+          {tSources.has(sourceKey) && (
+            <span className="ml-1.5 text-[11px] font-normal text-muted-foreground">
+              {tSources(sourceKey)}
+            </span>
+          )}
+        </span>
         <span className="block truncate text-xs text-muted-foreground">
           {reason ? tReasons(reason) : filmSimulationOf(recipe)}
         </span>
