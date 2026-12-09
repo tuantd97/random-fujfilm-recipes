@@ -103,6 +103,8 @@ The shooting tips in `src/data/tips.json` and the Vietnamese descriptions in `sr
 
 Recipes that aren't on fujirecipes.io (for example **Lucky Color 200**) live in `src/data/custom-recipes.json`, which `yarn scrape` never touches; `src/lib/recipes.ts` merges them into the same list. Each entry has the same shape as `recipes.json` plus `"custom": true`, and its `sourceUrl` points to the review the recipe was based on, so the detail page links to the film review instead of FujiRecipes. Add its translations too (see **Languages**), and check that `src/lib/brands.ts` puts its `emulates` in the right brand.
 
+Custom recipes are currently **hidden** from the site: `SHOW_CUSTOM_RECIPES` in `src/lib/recipes.ts` is `false`, so they don't appear in any list, count or random pick, and their detail pages return 404. The data is untouched; set the flag to `true` to show them all again.
+
 ## Deploying to Vercel (Hobby/free)
 
 1. Push the repo to GitHub.

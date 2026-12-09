@@ -38,8 +38,15 @@ export type RecipeTips = {
   avoid?: string;
 };
 
+/**
+ * Show the hand-made recipes from `custom-recipes.json` on the site. They are
+ * hidden for now while the way they are made is reviewed; the data stays in
+ * place, so set this back to `true` to bring them all back.
+ */
+export const SHOW_CUSTOM_RECIPES = false;
+
 // Custom recipes live in their own file because `yarn scrape` overwrites recipes.json.
-export const recipes: Recipe[] = [...data, ...customData];
+export const recipes: Recipe[] = [...data, ...(SHOW_CUSTOM_RECIPES ? customData : [])];
 export const scenes: Scene[] = sceneData;
 
 const tips: Record<string, { en: RecipeTips; vi: RecipeTips } | undefined> = tipsData;
