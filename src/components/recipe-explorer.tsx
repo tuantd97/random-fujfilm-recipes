@@ -13,10 +13,12 @@ import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { useRecipeText } from "@/hooks/use-recipe-text";
+import { applyOverride, useSkyOverride } from "@/hooks/use-sky-override";
 import { useWeather } from "@/hooks/use-weather";
 import { findScene, findTag, pickRandomSet, recipes, recipesInScope, type Recipe } from "@/lib/recipes";
 import { forecastHighlights, forecastSlots, OUTLOOK_HOURS } from "@/lib/forecast-slots";
-import { recommend, weatherProfile } from "@/lib/recommend";
+import { phaseNow, readNow } from "@/lib/light";
+import { readingProfile, recommendFor } from "@/lib/recommend";
 
 const PICK_COUNT = 3;
 
@@ -63,27 +65,39 @@ export function RecipeExplorer({
     .filter(Boolean)
     .join(" + ");
 
-  const profile = useMemo(
-    () => (weather.weather ? weatherProfile(weather.weather) : undefined),
+  // What the data says about the light, then the user's correction on top of it.
+  const predicted = useMemo(
+    () => (weather.weather ? readNow(weather.weather) : undefined),
     [weather.weather],
+  );
+  const override = useSkyOverride(weather.weather);
+  const current = useMemo(
+    () => (predicted ? applyOverride(predicted, override.override) : undefined),
+    [predicted, override.override],
+  );
+
+  const profile = useMemo(
+    () =>
+      weather.weather && current ? readingProfile(phaseNow(weather.weather), current) : undefined,
+    [weather.weather, current],
   );
   const recommendations = useMemo(
     () =>
       profile && weather.weather
-        ? recommend(recipesInScope(scope), profile, weather.weather.time.slice(0, 10), PICK_COUNT)
+        ? recommendFor(recipesInScope(scope), profile, weather.weather.time.slice(0, 10), PICK_COUNT)
         : [],
     [profile, weather.weather, scope],
   );
 
   const slots = useMemo(
-    () => (weather.weather ? forecastSlots(weather.weather) : []),
-    [weather.weather],
+    () => (weather.weather && current ? forecastSlots(weather.weather, current) : []),
+    [weather.weather, current],
   );
   const slotRecommendations = useMemo(
     () =>
       weather.weather
         ? slots.map((slot) =>
-            recommend(recipesInScope(scope), slot.profile, weather.weather!.time.slice(0, 10), PICK_COUNT),
+            recommendFor(recipesInScope(scope), slot.profile, weather.weather!.time.slice(0, 10), PICK_COUNT),
           )
         : [],
     [slots, weather.weather, scope],
@@ -168,7 +182,10 @@ export function RecipeExplorer({
 
   return (
     <div className="flex w-full flex-col gap-6">
-      <WeatherPanel weather={weather} />
+      <WeatherPanel
+        weather={weather}
+        light={predicted && current ? { predicted, current, override } : undefined}
+      />
 
       <ForecastHighlights
         highlights={highlights}
@@ -227,6 +244,7 @@ export function RecipeExplorer({
                   recipe={rec.recipe}
                   rank={i + 1}
                   reasons={rec.reasons}
+                  ifSky={rec.ifSky}
                   selected={selected?.slug === rec.recipe.slug}
                   onSelect={() => selectRecipe(rec.recipe)}
                 />

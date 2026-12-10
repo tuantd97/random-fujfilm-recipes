@@ -1,5 +1,8 @@
+import type { LightReading, SkyState } from "@/lib/light";
+import { lightFit } from "@/lib/recipe-traits";
 import type { Recipe } from "@/lib/recipes";
-import { lightPhase, skyFromCode, type LightPhase, type Sky, type Weather } from "@/lib/weather";
+import type { LightPhase } from "@/lib/sun";
+import type { Sky } from "@/lib/weather";
 
 /**
  * A signal matches a recipe by scene category ("cat:night"), free-form tag
@@ -16,18 +19,22 @@ export type WeatherProfile = {
   /** Keys of the `Light` messages describing the conditions. */
   summary: { phase: string; sky: string };
   signals: Signal[];
+  /** The other likely light, when the weather models disagree. */
+  alternative?: WeatherProfile;
 };
 
 export type Recommendation = {
   recipe: Recipe;
   score: number;
   reasons: string[];
+  /** Set on a pick for the less likely sky: the `Light` message key of that sky. */
+  ifSky?: string;
 };
 
 function skySignals(sky: Sky, phase: LightPhase, harshSun: boolean): Signal[] {
   switch (sky) {
     case "clear":
-      if (phase === "night") return [];
+      if (phase === "night" || phase === "blue") return [];
       return [
         { match: "tag:daylight", weight: 3, reason: "sunny" },
         { match: "tag:vivid color", weight: 3, reason: "vividSun" },
@@ -39,7 +46,7 @@ function skySignals(sky: Sky, phase: LightPhase, harshSun: boolean): Signal[] {
         { match: "cat:overcast", weight: -2, reason: "" },
       ];
     case "partly":
-      if (phase === "night") return [];
+      if (phase === "night" || phase === "blue") return [];
       return [
         { match: "tag:daylight", weight: 3, reason: "daylight" },
         { match: "cat:street-photography", weight: 2, reason: "street" },
@@ -91,6 +98,16 @@ function skySignals(sky: Sky, phase: LightPhase, harshSun: boolean): Signal[] {
 function phaseSignals(phase: LightPhase, sky: Sky): Signal[] {
   const sunVisible = sky === "clear" || sky === "partly";
   switch (phase) {
+    case "blue":
+      return [
+        { match: "cat:cinematic", weight: 3, reason: "blueCinematic" },
+        { match: "cat:night", weight: 3, reason: "blueNight" },
+        { match: "tag:neon & city lights", weight: 3, reason: "neon" },
+        { match: "tag:moody", weight: 2, reason: "moody" },
+        { match: "tag:midday sun", weight: -4, reason: "" },
+        { match: "tag:vivid color", weight: -1, reason: "" },
+        { match: "cat:golden-hour", weight: -1, reason: "" },
+      ];
     case "night":
       return [
         { match: "cat:night", weight: 5, reason: "night" },
@@ -116,28 +133,33 @@ function phaseSignals(phase: LightPhase, sky: Sky): Signal[] {
   }
 }
 
-export type LightConditions = Pick<WeatherProfile, "phase" | "sky" | "harshSun">;
+export type LightConditions = Pick<WeatherProfile, "phase" | "sky" | "harshSun"> & {
+  alternative?: SkyState;
+};
 
 /** Weighted signals for a light situation: now, or any slot of the hourly outlook. */
-export function profileFor({ phase, sky, harshSun }: LightConditions): WeatherProfile {
-  const skyKey = harshSun ? "harsh" : sky === "clear" && phase === "night" ? "clearNight" : sky;
+export function profileFor({ phase, sky, harshSun, alternative }: LightConditions): WeatherProfile {
+  const dark = phase === "night" || phase === "blue";
+  const skyKey = harshSun ? "harsh" : sky === "clear" && dark ? "clearNight" : sky;
   return {
     phase,
     sky,
     harshSun,
     summary: { phase: `phase.${phase}`, sky: `sky.${skyKey}` },
     signals: [...phaseSignals(phase, sky), ...skySignals(sky, phase, harshSun)],
+    alternative: alternative
+      ? profileFor({ phase, sky: alternative.sky, harshSun: alternative.harsh && phase === "day" })
+      : undefined,
   };
 }
 
-export function isHarshSun(phase: LightPhase, sky: Sky, uvIndex: number) {
-  return phase === "day" && sky === "clear" && uvIndex >= 6;
-}
-
-export function weatherProfile(weather: Weather): WeatherProfile {
-  const phase = lightPhase(weather);
-  const sky = skyFromCode(weather.weatherCode, weather.cloudCover);
-  return profileFor({ phase, sky, harshSun: isHarshSun(phase, sky, weather.uvIndex) });
+export function readingProfile(phase: LightPhase, reading: LightReading): WeatherProfile {
+  return profileFor({
+    phase,
+    sky: reading.sky,
+    harshSun: reading.harsh && phase === "day",
+    alternative: reading.alternative,
+  });
 }
 
 function recipeKeys(recipe: Recipe) {
@@ -159,16 +181,20 @@ function tieBreaker(seed: string) {
 }
 
 export function recommend(pool: Recipe[], profile: WeatherProfile, day: string, limit = 3) {
+  const light = { phase: profile.phase, sky: profile.sky, harsh: profile.harshSun };
   return pool
     .map((recipe): Recommendation => {
       const keys = recipeKeys(recipe);
       const hits = profile.signals.filter((s) => keys.has(s.match));
-      const score = hits.reduce((sum, s) => sum + s.weight, 0);
-      const reasons = hits
+      const fit = lightFit(recipe, light);
+      const score = hits.reduce((sum, s) => sum + s.weight, 0) + fit.score;
+      const fromTags = hits
         .filter((s) => s.weight > 0 && s.reason)
         .sort((a, b) => b.weight - a.weight)
-        .map((s) => s.reason)
-        .filter((r, i, all) => all.indexOf(r) === i)
+        .map((s) => s.reason);
+      // One reason for what the recipe is for, then one for what its settings do.
+      const reasons = [fromTags[0], fit.reason, ...fromTags.slice(1)]
+        .filter((r, i, all): r is string => !!r && all.indexOf(r) === i)
         .slice(0, 2);
       return { recipe, score, reasons };
     })
@@ -178,4 +204,17 @@ export function recommend(pool: Recipe[], profile: WeatherProfile, day: string, 
         tieBreaker(`${day}:${a.recipe.slug}`) - tieBreaker(`${day}:${b.recipe.slug}`),
     )
     .slice(0, limit);
+}
+
+/** The picks for a profile; when the sky is uncertain, the last one is for the other possibility. */
+export function recommendFor(pool: Recipe[], profile: WeatherProfile, day: string, limit = 3) {
+  const { alternative } = profile;
+  if (!alternative) return recommend(pool, profile, day, limit);
+  const main = recommend(pool, profile, day, limit - 1);
+  const rest = pool.filter((r) => !main.some((m) => m.recipe.slug === r.slug));
+  const other = recommend(rest, alternative, day, 1).map((r) => ({
+    ...r,
+    ifSky: alternative.summary.sky,
+  }));
+  return [...main, ...other];
 }

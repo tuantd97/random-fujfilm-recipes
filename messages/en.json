@@ -79,7 +79,8 @@
     "searching": "Searching…",
     "searchError": "Search failed, please try again later.",
     "searchEmpty": "No matching city.",
-    "offlineAt": "Offline · weather saved at {time}"
+    "offlineAt": "Offline · weather saved at {time}",
+    "blueHour": "Blue hour"
   },
   "WeatherCodes": {
     "0": "Clear sky",
@@ -116,7 +117,8 @@
     "phase": {
       "night": "Night",
       "golden": "Golden hour",
-      "day": "Daytime"
+      "day": "Daytime",
+      "blue": "Blue hour"
     },
     "sky": {
       "clear": "Sunny",
@@ -175,7 +177,14 @@
     "neon": "Suits street lights and neon",
     "indoorPortrait": "Good for indoor portraits",
     "goldenNow": "It's golden hour",
-    "warmGolden": "Warm tones for golden hour"
+    "warmGolden": "Warm tones for golden hour",
+    "drHighlights": "DR400 holds bright highlights",
+    "softCurve": "Softer contrast for hard light",
+    "punchGrey": "Adds contrast to flat light",
+    "colorGrey": "Lifts colour under grey skies",
+    "coolBlue": "Cool tones suit blue hour",
+    "blueCinematic": "Cinematic at blue hour",
+    "blueNight": "Good as the lights come on"
   },
   "Filters": {
     "all": "All",
@@ -328,5 +337,25 @@
     "offlineBody": "This page isn't saved on this device yet. The home page and the recipes you've opened still work without a connection.",
     "offlineHome": "Home",
     "offlineRecipes": "All recipes"
+  },
+  "Sky": {
+    "question": "What does the sky look like?",
+    "chips": {
+      "harsh": "Harsh sun",
+      "sunny": "Sunny",
+      "soft": "Soft sun",
+      "overcast": "Overcast",
+      "fog": "Fog",
+      "rain": "Rain",
+      "clearNight": "Clear",
+      "cloudy": "Cloudy"
+    },
+    "byYou": "Set by you at {time}",
+    "undo": "Undo",
+    "bySatellite": "Measured by satellite at {time}",
+    "byModels": "From the forecast · {agreeing}/{total} models agree",
+    "byForecast": "From the forecast",
+    "uncertain": "Not sure: the models disagree. Tap what you see.",
+    "ifSky": "If: {sky}"
   }
 }

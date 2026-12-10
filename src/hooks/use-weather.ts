@@ -14,7 +14,9 @@ import {
 } from "@/lib/weather";
 
 const SAVED_PLACE_KEY = "weather-place";
-const LAST_WEATHER_KEY = "weather-last";
+const LAST_WEATHER_KEY = "weather-last-v2";
+/** Weather older than this is fetched again when the app comes back to the screen. */
+const STALE_AFTER_MS = 30 * 60_000;
 
 export type WeatherError = "denied" | "location-unavailable" | "network";
 
@@ -43,6 +45,7 @@ function saveSnapshot(place: Place, weather: Weather) {
   try {
     const snapshot: Snapshot = { place, weather, updatedAt: new Date().toISOString() };
     localStorage.setItem(LAST_WEATHER_KEY, JSON.stringify(snapshot));
+    localStorage.removeItem("weather-last"); // the previous version's format
   } catch {
     // Best effort: without it the app just can't show old weather offline.
   }
@@ -208,6 +211,23 @@ export function useWeather() {
     },
     [locale, loadPlace],
   );
+
+  // iOS resumes an installed app instead of reloading it: refresh weather that has gone stale.
+  const refreshRef = useRef(refresh);
+  const updatedAtRef = useRef(state.updatedAt);
+  useEffect(() => {
+    refreshRef.current = refresh;
+    updatedAtRef.current = state.status === "ready" ? state.updatedAt : undefined;
+  });
+  useEffect(() => {
+    const onVisible = () => {
+      const updatedAt = updatedAtRef.current;
+      if (document.visibilityState !== "visible" || !updatedAt) return;
+      if (Date.now() - updatedAt.getTime() > STALE_AFTER_MS) refreshRef.current();
+    };
+    document.addEventListener("visibilitychange", onVisible);
+    return () => document.removeEventListener("visibilitychange", onVisible);
+  }, []);
 
   return { ...state, refresh, choosePlace, locateMe };
 }

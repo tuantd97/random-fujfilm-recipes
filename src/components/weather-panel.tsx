@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import {
   Cloud,
   CloudFog,
@@ -11,6 +11,7 @@ import {
   Droplets,
   MapPin,
   Moon,
+  MoonStar,
   RotateCw,
   Search,
   Snowflake,
@@ -25,14 +26,17 @@ import {
 import { useLocale, useTranslations } from "next-intl";
 
 import { CitySearch } from "@/components/city-search";
+import { SkyChips } from "@/components/sky-chips";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Skeleton } from "@/components/ui/skeleton";
+import type { useSkyOverride } from "@/hooks/use-sky-override";
 import type { useWeather } from "@/hooks/use-weather";
+import type { LightReading } from "@/lib/light";
+import { sunWindows, type Window } from "@/lib/sun";
 import { cn } from "@/lib/utils";
 import {
   formatClock,
-  goldenHours,
   skyFromCode,
   weatherCodeKey,
   type Sky,
@@ -63,6 +67,11 @@ export function SkyIcon({ sky, isDay, className }: { sky: Sky; isDay: boolean; c
 
 const round = (n: number) => Math.round(n);
 
+const clockOf = (minutes: number) =>
+  `${String(Math.floor(minutes / 60) % 24).padStart(2, "0")}:${String(minutes % 60).padStart(2, "0")}`;
+const range = (window: Window | undefined) =>
+  window ? `${clockOf(window.from)}–${clockOf(window.to)}` : "—";
+
 function Stat({
   icon: Icon,
   label,
@@ -86,12 +95,18 @@ function Stat({
   );
 }
 
-function WeatherDetails({ weather }: { weather: Weather }) {
+function WeatherDetails({ weather, sky: readSky }: { weather: Weather; sky?: Sky }) {
   const t = useTranslations("Weather");
   const tCodes = useTranslations("WeatherCodes");
-  const sky = skyFromCode(weather.weatherCode, weather.cloudCover);
+  // The icon follows the light reading (and the user's correction); the text stays the forecast's.
+  const sky = readSky ?? skyFromCode(weather.weatherCode, weather.cloudCover);
   const { today } = weather;
-  const golden = goldenHours(weather);
+  const date = weather.time.slice(0, 10);
+  const { latitude, longitude, utcOffsetSeconds } = weather;
+  const windows = useMemo(
+    () => sunWindows(latitude, longitude, date, utcOffsetSeconds),
+    [latitude, longitude, date, utcOffsetSeconds],
+  );
 
   return (
     <>
@@ -144,15 +159,31 @@ function WeatherDetails({ weather }: { weather: Weather }) {
         <Stat
           icon={Sun}
           label={t("goldenHour")}
-          value={golden.evening}
-          sub={t("goldenMorning", { range: golden.morning })}
+          value={range(windows.eveningGolden)}
+          sub={t("goldenMorning", { range: range(windows.morningGolden) })}
+        />
+        <Stat
+          icon={MoonStar}
+          label={t("blueHour")}
+          value={range(windows.eveningBlue)}
+          sub={t("goldenMorning", { range: range(windows.morningBlue) })}
         />
       </div>
     </>
   );
 }
 
-export function WeatherPanel({ weather }: { weather: WeatherHook }) {
+export function WeatherPanel({
+  weather,
+  light,
+}: {
+  weather: WeatherHook;
+  light?: {
+    predicted: LightReading;
+    current: LightReading;
+    override: ReturnType<typeof useSkyOverride>;
+  };
+}) {
   const t = useTranslations("Weather");
   const locale = useLocale();
   const [searchOpen, setSearchOpen] = useState(false);
@@ -233,7 +264,8 @@ export function WeatherPanel({ weather }: { weather: WeatherHook }) {
 
         {weather.weather ? (
           <div className={cn("flex flex-col gap-4 transition-opacity", loading && "opacity-50")}>
-            <WeatherDetails weather={weather.weather} />
+            {light && <SkyChips weather={weather.weather} {...light} />}
+            <WeatherDetails weather={weather.weather} sky={light?.current.sky} />
           </div>
         ) : (
           loading && (

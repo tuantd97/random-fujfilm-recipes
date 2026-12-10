@@ -79,7 +79,8 @@
     "searching": "Đang tìm…",
     "searchError": "Không tìm được, thử lại sau nhé.",
     "searchEmpty": "Không thấy thành phố nào khớp.",
-    "offlineAt": "Offline · thời tiết lưu lúc {time}"
+    "offlineAt": "Offline · thời tiết lưu lúc {time}",
+    "blueHour": "Giờ xanh"
   },
   "WeatherCodes": {
     "0": "Trời quang",
@@ -116,7 +117,8 @@
     "phase": {
       "night": "Ban đêm",
       "golden": "Giờ vàng",
-      "day": "Ban ngày"
+      "day": "Ban ngày",
+      "blue": "Giờ xanh"
     },
     "sky": {
       "clear": "Trời nắng",
@@ -175,7 +177,14 @@
     "neon": "Hợp đèn phố, neon",
     "indoorPortrait": "Hợp chân dung trong nhà",
     "goldenNow": "Đang giờ vàng",
-    "warmGolden": "Tông ấm hợp giờ vàng"
+    "warmGolden": "Tông ấm hợp giờ vàng",
+    "drHighlights": "DR400 giữ chi tiết vùng sáng",
+    "softCurve": "Tương phản dịu cho nắng gắt",
+    "punchGrey": "Thêm tương phản cho trời xám",
+    "colorGrey": "Đẩy màu cho trời xám",
+    "coolBlue": "Tông lạnh hợp giờ xanh",
+    "blueCinematic": "Giờ xanh lên chất điện ảnh",
+    "blueNight": "Hợp lúc đèn bắt đầu lên"
   },
   "Filters": {
     "all": "Tất cả",
@@ -328,5 +337,25 @@
     "offlineBody": "Trang này chưa được lưu trên thiết bị. Trang chủ và các công thức bạn đã mở vẫn xem được khi không có mạng.",
     "offlineHome": "Trang chủ",
     "offlineRecipes": "Tất cả công thức"
+  },
+  "Sky": {
+    "question": "Trời thực tế thế nào?",
+    "chips": {
+      "harsh": "Nắng gắt",
+      "sunny": "Nắng",
+      "soft": "Nắng nhẹ",
+      "overcast": "Âm u",
+      "fog": "Sương mù",
+      "rain": "Mưa",
+      "clearNight": "Trời quang",
+      "cloudy": "Có mây"
+    },
+    "byYou": "Bạn đã chỉnh lúc {time}",
+    "undo": "Bỏ chỉnh",
+    "bySatellite": "Theo vệ tinh lúc {time}",
+    "byModels": "Theo dự báo · {agreeing}/{total} mô hình đồng ý",
+    "byForecast": "Theo dự báo",
+    "uncertain": "Chưa chắc: các mô hình lệch nhau. Hãy chọn đúng trời bạn thấy.",
+    "ifSky": "Nếu: {sky}"
   }
 }

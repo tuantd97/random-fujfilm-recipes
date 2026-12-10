@@ -25,18 +25,22 @@ function RecipeRow({
   recipe,
   rank,
   reason,
+  ifSky,
   selected,
   onSelect,
 }: {
   recipe: Recipe;
   rank: number;
   reason?: string;
+  ifSky?: string;
   selected: boolean;
   onSelect: () => void;
 }) {
   const tReasons = useTranslations("Reasons");
   const tSources = useTranslations("Sources");
   const sourceKey = `${sourceOf(recipe)}.name`;
+  const tSky = useTranslations("Sky");
+  const tLight = useTranslations("Light");
   return (
     <button
       type="button"
@@ -65,7 +69,11 @@ function RecipeRow({
           )}
         </span>
         <span className="block truncate text-xs text-muted-foreground">
-          {reason ? tReasons(reason) : filmSimulationOf(recipe)}
+          {ifSky
+            ? tSky("ifSky", { sky: tLight(ifSky) })
+            : reason
+              ? tReasons(reason)
+              : filmSimulationOf(recipe)}
         </span>
       </span>
     </button>
@@ -112,12 +120,13 @@ export function ForecastOutlook({
               "absolute top-1.5 -left-[1.6rem] size-2.5 rounded-full border-2 border-background bg-muted-foreground",
               slot.isNow && "bg-primary",
               slot.phase === "golden" && "bg-amber-500",
+              slot.phase === "blue" && "bg-sky-500",
             )}
           />
           <div className="mb-2 flex flex-wrap items-center gap-x-2 gap-y-1">
             <SkyIcon
               sky={slot.sky}
-              isDay={slot.phase !== "night"}
+              isDay={slot.phase !== "night" && slot.phase !== "blue"}
               className={cn("size-5", slot.phase === "golden" ? "text-amber-500" : "text-muted-foreground")}
             />
             <span className="font-mono text-sm font-medium">{slotRange(slot)}</span>
@@ -146,6 +155,7 @@ export function ForecastOutlook({
                 recipe={rec.recipe}
                 rank={rank + 1}
                 reason={rec.reasons[0]}
+                ifSky={rec.ifSky}
                 selected={selectedSlug === rec.recipe.slug}
                 onSelect={() => onSelect(rec.recipe)}
               />

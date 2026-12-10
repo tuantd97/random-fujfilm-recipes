@@ -9,6 +9,7 @@ export function RecipePickCard({
   recipe,
   rank,
   reasons,
+  ifSky,
   selected,
   onSelect,
 }: {
@@ -16,6 +17,8 @@ export function RecipePickCard({
   rank: number;
   /** Keys of the `Reasons` messages; falls back to the recipe's own tags. */
   reasons?: string[];
+  /** `Light` message key: this pick is for the less likely sky. */
+  ifSky?: string;
   selected: boolean;
   onSelect: () => void;
 }) {
@@ -23,6 +26,8 @@ export function RecipePickCard({
   const t = useTranslations("Detail");
   const tReasons = useTranslations("Reasons");
   const tSources = useTranslations("Sources");
+  const tSky = useTranslations("Sky");
+  const tLight = useTranslations("Light");
   const sourceKey = `${sourceOf(recipe)}.name`;
   const text = useRecipeText();
   const emulates = text.emulates(recipe);
@@ -67,6 +72,11 @@ export function RecipePickCard({
           </p>
         )}
       </div>
+      {ifSky && (
+        <p className="text-xs font-medium text-amber-600 dark:text-amber-400">
+          {tSky("ifSky", { sky: tLight(ifSky) })}
+        </p>
+      )}
       <ul className="mt-auto flex flex-wrap gap-1 pt-1">
         {chips.map((chip) => (
           <li

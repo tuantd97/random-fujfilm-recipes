@@ -1,6 +1,8 @@
 // Weather data from Open-Meteo (https://open-meteo.com), place names from
 // BigDataCloud's free client-side reverse geocoder and Open-Meteo's geocoding
-// search. All three are keyless and CORS-enabled, so they run in the browser.
+// search. All are keyless and CORS-enabled, so they run in the browser.
+
+import { localToUtcMs } from "@/lib/sun";
 
 export type Place = {
   latitude: number;
@@ -24,7 +26,24 @@ export type HourlyPoint = {
   precipitationProbability: number | null;
   uvIndex: number;
   isDay: boolean;
+  /** Mean sunlight (W/m²) from this hour to the next. */
+  shortwave: number | null;
+  cloudLow: number | null;
+  cloudMid: number | null;
+  cloudHigh: number | null;
 };
+
+/** One weather model's hourly view, aligned with `Weather.hourly`. */
+export type ModelSeries = {
+  shortwave: (number | null)[];
+  cloudCover: (number | null)[];
+  cloudLow: (number | null)[];
+  cloudMid: (number | null)[];
+  cloudHigh: (number | null)[];
+};
+
+/** The newest satellite measurement of sunlight, when there is a recent one. */
+export type SatelliteReading = { time: string; shortwave: number };
 
 export type SunTimes = { sunrise: string; sunset: string };
 
@@ -40,6 +59,17 @@ export type Weather = {
   windSpeed: number;
   isDay: boolean;
   uvIndex: number;
+  latitude: number;
+  longitude: number;
+  utcOffsetSeconds: number;
+  /** Mean sunlight (W/m²) over the 15 minutes before `time`. */
+  shortwave: number | null;
+  cloudLow: number | null;
+  cloudMid: number | null;
+  cloudHigh: number | null;
+  /** Other models, to tell how certain the forecast is. */
+  models: ModelSeries[];
+  satellite: SatelliteReading | null;
   today: {
     weatherCode: number;
     temperatureMax: number;
@@ -65,6 +95,10 @@ const CURRENT_FIELDS = [
   "wind_speed_10m",
   "is_day",
   "uv_index",
+  "shortwave_radiation",
+  "cloud_cover_low",
+  "cloud_cover_mid",
+  "cloud_cover_high",
 ];
 
 const HOURLY_FIELDS = [
@@ -75,7 +109,17 @@ const HOURLY_FIELDS = [
   "precipitation_probability",
   "uv_index",
   "is_day",
+  "shortwave_radiation",
+  "cloud_cover_low",
+  "cloud_cover_mid",
+  "cloud_cover_high",
 ];
+
+const COMPARE_MODELS = ["ecmwf_ifs025", "gfs_seamless", "icon_seamless", "jma_seamless"];
+/** Satellite data older than this says nothing about the sky right now. */
+const SATELLITE_MAX_AGE_MS = 90 * 60_000;
+/** The extra sources are a bonus: don't let them hold up the weather. */
+const EXTRA_TIMEOUT_MS = 6000;
 
 const DAILY_FIELDS = [
   "weather_code",
@@ -94,26 +138,86 @@ async function getJson<T>(url: string, signal?: AbortSignal): Promise<T> {
   return res.json() as Promise<T>;
 }
 
+type Series = Record<string, (number | string | null)[]>;
+
+/** Open-Meteo's radiation is the mean of the hour *before* its timestamp; shift it to the hour after. */
+const nextHour = (values: (number | string | null)[] | undefined, i: number) =>
+  (values?.[i + 1] as number | null | undefined) ?? null;
+
+async function fetchModels(coords: Record<string, string>): Promise<ModelSeries[]> {
+  const params = new URLSearchParams({
+    ...coords,
+    hourly: "cloud_cover,cloud_cover_low,cloud_cover_mid,cloud_cover_high,shortwave_radiation",
+    models: COMPARE_MODELS.join(","),
+    timezone: "auto",
+    forecast_days: "2",
+  });
+  const { hourly } = await getJson<{ hourly: Series }>(
+    `https://api.open-meteo.com/v1/forecast?${params}`,
+    AbortSignal.timeout(EXTRA_TIMEOUT_MS),
+  );
+  return COMPARE_MODELS.map((model) => {
+    const radiation = hourly[`shortwave_radiation_${model}`];
+    const cloud = hourly[`cloud_cover_${model}`] ?? [];
+    const series = (name: string) =>
+      cloud.map((_, i) => (hourly[`${name}_${model}`]?.[i] as number | null | undefined) ?? null);
+    return {
+      shortwave: cloud.map((_, i) => nextHour(radiation, i)),
+      cloudCover: series("cloud_cover"),
+      cloudLow: series("cloud_cover_low"),
+      cloudMid: series("cloud_cover_mid"),
+      cloudHigh: series("cloud_cover_high"),
+    };
+  });
+}
+
+async function fetchSatellite(coords: Record<string, string>): Promise<SatelliteReading | null> {
+  const params = new URLSearchParams({
+    ...coords,
+    hourly: "shortwave_radiation",
+    models: "satellite_radiation_seamless",
+    temporal_resolution: "native",
+    past_hours: "3",
+    forecast_hours: "1",
+    timezone: "auto",
+  });
+  const data = await getJson<{ hourly: Series; utc_offset_seconds: number }>(
+    `https://satellite-api.open-meteo.com/v1/archive?${params}`,
+    AbortSignal.timeout(EXTRA_TIMEOUT_MS),
+  );
+  const { time = [], shortwave_radiation: values = [] } = data.hourly;
+  for (let i = time.length - 1; i >= 0; i--) {
+    const value = values[i];
+    if (typeof value !== "number") continue;
+    const age = Date.now() - localToUtcMs(time[i] as string, data.utc_offset_seconds);
+    return age >= 0 && age <= SATELLITE_MAX_AGE_MS ? { time: time[i] as string, shortwave: value } : null;
+  }
+  return null;
+}
+
 export async function fetchWeather(
   latitude: number,
   longitude: number,
   signal?: AbortSignal,
 ): Promise<Weather> {
+  const coords = { latitude: latitude.toFixed(4), longitude: longitude.toFixed(4) };
   const params = new URLSearchParams({
-    latitude: latitude.toFixed(4),
-    longitude: longitude.toFixed(4),
+    ...coords,
     current: CURRENT_FIELDS.join(","),
     hourly: HOURLY_FIELDS.join(","),
     daily: DAILY_FIELDS.join(","),
     timezone: "auto",
     forecast_days: "2",
   });
+  const models = fetchModels(coords).catch(() => []);
+  const satellite = fetchSatellite(coords).catch(() => null);
   type Response = {
+    utc_offset_seconds: number;
     current: Record<string, number> & { time: string };
     hourly: Record<string, (number | string | null)[]>;
     daily: Record<string, (number | string | null)[]>;
   };
-  const { current: c, hourly: h, daily: d } = await getJson<Response>(
+  const { current: c, hourly: h, daily: d, utc_offset_seconds } = await getJson<Response>(
     `https://api.open-meteo.com/v1/forecast?${params}`,
     signal,
   );
@@ -129,6 +233,15 @@ export async function fetchWeather(
     windSpeed: c.wind_speed_10m,
     isDay: c.is_day === 1,
     uvIndex: c.uv_index,
+    latitude,
+    longitude,
+    utcOffsetSeconds: utc_offset_seconds,
+    shortwave: c.shortwave_radiation ?? null,
+    cloudLow: c.cloud_cover_low ?? null,
+    cloudMid: c.cloud_cover_mid ?? null,
+    cloudHigh: c.cloud_cover_high ?? null,
+    models: await models,
+    satellite: await satellite,
     today: {
       weatherCode: day("weather_code") as number,
       temperatureMax: day("temperature_2m_max") as number,
@@ -152,6 +265,10 @@ export async function fetchWeather(
       precipitationProbability: (h.precipitation_probability[i] as number | null) ?? null,
       uvIndex: (h.uv_index[i] as number | null) ?? 0,
       isDay: h.is_day[i] === 1,
+      shortwave: nextHour(h.shortwave_radiation, i),
+      cloudLow: (h.cloud_cover_low[i] as number | null) ?? null,
+      cloudMid: (h.cloud_cover_mid[i] as number | null) ?? null,
+      cloudHigh: (h.cloud_cover_high[i] as number | null) ?? null,
     })),
   };
 }
@@ -252,43 +369,6 @@ export function skyFromCode(code: number, cloudCover?: number): Sky {
   return "clear";
 }
 
-/** Open-Meteo returns local wall-clock times without an offset; compare them as-is. */
-function minutesOfDay(isoLocal: string) {
-  const [, time = "00:00"] = isoLocal.split("T");
-  const [h, m] = time.split(":").map(Number);
-  return h * 60 + m;
-}
-
 export function formatClock(isoLocal: string) {
   return isoLocal.split("T")[1]?.slice(0, 5) ?? "";
-}
-
-function clockFromMinutes(total: number) {
-  const m = ((total % 1440) + 1440) % 1440;
-  return `${String(Math.floor(m / 60)).padStart(2, "0")}:${String(m % 60).padStart(2, "0")}`;
-}
-
-export type LightPhase = "night" | "golden" | "day";
-
-export const GOLDEN_HOUR_MINUTES = 60;
-
-/** Night, golden hour (the hour after sunrise / before sunset) or regular daylight. */
-export function lightPhase(weather: Weather): LightPhase {
-  const now = minutesOfDay(weather.time);
-  const sunrise = minutesOfDay(weather.today.sunrise);
-  const sunset = minutesOfDay(weather.today.sunset);
-  if (!weather.isDay || now < sunrise || now >= sunset) return "night";
-  if (now - sunrise < GOLDEN_HOUR_MINUTES || sunset - now <= GOLDEN_HOUR_MINUTES) {
-    return "golden";
-  }
-  return "day";
-}
-
-export function goldenHours(weather: Weather) {
-  const sunrise = minutesOfDay(weather.today.sunrise);
-  const sunset = minutesOfDay(weather.today.sunset);
-  return {
-    morning: `${clockFromMinutes(sunrise)}–${clockFromMinutes(sunrise + GOLDEN_HOUR_MINUTES)}`,
-    evening: `${clockFromMinutes(sunset - GOLDEN_HOUR_MINUTES)}–${clockFromMinutes(sunset)}`,
-  };
 }

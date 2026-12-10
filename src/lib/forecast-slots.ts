@@ -2,20 +2,13 @@
 // runs of time with the same light (night / golden hour / day) and sky, each
 // with its own recipe profile, plus a few moments worth flagging ahead.
 
-import { isHarshSun, profileFor, type WeatherProfile } from "@/lib/recommend";
-import {
-  GOLDEN_HOUR_MINUTES,
-  skyFromCode,
-  type HourlyPoint,
-  type LightPhase,
-  type Sky,
-  type Weather,
-} from "@/lib/weather";
+import { readHour, readNow, type LightReading } from "@/lib/light";
+import { readingProfile, type WeatherProfile } from "@/lib/recommend";
+import { localToUtcMs, phaseOf, solarElevation, sunWindows, type LightPhase } from "@/lib/sun";
+import type { Sky, Weather } from "@/lib/weather";
 
 export const OUTLOOK_HOURS = 12;
-/** A forecast chance of rain at or above this counts as rain for planning. */
-const RAIN_PROBABILITY_THRESHOLD = 50;
-/** Slots shorter than this are folded into the previous one (golden hour excepted). */
+/** Slots shorter than this are folded into the previous one (golden and blue hour excepted). */
 const MIN_SLOT_MINUTES = 30;
 
 export type ForecastSlot = {
@@ -25,6 +18,7 @@ export type ForecastSlot = {
   phase: LightPhase;
   sky: Sky;
   harshSun: boolean;
+  alternative?: LightReading["alternative"];
   /** Highest chance of rain in the slot, if the model gives one. */
   rainChance: number | null;
   temperatureMin: number;
@@ -58,17 +52,13 @@ export function isNextDay(minutes: number, reference: number) {
   return Math.floor(minutes / 1440) > Math.floor(reference / 1440);
 }
 
-function skyForHour(point: HourlyPoint): Sky {
-  const sky = skyFromCode(point.weatherCode, point.cloudCover);
-  const wet = sky === "rain" || sky === "storm" || sky === "snow";
-  if (!wet && (point.precipitationProbability ?? 0) >= RAIN_PROBABILITY_THRESHOLD) return "rain";
-  return sky;
-}
-
 type Piece = Omit<ForecastSlot, "profile" | "isNow">;
 
 const sameLight = (a: Piece, b: Piece) =>
-  a.phase === b.phase && a.sky === b.sky && a.harshSun === b.harshSun;
+  a.phase === b.phase &&
+  a.sky === b.sky &&
+  a.harshSun === b.harshSun &&
+  a.alternative?.sky === b.alternative?.sky;
 
 function mergeInto(target: Piece, piece: Piece) {
   target.end = piece.end;
@@ -79,28 +69,38 @@ function mergeInto(target: Piece, piece: Piece) {
   }
 }
 
-export function forecastSlots(weather: Weather, hours = OUTLOOK_HOURS): ForecastSlot[] {
+/** Where the phases change on each forecast day, on the same minute scale as `toMinutes`. */
+function phaseEdges(weather: Weather) {
+  return weather.days.flatMap((d) => {
+    const date = d.sunrise.slice(0, 10);
+    const midnight = toMinutes(`${date}T00:00`);
+    const windows = sunWindows(weather.latitude, weather.longitude, date, weather.utcOffsetSeconds);
+    return Object.values(windows).flatMap((w) => [midnight + w.from, midnight + w.to]);
+  });
+}
+
+/**
+ * `current` is the light right now (a correction by the user included); the first
+ * slot uses it, later ones are read from the hourly forecast.
+ */
+export function forecastSlots(
+  weather: Weather,
+  current: LightReading = readNow(weather),
+  hours = OUTLOOK_HOURS,
+): ForecastSlot[] {
   const now = toMinutes(weather.time);
   const horizon = now + hours * 60;
-  const sun = weather.days.map((d) => ({ rise: toMinutes(d.sunrise), set: toMinutes(d.sunset) }));
-  const hourly = weather.hourly.map((p) => ({ ...p, at: toMinutes(p.time) }));
-
+  const hourly = weather.hourly.map((p, index) => ({ ...p, index, at: toMinutes(p.time) }));
   const hourAt = (t: number) => hourly.find((p) => t >= p.at && t < p.at + 60);
-  const phaseAt = (t: number): LightPhase => {
-    const day = sun.find((s) => t >= s.rise && t < s.set);
-    if (!day) return sun.length > 0 ? "night" : hourAt(t)?.isDay ? "day" : "night";
-    if (t - day.rise < GOLDEN_HOUR_MINUTES || day.set - t <= GOLDEN_HOUR_MINUTES) return "golden";
-    return "day";
-  };
 
-  // Cut the window at every hour and at every sunrise/sunset/golden-hour edge.
+  const offsetMs = localToUtcMs(weather.time, weather.utcOffsetSeconds) - now * 60_000;
+  const phaseAt = (t: number): LightPhase =>
+    phaseOf(solarElevation(weather.latitude, weather.longitude, t * 60_000 + offsetMs));
+
+  // Cut the window at every hour and wherever the light phase changes.
   const cuts = new Set<number>([now, horizon]);
   for (const p of hourly) if (p.at > now && p.at < horizon) cuts.add(p.at);
-  for (const s of sun) {
-    for (const t of [s.rise, s.rise + GOLDEN_HOUR_MINUTES, s.set - GOLDEN_HOUR_MINUTES, s.set]) {
-      if (t > now && t < horizon) cuts.add(t);
-    }
-  }
+  for (const t of phaseEdges(weather)) if (t > now && t < horizon) cuts.add(t);
   const edges = [...cuts].sort((a, b) => a - b);
 
   const pieces: Piece[] = [];
@@ -108,21 +108,15 @@ export function forecastSlots(weather: Weather, hours = OUTLOOK_HOURS): Forecast
     const [start, end] = [edges[i], edges[i + 1]];
     const phase = phaseAt((start + end) / 2);
     const point = hourAt(start);
-    // The current piece uses live conditions; later ones use the hourly forecast.
-    const sky =
-      i === 0
-        ? skyFromCode(weather.weatherCode, weather.cloudCover)
-        : point
-          ? skyForHour(point)
-          : skyFromCode(weather.weatherCode, weather.cloudCover);
-    const uv = i === 0 ? weather.uvIndex : (point?.uvIndex ?? 0);
+    const reading = i === 0 || !point ? current : readHour(weather, point, point.index);
     const temperature = i === 0 ? weather.temperature : (point?.temperature ?? weather.temperature);
     pieces.push({
       start,
       end,
       phase,
-      sky,
-      harshSun: isHarshSun(phase, sky, uv),
+      sky: reading.sky,
+      harshSun: reading.harsh && phase === "day",
+      alternative: reading.alternative,
       rainChance: point?.precipitationProbability ?? null,
       temperatureMin: temperature,
       temperatureMax: temperature,
@@ -139,12 +133,22 @@ export function forecastSlots(weather: Weather, hours = OUTLOOK_HOURS): Forecast
   const slots: Piece[] = [];
   for (const piece of merged) {
     const last = slots.at(-1);
-    const short = piece.end - piece.start < MIN_SLOT_MINUTES && piece.phase !== "golden";
+    const short =
+      piece.end - piece.start < MIN_SLOT_MINUTES && piece.phase !== "golden" && piece.phase !== "blue";
     if (last && (short || sameLight(last, piece))) mergeInto(last, piece);
     else slots.push(piece);
   }
 
-  return slots.map((slot, i) => ({ ...slot, isNow: i === 0, profile: profileFor(slot) }));
+  return slots.map((slot, i) => ({
+    ...slot,
+    isNow: i === 0,
+    profile: readingProfile(slot.phase, {
+      ...current,
+      sky: slot.sky,
+      harsh: slot.harshSun,
+      alternative: slot.alternative,
+    }),
+  }));
 }
 
 const isWet = (sky: Sky) => sky === "rain" || sky === "storm";

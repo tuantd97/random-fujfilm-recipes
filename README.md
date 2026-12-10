@@ -43,6 +43,16 @@ Everything runs in the browser and needs no API key:
 - The browser only allows location access on HTTPS or `localhost`. That's fine on Vercel.
 - Recommendation logic: `src/lib/recommend.ts` (weather → weighted signals that match recipe categories and tags).
 
+## How recipes are matched to the light
+
+1. **Your correction wins.** The chips under the weather card say what the sky really looks like. It lasts 90 minutes and only near where you set it (`src/hooks/use-sky-override.ts`).
+2. **Otherwise, measured sunlight.** `src/lib/light.ts` compares the radiation with what a cloudless sky would give at that sun angle: 70% or more is sunny, 40–70% soft sun, less is overcast. A satellite value from the last 90 minutes is used when there is one (Open-Meteo currently has none for most of Asia), else the forecast. Rain, storm, snow and fog still come from the weather code.
+3. **Four models are compared.** When at most half agree with the reading, two picks follow it and the third is for the other likely sky.
+4. **Phases follow the sun's angle** (`src/lib/sun.ts`): night below −6°, blue hour −6° to −4°, golden hour −4° to 6°, day above.
+5. **Scoring** uses each recipe's tags plus a capped nudge from its settings (DR, tone curve, colour, clarity, WB shift; `src/lib/recipe-traits.ts`).
+
+Corrections are logged on the device (`src/lib/light-feedback.ts`) so the app can later learn from them; nothing reads the log yet.
+
 ## Installing and offline use (PWA)
 
 The site is an installable web app, aimed at iPhone and iPad.
