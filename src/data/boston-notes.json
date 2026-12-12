@@ -1,0 +1,285 @@
+{
+  "boston-kodak-portra-400-look": {
+    "description": "Portra 400 built on Classic Negative: lowered contrast and a small warm shift for faces.",
+    "categories": [
+      "portraits",
+      "overcast"
+    ],
+    "scenes": [
+      "Portraits",
+      "Skin tones",
+      "Overcast"
+    ]
+  },
+  "boston-kodak-gold-200-look": {
+    "description": "Gold 200 on Nostalgic Negative, with the white balance pushed firmly towards yellow.",
+    "categories": [
+      "golden-hour",
+      "street-photography",
+      "travel"
+    ],
+    "scenes": [
+      "Warm tones",
+      "Street",
+      "Daylight"
+    ]
+  },
+  "boston-kodak-ektar-100-look": {
+    "description": "Ektar 100 on Velvia: strong color, no added grain and a low ISO ceiling.",
+    "categories": [
+      "travel"
+    ],
+    "scenes": [
+      "Vivid color",
+      "Travel",
+      "Daylight"
+    ]
+  },
+  "boston-kodak-tri-x-400-look": {
+    "description": "Tri-X 400 on Acros: deep shadows and large, obvious grain for reportage.",
+    "categories": [
+      "black-and-white",
+      "street-photography"
+    ],
+    "scenes": [
+      "Black & white",
+      "Street",
+      "Documentary"
+    ]
+  },
+  "boston-kodak-ektachrome-look": {
+    "description": "Ektachrome E100 on Provia: crisp contrast and neutrals that lean slightly cool.",
+    "categories": [
+      "travel"
+    ],
+    "scenes": [
+      "Travel",
+      "Architecture",
+      "Daylight"
+    ]
+  },
+  "boston-fujicolor-c200-look": {
+    "description": "Fujicolor C200 on Classic Negative: modest contrast with a cool, slightly green cast.",
+    "categories": [
+      "street-photography"
+    ],
+    "scenes": [
+      "Everyday",
+      "Street",
+      "Daylight"
+    ]
+  },
+  "boston-fuji-superia-400-look": {
+    "description": "Superia X-TRA 400 on Classic Negative: saturated color over cool, dense shadows.",
+    "categories": [
+      "street-photography",
+      "night"
+    ],
+    "scenes": [
+      "Street",
+      "Vivid color",
+      "Night"
+    ]
+  },
+  "boston-cinestill-800t-look": {
+    "description": "CineStill 800T on Eterna with a fixed 3200K balance: blue night air around warm lamps.",
+    "categories": [
+      "night",
+      "cinematic",
+      "street-photography"
+    ],
+    "scenes": [
+      "Night",
+      "Neon & city lights",
+      "Cinematic"
+    ]
+  },
+  "boston-ilford-hp5-look": {
+    "description": "HP5 Plus on Acros: even contrast, full mid-tones and generous grain.",
+    "categories": [
+      "black-and-white",
+      "street-photography",
+      "portraits"
+    ],
+    "scenes": [
+      "Black & white",
+      "Street",
+      "Portraits"
+    ]
+  },
+  "boston-agfa-vista-look": {
+    "description": "Agfa Vista 200 on Velvia: loud, warm reds for cheerful everyday scenes.",
+    "categories": [
+      "street-photography"
+    ],
+    "scenes": [
+      "Vivid color",
+      "Street",
+      "Warm tones"
+    ]
+  },
+  "boston-lomography-look": {
+    "description": "A lo-fi take on Lomography color negative: hard contrast, coarse grain and odd color casts.",
+    "categories": [
+      "street-photography"
+    ],
+    "scenes": [
+      "Vivid color",
+      "Street",
+      "Everyday"
+    ]
+  },
+  "boston-polaroid-instant-look": {
+    "description": "An instant-print feel on Nostalgic Negative: flat tones, pale color and soft detail.",
+    "categories": [
+      "portraits"
+    ],
+    "scenes": [
+      "Pastel",
+      "Indoor portraits",
+      "Everyday"
+    ]
+  },
+  "boston-warm-summer-look": {
+    "description": "A sunny holiday look on Classic Negative, with a strong shift to amber.",
+    "categories": [
+      "travel",
+      "golden-hour"
+    ],
+    "scenes": [
+      "Warm tones",
+      "Travel",
+      "Daylight"
+    ]
+  },
+  "boston-faded-film-look": {
+    "description": "An old print left in the sun: lifted blacks, low contrast and drained color.",
+    "categories": [
+      "street-photography",
+      "portraits"
+    ],
+    "scenes": [
+      "Moody",
+      "Street",
+      "Portraits"
+    ]
+  },
+  "boston-moody-film-look": {
+    "description": "Dark and cool on Eterna: heavy shadows, restrained color, slight underexposure.",
+    "categories": [
+      "overcast",
+      "cinematic",
+      "portraits"
+    ],
+    "scenes": [
+      "Moody",
+      "Overcast",
+      "Cinematic"
+    ]
+  },
+  "boston-cinematic-teal-orange-look": {
+    "description": "A modern movie grade on Eterna, made for warm skin against cool blue tones.",
+    "categories": [
+      "cinematic",
+      "portraits",
+      "street-photography"
+    ],
+    "scenes": [
+      "Cinematic",
+      "Street",
+      "Portraits"
+    ]
+  },
+  "boston-high-contrast-bw-look": {
+    "description": "Graphic black and white on Acros: near-black shadows, bright whites and hard edges.",
+    "categories": [
+      "black-and-white",
+      "street-photography"
+    ],
+    "scenes": [
+      "Black & white",
+      "Architecture",
+      "Street"
+    ]
+  },
+  "boston-muted-pastel-look": {
+    "description": "Quiet pastels on Astia: low saturation and gentle contrast.",
+    "categories": [
+      "portraits"
+    ],
+    "scenes": [
+      "Pastel",
+      "Everyday",
+      "Portraits"
+    ]
+  },
+  "boston-vivid-slide-look": {
+    "description": "Velvia 50 pushed to full strength: maximum saturation, steep contrast, no grain.",
+    "categories": [
+      "travel"
+    ],
+    "scenes": [
+      "Vivid color",
+      "Travel",
+      "Daylight"
+    ]
+  },
+  "boston-golden-hour-look": {
+    "description": "Late-sun warmth on Classic Negative, held by a fixed 5500K and a strong red shift.",
+    "categories": [
+      "golden-hour",
+      "portraits"
+    ],
+    "scenes": [
+      "Golden hour",
+      "Warm tones",
+      "Portraits"
+    ]
+  },
+  "boston-cool-tungsten-look": {
+    "description": "An icy take on tungsten film, using Provia at 3200K with a further push to blue.",
+    "categories": [
+      "night",
+      "cinematic"
+    ],
+    "scenes": [
+      "Night",
+      "Mixed light",
+      "Low light"
+    ]
+  },
+  "boston-autumn-tones-look": {
+    "description": "Earthy reds and browns on Classic Chrome, with warmth but modest saturation.",
+    "categories": [
+      "travel",
+      "golden-hour"
+    ],
+    "scenes": [
+      "Warm tones",
+      "Travel",
+      "Daylight"
+    ]
+  },
+  "boston-street-photography-look": {
+    "description": "Understated documentary color on Classic Chrome with firm shadows.",
+    "categories": [
+      "street-photography"
+    ],
+    "scenes": [
+      "Street",
+      "Documentary",
+      "Everyday"
+    ]
+  },
+  "boston-portrait-soft-skin-look": {
+    "description": "Gentle portraits on Astia: low sharpness, soft contrast and a little warmth.",
+    "categories": [
+      "portraits"
+    ],
+    "scenes": [
+      "Portraits",
+      "Skin tones",
+      "Indoor portraits"
+    ]
+  }
+}

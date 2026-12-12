@@ -1,0 +1,1574 @@
+[
+  {
+    "slug": "boston-kodak-portra-400-look",
+    "name": "Kodak Portra 400 Look",
+    "emulates": "Kodak Portra 400",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Classic Negative"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "−1"
+      },
+      {
+        "name": "Shadow",
+        "value": "−1"
+      },
+      {
+        "name": "Color",
+        "value": "+1"
+      },
+      {
+        "name": "White Balance",
+        "value": "Auto"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +2 · Blue −1"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Weak"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Weak"
+      },
+      {
+        "name": "Sharpness",
+        "value": "−1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−2"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, up to ISO 3200"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "+1/3 to +2/3 EV"
+      }
+    ],
+    "cameras": [],
+    "sourceUrl": "https://thebostonfilm.com/recipes/kodak-portra-400-look/",
+    "source": "boston-film"
+  },
+  {
+    "slug": "boston-kodak-gold-200-look",
+    "name": "Kodak Gold 200 Look",
+    "emulates": "Kodak Gold 200",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Nostalgic Negative"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR200"
+      },
+      {
+        "name": "Highlight",
+        "value": "−1"
+      },
+      {
+        "name": "Shadow",
+        "value": "+1"
+      },
+      {
+        "name": "Color",
+        "value": "+2"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +3 · Blue −3"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Weak"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Off"
+      },
+      {
+        "name": "Sharpness",
+        "value": "0"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−2"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, up to ISO 1600"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "+1/3 EV"
+      }
+    ],
+    "cameras": [],
+    "sourceUrl": "https://thebostonfilm.com/recipes/kodak-gold-200-look/",
+    "source": "boston-film"
+  },
+  {
+    "slug": "boston-kodak-ektar-100-look",
+    "name": "Kodak Ektar 100 Look",
+    "emulates": "Kodak Ektar 100",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Velvia / Vivid"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR200"
+      },
+      {
+        "name": "Highlight",
+        "value": "0"
+      },
+      {
+        "name": "Shadow",
+        "value": "+1"
+      },
+      {
+        "name": "Color",
+        "value": "+2"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +1 · Blue −1"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Strong"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Weak"
+      },
+      {
+        "name": "Sharpness",
+        "value": "+1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−2"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Off"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, up to ISO 400"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "0 to +1/3 EV"
+      }
+    ],
+    "cameras": [],
+    "sourceUrl": "https://thebostonfilm.com/recipes/kodak-ektar-100-look/",
+    "source": "boston-film"
+  },
+  {
+    "slug": "boston-kodak-tri-x-400-look",
+    "name": "Kodak Tri-X 400 Look",
+    "emulates": "Kodak Tri-X 400",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Acros"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "+1"
+      },
+      {
+        "name": "Shadow",
+        "value": "+2"
+      },
+      {
+        "name": "White Balance",
+        "value": "Auto"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red 0 · Blue 0"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Off"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Off"
+      },
+      {
+        "name": "Sharpness",
+        "value": "+1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−2"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Strong, Large"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, up to ISO 6400"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "0 to +1/3 EV"
+      }
+    ],
+    "cameras": [],
+    "sourceUrl": "https://thebostonfilm.com/recipes/kodak-tri-x-400-look/",
+    "source": "boston-film"
+  },
+  {
+    "slug": "boston-kodak-ektachrome-look",
+    "name": "Kodak Ektachrome Look",
+    "emulates": "Kodak Ektachrome E100",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Provia / Standard"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR200"
+      },
+      {
+        "name": "Highlight",
+        "value": "+1"
+      },
+      {
+        "name": "Shadow",
+        "value": "+1"
+      },
+      {
+        "name": "Color",
+        "value": "+2"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red −1 · Blue +2"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Weak"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Weak"
+      },
+      {
+        "name": "Sharpness",
+        "value": "+1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−2"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Off"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, up to ISO 800"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "0"
+      }
+    ],
+    "cameras": [],
+    "sourceUrl": "https://thebostonfilm.com/recipes/kodak-ektachrome-look/",
+    "source": "boston-film"
+  },
+  {
+    "slug": "boston-fujicolor-c200-look",
+    "name": "Fujicolor C200 Look",
+    "emulates": "Fujicolor C200",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Classic Negative"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR200"
+      },
+      {
+        "name": "Highlight",
+        "value": "0"
+      },
+      {
+        "name": "Shadow",
+        "value": "+1"
+      },
+      {
+        "name": "Color",
+        "value": "+1"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red −1 · Blue +1"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Weak"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Weak"
+      },
+      {
+        "name": "Sharpness",
+        "value": "0"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−2"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, up to ISO 1600"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "+1/3 EV"
+      }
+    ],
+    "cameras": [],
+    "sourceUrl": "https://thebostonfilm.com/recipes/fujicolor-c200-look/",
+    "source": "boston-film"
+  },
+  {
+    "slug": "boston-fuji-superia-400-look",
+    "name": "Fuji Superia 400 Look",
+    "emulates": "Fujicolor Superia X-TRA 400",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Classic Negative"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "0"
+      },
+      {
+        "name": "Shadow",
+        "value": "+2"
+      },
+      {
+        "name": "Color",
+        "value": "+2"
+      },
+      {
+        "name": "White Balance",
+        "value": "Auto"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red −1 · Blue +2"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Strong"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Weak"
+      },
+      {
+        "name": "Sharpness",
+        "value": "0"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−2"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, up to ISO 3200"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "+1/3 EV"
+      }
+    ],
+    "cameras": [],
+    "sourceUrl": "https://thebostonfilm.com/recipes/fuji-superia-400-look/",
+    "source": "boston-film"
+  },
+  {
+    "slug": "boston-cinestill-800t-look",
+    "name": "CineStill 800T Look",
+    "emulates": "CineStill 800T",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Eterna / Cinema"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "−1"
+      },
+      {
+        "name": "Shadow",
+        "value": "+1"
+      },
+      {
+        "name": "Color",
+        "value": "+1"
+      },
+      {
+        "name": "White Balance",
+        "value": "3200K"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red −2 · Blue +3"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Weak"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Strong"
+      },
+      {
+        "name": "Sharpness",
+        "value": "0"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−2"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, up to ISO 6400"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "0 to +1/3 EV"
+      }
+    ],
+    "cameras": [],
+    "sourceUrl": "https://thebostonfilm.com/recipes/cinestill-800t-look/",
+    "source": "boston-film"
+  },
+  {
+    "slug": "boston-ilford-hp5-look",
+    "name": "Ilford HP5 Plus Look",
+    "emulates": "Ilford HP5 Plus 400",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Acros"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "+1"
+      },
+      {
+        "name": "Shadow",
+        "value": "+1"
+      },
+      {
+        "name": "White Balance",
+        "value": "Auto"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red 0 · Blue 0"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Off"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Off"
+      },
+      {
+        "name": "Sharpness",
+        "value": "0"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−2"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Strong, Large"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, up to ISO 6400"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "0"
+      }
+    ],
+    "cameras": [],
+    "sourceUrl": "https://thebostonfilm.com/recipes/ilford-hp5-look/",
+    "source": "boston-film"
+  },
+  {
+    "slug": "boston-agfa-vista-look",
+    "name": "Agfa Vista Look",
+    "emulates": "Agfa Vista 200",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Velvia / Vivid"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR200"
+      },
+      {
+        "name": "Highlight",
+        "value": "0"
+      },
+      {
+        "name": "Shadow",
+        "value": "+1"
+      },
+      {
+        "name": "Color",
+        "value": "+3"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +2 · Blue −2"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Strong"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Off"
+      },
+      {
+        "name": "Sharpness",
+        "value": "0"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−2"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, up to ISO 1600"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "+1/3 EV"
+      }
+    ],
+    "cameras": [],
+    "sourceUrl": "https://thebostonfilm.com/recipes/agfa-vista-look/",
+    "source": "boston-film"
+  },
+  {
+    "slug": "boston-lomography-look",
+    "name": "Lomography Look",
+    "emulates": "Lomography color negative",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Velvia / Vivid"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR200"
+      },
+      {
+        "name": "Highlight",
+        "value": "+2"
+      },
+      {
+        "name": "Shadow",
+        "value": "+2"
+      },
+      {
+        "name": "Color",
+        "value": "+3"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +3 · Blue +2"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Strong"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Strong"
+      },
+      {
+        "name": "Sharpness",
+        "value": "−1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−2"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Strong, Large"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, up to ISO 3200"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "+2/3 EV"
+      }
+    ],
+    "cameras": [],
+    "sourceUrl": "https://thebostonfilm.com/recipes/lomography-look/",
+    "source": "boston-film"
+  },
+  {
+    "slug": "boston-polaroid-instant-look",
+    "name": "Polaroid Instant Look",
+    "emulates": "Polaroid instant film",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Nostalgic Negative"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR100"
+      },
+      {
+        "name": "Highlight",
+        "value": "−2"
+      },
+      {
+        "name": "Shadow",
+        "value": "−1"
+      },
+      {
+        "name": "Color",
+        "value": "−1"
+      },
+      {
+        "name": "White Balance",
+        "value": "Auto"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +1 · Blue +2"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Weak"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Off"
+      },
+      {
+        "name": "Sharpness",
+        "value": "−2"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−1"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, up to ISO 1600"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "+2/3 EV"
+      }
+    ],
+    "cameras": [],
+    "sourceUrl": "https://thebostonfilm.com/recipes/polaroid-instant-look/",
+    "source": "boston-film"
+  },
+  {
+    "slug": "boston-warm-summer-look",
+    "name": "Warm Summer Look",
+    "emulates": "",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Classic Negative"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR200"
+      },
+      {
+        "name": "Highlight",
+        "value": "−1"
+      },
+      {
+        "name": "Shadow",
+        "value": "0"
+      },
+      {
+        "name": "Color",
+        "value": "+2"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +3 · Blue −3"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Weak"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Off"
+      },
+      {
+        "name": "Sharpness",
+        "value": "0"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−2"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, up to ISO 1600"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "+1/3 EV"
+      }
+    ],
+    "cameras": [],
+    "sourceUrl": "https://thebostonfilm.com/recipes/warm-summer-look/",
+    "source": "boston-film"
+  },
+  {
+    "slug": "boston-faded-film-look",
+    "name": "Faded Film Look",
+    "emulates": "",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Classic Chrome"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "−2"
+      },
+      {
+        "name": "Shadow",
+        "value": "−2"
+      },
+      {
+        "name": "Color",
+        "value": "−2"
+      },
+      {
+        "name": "White Balance",
+        "value": "Auto"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +1 · Blue +1"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Weak"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Off"
+      },
+      {
+        "name": "Sharpness",
+        "value": "−1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−1"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, up to ISO 3200"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "+2/3 EV"
+      }
+    ],
+    "cameras": [],
+    "sourceUrl": "https://thebostonfilm.com/recipes/faded-film-look/",
+    "source": "boston-film"
+  },
+  {
+    "slug": "boston-moody-film-look",
+    "name": "Moody Film Look",
+    "emulates": "",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Eterna / Cinema"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "−1"
+      },
+      {
+        "name": "Shadow",
+        "value": "+2"
+      },
+      {
+        "name": "Color",
+        "value": "0"
+      },
+      {
+        "name": "White Balance",
+        "value": "Auto"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red −1 · Blue +2"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Weak"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Strong"
+      },
+      {
+        "name": "Sharpness",
+        "value": "0"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−2"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, up to ISO 6400"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "−1/3 EV"
+      }
+    ],
+    "cameras": [],
+    "sourceUrl": "https://thebostonfilm.com/recipes/moody-film-look/",
+    "source": "boston-film"
+  },
+  {
+    "slug": "boston-cinematic-teal-orange-look",
+    "name": "Cinematic Teal & Orange Look",
+    "emulates": "",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Eterna / Cinema"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "0"
+      },
+      {
+        "name": "Shadow",
+        "value": "+1"
+      },
+      {
+        "name": "Color",
+        "value": "+1"
+      },
+      {
+        "name": "White Balance",
+        "value": "Auto"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +2 · Blue +1"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Strong"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Strong"
+      },
+      {
+        "name": "Sharpness",
+        "value": "0"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−2"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, up to ISO 3200"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "0"
+      }
+    ],
+    "cameras": [],
+    "sourceUrl": "https://thebostonfilm.com/recipes/cinematic-teal-orange-look/",
+    "source": "boston-film"
+  },
+  {
+    "slug": "boston-high-contrast-bw-look",
+    "name": "High-Contrast B&W Look",
+    "emulates": "",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Acros"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR200"
+      },
+      {
+        "name": "Highlight",
+        "value": "+3"
+      },
+      {
+        "name": "Shadow",
+        "value": "+3"
+      },
+      {
+        "name": "White Balance",
+        "value": "Auto"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red 0 · Blue 0"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Off"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Off"
+      },
+      {
+        "name": "Sharpness",
+        "value": "+2"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−2"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Strong, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, up to ISO 3200"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "0"
+      }
+    ],
+    "cameras": [],
+    "sourceUrl": "https://thebostonfilm.com/recipes/high-contrast-bw-look/",
+    "source": "boston-film"
+  },
+  {
+    "slug": "boston-muted-pastel-look",
+    "name": "Muted Pastel Look",
+    "emulates": "",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Astia / Soft"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR200"
+      },
+      {
+        "name": "Highlight",
+        "value": "−1"
+      },
+      {
+        "name": "Shadow",
+        "value": "0"
+      },
+      {
+        "name": "Color",
+        "value": "−2"
+      },
+      {
+        "name": "White Balance",
+        "value": "Auto"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +1 · Blue +2"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Weak"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Off"
+      },
+      {
+        "name": "Sharpness",
+        "value": "−1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−1"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, up to ISO 1600"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "+1/3 EV"
+      }
+    ],
+    "cameras": [],
+    "sourceUrl": "https://thebostonfilm.com/recipes/muted-pastel-look/",
+    "source": "boston-film"
+  },
+  {
+    "slug": "boston-vivid-slide-look",
+    "name": "Vivid Slide Look",
+    "emulates": "Fujichrome Velvia 50",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Velvia / Vivid"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR100"
+      },
+      {
+        "name": "Highlight",
+        "value": "+1"
+      },
+      {
+        "name": "Shadow",
+        "value": "+2"
+      },
+      {
+        "name": "Color",
+        "value": "+3"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +1 · Blue −1"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Strong"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Weak"
+      },
+      {
+        "name": "Sharpness",
+        "value": "+2"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−2"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Off"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, up to ISO 400"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "−1/3 EV"
+      }
+    ],
+    "cameras": [],
+    "sourceUrl": "https://thebostonfilm.com/recipes/vivid-slide-look/",
+    "source": "boston-film"
+  },
+  {
+    "slug": "boston-golden-hour-look",
+    "name": "Golden Hour Look",
+    "emulates": "",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Classic Negative"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "−1"
+      },
+      {
+        "name": "Shadow",
+        "value": "+1"
+      },
+      {
+        "name": "Color",
+        "value": "+2"
+      },
+      {
+        "name": "White Balance",
+        "value": "5500K"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +4 · Blue −3"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Strong"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Off"
+      },
+      {
+        "name": "Sharpness",
+        "value": "0"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−2"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, up to ISO 3200"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "+1/3 to +2/3 EV"
+      }
+    ],
+    "cameras": [],
+    "sourceUrl": "https://thebostonfilm.com/recipes/golden-hour-look/",
+    "source": "boston-film"
+  },
+  {
+    "slug": "boston-cool-tungsten-look",
+    "name": "Cool Tungsten Look",
+    "emulates": "",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Provia / Standard"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "−1"
+      },
+      {
+        "name": "Shadow",
+        "value": "0"
+      },
+      {
+        "name": "Color",
+        "value": "0"
+      },
+      {
+        "name": "White Balance",
+        "value": "3200K"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red −3 · Blue +4"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Weak"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Strong"
+      },
+      {
+        "name": "Sharpness",
+        "value": "0"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−2"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, up to ISO 6400"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "0"
+      }
+    ],
+    "cameras": [],
+    "sourceUrl": "https://thebostonfilm.com/recipes/cool-tungsten-look/",
+    "source": "boston-film"
+  },
+  {
+    "slug": "boston-autumn-tones-look",
+    "name": "Autumn Tones Look",
+    "emulates": "",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Classic Chrome"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR200"
+      },
+      {
+        "name": "Highlight",
+        "value": "0"
+      },
+      {
+        "name": "Shadow",
+        "value": "+1"
+      },
+      {
+        "name": "Color",
+        "value": "+1"
+      },
+      {
+        "name": "White Balance",
+        "value": "Daylight"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +3 · Blue −2"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Strong"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Off"
+      },
+      {
+        "name": "Sharpness",
+        "value": "+1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−2"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, up to ISO 1600"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "0"
+      }
+    ],
+    "cameras": [],
+    "sourceUrl": "https://thebostonfilm.com/recipes/autumn-tones-look/",
+    "source": "boston-film"
+  },
+  {
+    "slug": "boston-street-photography-look",
+    "name": "Street Photography Look",
+    "emulates": "",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Classic Chrome"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR400"
+      },
+      {
+        "name": "Highlight",
+        "value": "+1"
+      },
+      {
+        "name": "Shadow",
+        "value": "+2"
+      },
+      {
+        "name": "Color",
+        "value": "−1"
+      },
+      {
+        "name": "White Balance",
+        "value": "Auto"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red 0 · Blue +1"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Weak"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Weak"
+      },
+      {
+        "name": "Sharpness",
+        "value": "+1"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "−2"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, up to ISO 6400"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "0"
+      }
+    ],
+    "cameras": [],
+    "sourceUrl": "https://thebostonfilm.com/recipes/street-photography-look/",
+    "source": "boston-film"
+  },
+  {
+    "slug": "boston-portrait-soft-skin-look",
+    "name": "Portrait Soft Skin Look",
+    "emulates": "",
+    "settings": [
+      {
+        "name": "Film Simulation",
+        "value": "Astia / Soft"
+      },
+      {
+        "name": "Dynamic Range",
+        "value": "DR200"
+      },
+      {
+        "name": "Highlight",
+        "value": "−1"
+      },
+      {
+        "name": "Shadow",
+        "value": "−1"
+      },
+      {
+        "name": "Color",
+        "value": "+1"
+      },
+      {
+        "name": "White Balance",
+        "value": "Auto"
+      },
+      {
+        "name": "WB Shift",
+        "value": "Red +2 · Blue −1"
+      },
+      {
+        "name": "Color Chrome FX",
+        "value": "Weak"
+      },
+      {
+        "name": "Color Chrome FX Blue",
+        "value": "Off"
+      },
+      {
+        "name": "Sharpness",
+        "value": "−2"
+      },
+      {
+        "name": "Noise Reduction",
+        "value": "0"
+      },
+      {
+        "name": "Grain Effect",
+        "value": "Weak, Small"
+      },
+      {
+        "name": "ISO",
+        "value": "Auto, up to ISO 3200"
+      },
+      {
+        "name": "Exposure Comp.",
+        "value": "+1/3 EV"
+      }
+    ],
+    "cameras": [],
+    "sourceUrl": "https://thebostonfilm.com/recipes/portrait-soft-skin-look/",
+    "source": "boston-film"
+  }
+]

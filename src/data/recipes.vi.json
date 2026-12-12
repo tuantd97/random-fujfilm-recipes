@@ -418,5 +418,79 @@
   },
   "arpit-kodak-ultramax-400": {
     "description": "UltraMax đúng như Kodak mô tả theo bảng E-7023: film 400 hiệu thuốc, không phải như ký ức tiệm in ảnh."
+  },
+  "boston-kodak-portra-400-look": {
+    "description": "Portra 400 dựng trên nền Classic Negative: hạ tương phản, ngả ấm nhẹ cho khuôn mặt."
+  },
+  "boston-kodak-gold-200-look": {
+    "description": "Gold 200 trên nền Nostalgic Negative, cân bằng trắng kéo hẳn về phía vàng."
+  },
+  "boston-kodak-ektar-100-look": {
+    "description": "Ektar 100 trên nền Velvia: màu đậm, không thêm hạt, giới hạn ISO thấp."
+  },
+  "boston-kodak-tri-x-400-look": {
+    "description": "Tri-X 400 trên nền Acros: vùng tối sâu, hạt to rõ cho ảnh phóng sự."
+  },
+  "boston-kodak-ektachrome-look": {
+    "description": "Ektachrome E100 trên nền Provia: tương phản gọn, tông trung tính hơi ngả lạnh."
+  },
+  "boston-fujicolor-c200-look": {
+    "description": "Fujicolor C200 trên nền Classic Negative: tương phản vừa, hơi ngả lạnh và xanh lá."
+  },
+  "boston-fuji-superia-400-look": {
+    "description": "Superia X-TRA 400 trên nền Classic Negative: màu đậm trên vùng tối lạnh và dày."
+  },
+  "boston-cinestill-800t-look": {
+    "description": "CineStill 800T trên nền Eterna, cân bằng trắng cố định 3200K: đêm xanh quanh những ngọn đèn ấm."
+  },
+  "boston-ilford-hp5-look": {
+    "description": "HP5 Plus trên nền Acros: tương phản đều, trung tông đầy, hạt rõ."
+  },
+  "boston-agfa-vista-look": {
+    "description": "Agfa Vista 200 trên nền Velvia: màu đỏ ấm và rực cho cảnh đời thường vui tươi."
+  },
+  "boston-lomography-look": {
+    "description": "Chất lo-fi kiểu film màu Lomography: tương phản gắt, hạt thô và ám màu lạ.",
+    "emulates": "film âm bản màu Lomography"
+  },
+  "boston-polaroid-instant-look": {
+    "description": "Cảm giác ảnh lấy liền trên nền Nostalgic Negative: tông phẳng, màu nhạt, nét mềm.",
+    "emulates": "film lấy liền Polaroid"
+  },
+  "boston-warm-summer-look": {
+    "description": "Chất ảnh nghỉ hè đầy nắng trên nền Classic Negative, ngả hổ phách rõ."
+  },
+  "boston-faded-film-look": {
+    "description": "Như tấm ảnh cũ phơi nắng lâu ngày: đen nhạt, tương phản thấp, màu phai."
+  },
+  "boston-moody-film-look": {
+    "description": "Tối và lạnh trên nền Eterna: vùng tối nặng, màu tiết chế, hơi thiếu sáng."
+  },
+  "boston-cinematic-teal-orange-look": {
+    "description": "Chất màu phim hiện đại trên nền Eterna, để da ấm nổi trên nền xanh lạnh."
+  },
+  "boston-high-contrast-bw-look": {
+    "description": "Đen trắng đậm chất đồ hoạ trên nền Acros: tối gần như đen, trắng sáng, cạnh sắc."
+  },
+  "boston-muted-pastel-look": {
+    "description": "Màu pastel nhẹ trên nền Astia: bão hoà thấp, tương phản êm."
+  },
+  "boston-vivid-slide-look": {
+    "description": "Velvia 50 ở mức mạnh nhất: bão hoà tối đa, tương phản gắt, không hạt."
+  },
+  "boston-golden-hour-look": {
+    "description": "Hơi ấm nắng muộn trên nền Classic Negative, giữ bằng 5500K cố định và độ lệch đỏ mạnh."
+  },
+  "boston-cool-tungsten-look": {
+    "description": "Chất film tungsten lạnh băng, dùng Provia ở 3200K rồi đẩy thêm về xanh."
+  },
+  "boston-autumn-tones-look": {
+    "description": "Sắc đỏ và nâu đất trên nền Classic Chrome, ấm nhưng bão hoà vừa phải."
+  },
+  "boston-street-photography-look": {
+    "description": "Màu tư liệu tiết chế trên nền Classic Chrome, vùng tối chắc."
+  },
+  "boston-portrait-soft-skin-look": {
+    "description": "Chân dung nhẹ nhàng trên nền Astia: nét mềm, tương phản êm, thêm chút ấm."
   }
 }

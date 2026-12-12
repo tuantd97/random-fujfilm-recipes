@@ -232,7 +232,9 @@
     "copySource": "Nguồn: {url}",
     "source": "Nguồn:",
     "readArpit": "Đọc phần giải thích đầy đủ trên arpitphillips.com",
-    "viewArpit": "Xem trên arpitphillips.com"
+    "viewArpit": "Xem trên arpitphillips.com",
+    "readBoston": "Đọc trang công thức trên thebostonfilm.com",
+    "viewBoston": "Xem trên thebostonfilm.com"
   },
   "NotFound": {
     "title": "Không tìm thấy trang",
@@ -327,6 +329,10 @@
     "arpit-phillips": {
       "name": "Arpit Phillips",
       "description": "Các công thức từ arpitphillips.com: mô phỏng film, phong cách thiết kế và bộ công thức theo hoạ sĩ."
+    },
+    "boston-film": {
+      "name": "The Boston Film",
+      "description": "Các công thức từ thebostonfilm.com: chất film kinh điển và phong cách đời thường, dùng làm điểm khởi đầu."
     }
   },
   "Pwa": {

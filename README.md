@@ -13,8 +13,8 @@ A web app that suggests Fujifilm film simulation recipes based on the weather wh
 - **`/recipes`**: the full list of recipes with filters (search by name/film/description, scene category, film simulation); filters live in the URL
 - **`/recipes/[slug]`**: a detail page per recipe (settings, shooting tips, compatible cameras, categories, similar recipes), prerendered at build time
 - Top header with a menu to switch between Home and Recipes, and an **EN | VI** language switcher
-- **Two recipe sources**: the Recipes menu lists *All recipes*, *FujiRecipes* (39, from fujirecipes.io) and *Arpit Phillips* (66, from arpitphillips.com Originals and Artist series). Pages: `/recipes/source/fujirecipes` and `/recipes/source/arpit-phillips`, with the same filters as `/recipes` and a tab row that carries them across. Some films exist in both sources with different settings; both are kept and every recipe shows its source.
-- **Film brand filter** (Kodak, Fujifilm, Cine, Ilford & Harman, other brands, looks) on every list (`?brand=<slug>`). It is derived in `src/lib/brands.ts`: from `emulates` for FujiRecipes, from the source's own card labels for Arpit Phillips. Old `/recipes/brand/<slug>` links redirect to the filter.
+- **Three recipe sources**: the Recipes menu lists *All recipes*, *FujiRecipes* (39, from fujirecipes.io), *Arpit Phillips* (66, from arpitphillips.com Originals and Artist series) and *The Boston Film* (24, from thebostonfilm.com). Each has a page at `/recipes/source/<slug>` (`fujirecipes`, `arpit-phillips`, `boston-film`), with the same filters as `/recipes` and a tab row that carries them across. Some films exist in several sources with different settings; all are kept and every recipe shows its source.
+- **Film brand filter** (Kodak, Fujifilm, Cine, Ilford & Harman, other brands, looks) on every list (`?brand=<slug>`). It is derived in `src/lib/brands.ts`: from `emulates` for FujiRecipes and The Boston Film, from the source's own card labels for Arpit Phillips. Old `/recipes/brand/<slug>` links redirect to the filter.
 - Each recipe has its own shareable link: `/<locale>?r=<slug>` (with a filter: `/<locale>?scene=<scene>&r=<slug>`)
 - English and Vietnamese throughout, including shooting tips, recipe descriptions and setting names
 
@@ -134,6 +134,14 @@ What the scraper does not produce, and must be added by hand for a new recipe:
 - Any new setting value wording in `src/lib/setting-values.ts`, and new setting names under `SettingNames` in both message files.
 
 The shooting tips in `src/data/tips.json` and the Vietnamese descriptions in `src/data/recipes.vi.json` are hand-written in our own words and aren't produced by the scraper. The Notes/FAQ articles on fujirecipes.io are the author's copyrighted content and aren't copied; the app only links to the original page. For a new recipe, see **Languages** above (the tips section is hidden if there is no entry).
+
+### The Boston Film recipes
+
+```bash
+yarn scrape:boston
+```
+
+`scripts/scrape-boston.mjs` writes `src/data/boston-recipes.json` with the name, emulated film and settings table of every recipe on thebostonfilm.com/recipes (slugs get a `boston-` prefix). The source has no Clarity value and names no cameras, so both are left out. Descriptions, scene categories and tags are ours, in `src/data/boston-notes.json`; tips and Vietnamese text go in the same files as for the other sources.
 
 ### Custom recipes
 

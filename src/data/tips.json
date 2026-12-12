@@ -2906,5 +2906,485 @@
       ],
       "avoid": "Ít hợp cảnh tinh tế, màu dịu."
     }
+  },
+  "boston-kodak-portra-400-look": {
+    "en": {
+      "bestFor": "Open shade, window light and thin cloud.",
+      "tips": [
+        "Highlight −1 and Shadow −1 together keep both ends of the tone curve gentle on skin.",
+        "Add the full +2/3 EV for a light, airy portrait; stay at +1/3 when there is bright sky in the frame.",
+        "Auto white balance drifts between shots, so lock it when you shoot a series of the same person."
+      ],
+      "avoid": "Too soft if you want graphic, high-contrast color."
+    },
+    "vi": {
+      "bestFor": "Bóng râm thoáng, ánh sáng cửa sổ và trời mây mỏng.",
+      "tips": [
+        "Highlight −1 đi cùng Shadow −1 giúp cả vùng sáng lẫn vùng tối đều dịu trên da.",
+        "Bù đủ +2/3 EV nếu muốn chân dung sáng thoáng; giữ +1/3 khi trong khung có nhiều trời sáng.",
+        "Cân bằng trắng tự động dễ lệch giữa các tấm, nên khoá lại khi chụp liên tiếp cùng một người."
+      ],
+      "avoid": "Quá dịu nếu bạn muốn màu gắt, tương phản mạnh."
+    }
+  },
+  "boston-kodak-gold-200-look": {
+    "en": {
+      "bestFor": "Afternoon sun and holiday snapshots.",
+      "tips": [
+        "Keep white balance on Daylight: Auto would cancel the yellow cast the recipe relies on.",
+        "Shadow +1 gives the snapshot contrast, so look for light with a clear direction.",
+        "ISO stops at 1600, so it is a daytime recipe first."
+      ],
+      "avoid": "Under warm indoor bulbs the colors can turn orange."
+    },
+    "vi": {
+      "bestFor": "Nắng chiều và ảnh chụp nhanh lúc đi chơi.",
+      "tips": [
+        "Giữ cân bằng trắng ở Daylight: để Auto là mất đúng sắc vàng mà công thức cần.",
+        "Shadow +1 tạo độ tương phản kiểu ảnh chụp nhanh, nên tìm ánh sáng có hướng rõ.",
+        "ISO chỉ tới 1600, nên đây trước hết là công thức cho ban ngày."
+      ],
+      "avoid": "Dưới đèn vàng trong nhà, màu dễ ngả cam."
+    }
+  },
+  "boston-kodak-ektar-100-look": {
+    "en": {
+      "bestFor": "Landscapes and travel scenes in clear daylight.",
+      "tips": [
+        "Auto ISO is capped at 400, so bring a fast lens or a tripod once the light drops.",
+        "Grain is off and Sharpness is +1: it rewards fine detail and careful focus.",
+        "Velvia with Color +2 is already loud, so one strong color in the frame is enough."
+      ],
+      "avoid": "Can redden skin; pick a softer recipe for portraits."
+    },
+    "vi": {
+      "bestFor": "Phong cảnh và du lịch dưới trời sáng rõ.",
+      "tips": [
+        "ISO tự động chỉ tới 400, nên cần ống kính khẩu lớn hoặc chân máy khi trời tối dần.",
+        "Tắt hạt và Sharpness +1: hợp cảnh nhiều chi tiết và lấy nét cẩn thận.",
+        "Velvia cùng Color +2 đã rất rực, nên trong khung chỉ cần một mảng màu mạnh."
+      ],
+      "avoid": "Da người dễ bị đỏ; chụp chân dung nên chọn công thức dịu hơn."
+    }
+  },
+  "boston-kodak-tri-x-400-look": {
+    "en": {
+      "bestFor": "Street and documentary work in any light with strong shapes.",
+      "tips": [
+        "Shadow +2 drops dark areas quickly, so expose for the part of the shadow you need.",
+        "Don't avoid ISO 3200–6400; more texture suits this one.",
+        "Look for contrast between subject and background, since color won't separate them."
+      ],
+      "avoid": "Not for smooth skin or fine, clean tones."
+    },
+    "vi": {
+      "bestFor": "Ảnh đường phố và tư liệu, ánh sáng nào cũng được miễn hình khối rõ.",
+      "tips": [
+        "Shadow +2 làm vùng tối chìm nhanh, nên đo sáng theo phần tối bạn cần giữ.",
+        "Đừng ngại ISO 3200–6400; càng nhiều chất hạt càng hợp.",
+        "Tìm chênh lệch sáng tối giữa chủ thể và nền, vì không còn màu để tách chúng."
+      ],
+      "avoid": "Không hợp da mịn hay tông mượt, sạch."
+    }
+  },
+  "boston-kodak-ektachrome-look": {
+    "en": {
+      "bestFor": "Travel and buildings in clean daylight.",
+      "tips": [
+        "Like slide film it has little room in the highlights, so check them before moving on.",
+        "The small blue shift keeps white walls clean instead of creamy.",
+        "No grain and a limit of ISO 800: use it while there is plenty of light."
+      ],
+      "avoid": "Looks cold in open shade or at dusk."
+    },
+    "vi": {
+      "bestFor": "Du lịch và kiến trúc dưới ánh sáng ngày trong trẻo.",
+      "tips": [
+        "Giống film slide, vùng sáng ít chỗ cứu, nên kiểm tra lại trước khi đi tiếp.",
+        "Độ lệch xanh nhẹ giữ tường trắng sạch thay vì ngả kem.",
+        "Không hạt và ISO tối đa 800: dùng khi còn nhiều ánh sáng."
+      ],
+      "avoid": "Trong bóng râm hoặc lúc chập tối sẽ khá lạnh."
+    }
+  },
+  "boston-fujicolor-c200-look": {
+    "en": {
+      "bestFor": "Everyday daylight walks, plants and neighborhood scenes.",
+      "tips": [
+        "Nothing here is extreme, so it can stay on the camera all day.",
+        "Greens are its strength: parks, balconies and street trees.",
+        "Give it the +1/3 EV; underexposed Classic Negative gets heavy in the shadows."
+      ],
+      "avoid": "Skin can look a little cool without direct sun."
+    },
+    "vi": {
+      "bestFor": "Đi dạo ban ngày, cây cối và cảnh quanh nhà.",
+      "tips": [
+        "Không thông số nào quá tay, nên có thể để máy ở công thức này cả ngày.",
+        "Mạnh nhất ở màu xanh lá: công viên, ban công, hàng cây ven đường.",
+        "Nhớ bù +1/3 EV; Classic Negative thiếu sáng thì vùng tối rất nặng."
+      ],
+      "avoid": "Không có nắng trực tiếp thì da hơi lạnh."
+    }
+  },
+  "boston-fuji-superia-400-look": {
+    "en": {
+      "bestFor": "Busy streets, festivals and evening markets.",
+      "tips": [
+        "Shadow +2 is steep; DR400 protects the bright end, but the dark end needs your exposure.",
+        "Reds stand out against the cool shadows, so signs, lanterns and clothes make good subjects.",
+        "In the dark, raise exposure a little more than +1/3 EV if the street goes black."
+      ],
+      "avoid": "Too contrasty for gentle portraits."
+    },
+    "vi": {
+      "bestFor": "Phố đông, lễ hội và chợ tối.",
+      "tips": [
+        "Shadow +2 khá gắt; DR400 lo vùng sáng, còn vùng tối phụ thuộc vào cách bạn đo sáng.",
+        "Màu đỏ nổi bật trên vùng tối lạnh, nên biển hiệu, đèn lồng, quần áo là chủ thể tốt.",
+        "Trời tối mà phố đen kịt thì bù nhiều hơn +1/3 EV một chút."
+      ],
+      "avoid": "Quá tương phản cho chân dung nhẹ nhàng."
+    }
+  },
+  "boston-cinestill-800t-look": {
+    "en": {
+      "bestFor": "City streets at night, neon and wet pavement.",
+      "tips": [
+        "Leave it at 3200K; that fixed value is what turns the night blue.",
+        "Put a lit window or sign in the frame so there is warmth against the blue.",
+        "The recipe doesn't add the red glow around lamps; a diffusion filter gets closer."
+      ],
+      "avoid": "Daylight scenes turn strongly blue."
+    },
+    "vi": {
+      "bestFor": "Phố đêm, đèn neon và mặt đường ướt.",
+      "tips": [
+        "Giữ nguyên 3200K; chính con số cố định này làm đêm ngả xanh.",
+        "Đưa một ô cửa sáng hoặc biển hiệu vào khung để có sắc ấm đối lại nền xanh.",
+        "Công thức không tạo quầng đỏ quanh đèn; gắn filter khuếch tán sẽ gần hơn."
+      ],
+      "avoid": "Chụp ban ngày sẽ xanh đậm."
+    }
+  },
+  "boston-ilford-hp5-look": {
+    "en": {
+      "bestFor": "Portraits and street scenes in soft or mixed light.",
+      "tips": [
+        "Less shadow depth than the Tri-X version from the same source, so faces keep more tone.",
+        "DR400 holds bright skies, useful because black and white can't rely on blue to show them.",
+        "Up to ISO 6400 the added grain hides most of the noise."
+      ],
+      "avoid": "On a flat grey day it may need more contrast."
+    },
+    "vi": {
+      "bestFor": "Chân dung và đường phố trong ánh sáng dịu hoặc lẫn nhiều nguồn.",
+      "tips": [
+        "Vùng tối nhẹ hơn bản Tri-X cùng nguồn, nên khuôn mặt giữ được nhiều sắc độ hơn.",
+        "DR400 giữ được trời sáng, rất cần vì đen trắng không có màu xanh để tách trời.",
+        "Tới ISO 6400, lớp hạt thêm vào che gần hết nhiễu."
+      ],
+      "avoid": "Ngày xám phẳng có thể cần thêm tương phản."
+    }
+  },
+  "boston-agfa-vista-look": {
+    "en": {
+      "bestFor": "Sunny streets, flowers and colorful walls.",
+      "tips": [
+        "Color +3 on Velvia is close to the limit, so simple scenes with few colors look best.",
+        "Red and magenta clip first; watch the histogram on flowers and signs.",
+        "The Daylight balance keeps the warm shift predictable from shot to shot."
+      ],
+      "avoid": "Faces easily turn too red."
+    },
+    "vi": {
+      "bestFor": "Phố nắng, hoa và những bức tường nhiều màu.",
+      "tips": [
+        "Color +3 trên Velvia đã gần kịch, nên cảnh đơn giản, ít màu sẽ đẹp nhất.",
+        "Đỏ và hồng tím bị bệt trước tiên; để ý histogram khi chụp hoa và biển hiệu.",
+        "Cân bằng trắng Daylight giữ độ ấm ổn định giữa các tấm."
+      ],
+      "avoid": "Khuôn mặt dễ bị quá đỏ."
+    }
+  },
+  "boston-lomography-look": {
+    "en": {
+      "bestFor": "Parties, toys, street oddities and playful experiments.",
+      "tips": [
+        "Start from +2/3 EV as the source suggests; the steep curve eats shadows otherwise.",
+        "Highlight +2 blows out bright areas on purpose, so don't fight it.",
+        "Both white balance shifts are positive, which gives a pink-magenta cast; try it on neutral walls first."
+      ],
+      "avoid": "Not for accurate color or delicate light."
+    },
+    "vi": {
+      "bestFor": "Tiệc tùng, đồ chơi, những thứ lạ trên phố và thử nghiệm cho vui.",
+      "tips": [
+        "Bắt đầu từ +2/3 EV như nguồn gợi ý; không thì đường cong gắt sẽ nuốt hết vùng tối.",
+        "Highlight +2 cố ý làm cháy vùng sáng, đừng cố cứu.",
+        "Cả hai độ lệch cân bằng trắng đều dương nên ảnh ám hồng tím; thử trước với tường màu trung tính."
+      ],
+      "avoid": "Không hợp khi cần màu chuẩn hay ánh sáng tinh tế."
+    }
+  },
+  "boston-polaroid-instant-look": {
+    "en": {
+      "bestFor": "Cozy rooms, still life and casual portraits in soft light.",
+      "tips": [
+        "Highlight −2 and +2/3 EV together give the milky brightness.",
+        "DR100 offers no extra highlight protection, so keep the sun out of the frame.",
+        "Crop to a square afterwards if you want the instant-print shape."
+      ],
+      "avoid": "Hard sun defeats the soft, flat look."
+    },
+    "vi": {
+      "bestFor": "Góc phòng ấm cúng, tĩnh vật và chân dung thân mật trong ánh sáng dịu.",
+      "tips": [
+        "Highlight −2 cộng với +2/3 EV tạo độ sáng đục như sữa.",
+        "DR100 không bảo vệ thêm vùng sáng, nên tránh để mặt trời lọt vào khung.",
+        "Muốn giống ảnh lấy liền thì cắt vuông sau khi chụp."
+      ],
+      "avoid": "Nắng gắt làm mất chất mềm, phẳng."
+    }
+  },
+  "boston-warm-summer-look": {
+    "en": {
+      "bestFor": "Beaches, road trips and late afternoons.",
+      "tips": [
+        "The warmth is built into the white balance, so it works even when the sun is a bit pale.",
+        "Highlight −1 softens sand and water glare, but DR200 still needs care at noon.",
+        "Include some blue sea or sky to balance all the amber."
+      ],
+      "avoid": "Near sunset it can become too orange."
+    },
+    "vi": {
+      "bestFor": "Biển, những chuyến đi đường dài và cuối buổi chiều.",
+      "tips": [
+        "Độ ấm nằm sẵn trong cân bằng trắng, nên nắng hơi nhạt vẫn lên màu.",
+        "Highlight −1 làm dịu độ chói của cát và nước, nhưng DR200 vẫn cần cẩn thận lúc trưa.",
+        "Cho thêm chút xanh của biển hoặc trời để cân lại sắc hổ phách."
+      ],
+      "avoid": "Sát hoàng hôn có thể bị quá cam."
+    }
+  },
+  "boston-faded-film-look": {
+    "en": {
+      "bestFor": "Quiet streets and reflective portraits in soft light.",
+      "tips": [
+        "Highlight, Shadow and Color are all at −2, so the scene itself must bring the shape.",
+        "Directional side light stops the flat curve from looking simply dull.",
+        "+2/3 EV is part of the fade; without it the picture is only grey."
+      ],
+      "avoid": "Flat light plus this flat curve can look lifeless."
+    },
+    "vi": {
+      "bestFor": "Phố vắng và chân dung trầm lắng trong ánh sáng dịu.",
+      "tips": [
+        "Highlight, Shadow và Color đều −2, nên bản thân cảnh phải có hình khối rõ.",
+        "Ánh sáng xiên giúp đường cong phẳng không biến thành nhạt nhẽo.",
+        "+2/3 EV là một phần của độ phai; thiếu nó ảnh chỉ còn màu xám."
+      ],
+      "avoid": "Ánh sáng phẳng cộng đường cong phẳng dễ làm ảnh thiếu sức sống."
+    }
+  },
+  "boston-moody-film-look": {
+    "en": {
+      "bestFor": "Rainy days, dim rooms and brooding portraits.",
+      "tips": [
+        "Keep the −1/3 EV; brightening the frame removes the mood.",
+        "Let one small area hold the light, such as a window, a face or a lamp.",
+        "Eterna with Color 0 is quiet, so wet streets and dark clothes fit better than bright ones."
+      ],
+      "avoid": "Loses its purpose in bright sun."
+    },
+    "vi": {
+      "bestFor": "Ngày mưa, phòng thiếu sáng và chân dung trầm tư.",
+      "tips": [
+        "Giữ −1/3 EV; kéo sáng lên là mất không khí.",
+        "Để một vùng nhỏ giữ ánh sáng, như cửa sổ, khuôn mặt hoặc ngọn đèn.",
+        "Eterna với Color 0 rất trầm, nên đường ướt và đồ tối màu hợp hơn đồ sặc sỡ."
+      ],
+      "avoid": "Mất tác dụng khi nắng to."
+    }
+  },
+  "boston-cinematic-teal-orange-look": {
+    "en": {
+      "bestFor": "Urban portraits and city scenes with mixed warm and cool light.",
+      "tips": [
+        "The camera can't grade shadows and highlights separately, so find the split in the scene: warm subject, blue background.",
+        "Color Chrome FX Blue on Strong deepens skies and painted blue walls.",
+        "Dusk, just after the lamps come on, does most of the work for you."
+      ],
+      "avoid": "In plain even light the two-color effect barely shows."
+    },
+    "vi": {
+      "bestFor": "Chân dung trong phố và cảnh đô thị có cả ánh sáng ấm lẫn lạnh.",
+      "tips": [
+        "Máy không chỉnh màu riêng cho vùng sáng và tối, nên hãy tìm sẵn trong cảnh: chủ thể ấm, nền xanh.",
+        "Color Chrome FX Blue ở mức Strong làm trời và tường xanh đậm hơn.",
+        "Lúc chập tối, khi đèn vừa bật, cảnh đã có sẵn hai sắc màu."
+      ],
+      "avoid": "Ánh sáng đều, đơn sắc thì hiệu ứng hai màu gần như không thấy."
+    }
+  },
+  "boston-high-contrast-bw-look": {
+    "en": {
+      "bestFor": "Strong sun, architecture and silhouettes.",
+      "tips": [
+        "With +3 at both ends, mid-tones nearly vanish: compose with shapes instead of detail.",
+        "Expose for the bright areas and let the rest fall to black.",
+        "Hard midday light, usually a problem, is an advantage here."
+      ],
+      "avoid": "Unforgiving on faces and low-contrast scenes."
+    },
+    "vi": {
+      "bestFor": "Nắng mạnh, kiến trúc và bóng người ngược sáng.",
+      "tips": [
+        "Cả hai đầu đều +3 nên trung tông gần như biến mất: hãy bố cục bằng hình khối thay vì chi tiết.",
+        "Đo sáng theo vùng sáng, phần còn lại cứ để chìm vào đen.",
+        "Nắng gắt giữa trưa thường là trở ngại, ở đây lại là lợi thế."
+      ],
+      "avoid": "Khắt khe với khuôn mặt và cảnh ít tương phản."
+    }
+  },
+  "boston-muted-pastel-look": {
+    "en": {
+      "bestFor": "Cafés, flowers and light, simple portraits.",
+      "tips": [
+        "Pale surroundings help: white tables, light walls and thin curtains.",
+        "Color −2 mutes everything equally, so choose subjects by tone before color.",
+        "Both white balance shifts are positive, so whites pick up a faint pink tint."
+      ],
+      "avoid": "Dark, heavy scenes just look washed out."
+    },
+    "vi": {
+      "bestFor": "Quán cà phê, hoa và chân dung sáng, giản dị.",
+      "tips": [
+        "Bối cảnh nhạt sẽ giúp nhiều: bàn trắng, tường sáng, rèm mỏng.",
+        "Color −2 làm dịu mọi màu như nhau, nên chọn chủ thể theo sắc độ trước rồi mới tới màu.",
+        "Cả hai độ lệch cân bằng trắng đều dương, nên màu trắng hơi ửng hồng."
+      ],
+      "avoid": "Cảnh tối, nặng nề chỉ trông bạc màu."
+    }
+  },
+  "boston-vivid-slide-look": {
+    "en": {
+      "bestFor": "Landscapes and foliage in soft, even daylight.",
+      "tips": [
+        "DR100 and Highlight +1 leave almost no margin, so keep the −1/3 EV.",
+        "The recipe brings its own contrast, so low or lightly clouded sun suits it better than noon.",
+        "ISO is capped at 400; use a tripod at dawn and dusk."
+      ],
+      "avoid": "Avoid portraits and harsh midday contrast."
+    },
+    "vi": {
+      "bestFor": "Phong cảnh và cây lá dưới ánh sáng ngày dịu, đều.",
+      "tips": [
+        "DR100 cùng Highlight +1 gần như không còn khoảng dư, nên giữ −1/3 EV.",
+        "Công thức đã tự mang tương phản, nên nắng thấp hoặc có mây nhẹ hợp hơn giữa trưa.",
+        "ISO tối đa 400; bình minh và hoàng hôn nên dùng chân máy."
+      ],
+      "avoid": "Tránh chân dung và tương phản gắt giữa trưa."
+    }
+  },
+  "boston-golden-hour-look": {
+    "en": {
+      "bestFor": "The last hour of sun, especially backlit people.",
+      "tips": [
+        "Red +4 is a lot: in light that is already orange, try +2 first.",
+        "Add +2/3 EV for backlit faces and let DR400 look after the sky.",
+        "After the sun has gone, the fixed warmth still gives a trace of sunset."
+      ],
+      "avoid": "Skin can turn orange right at sunset."
+    },
+    "vi": {
+      "bestFor": "Giờ nắng cuối ngày, nhất là chụp người ngược sáng.",
+      "tips": [
+        "Red +4 là khá nhiều: khi ánh sáng đã cam sẵn, thử +2 trước.",
+        "Bù +2/3 EV cho khuôn mặt ngược sáng, còn bầu trời để DR400 lo.",
+        "Mặt trời lặn rồi, độ ấm cố định vẫn để lại chút màu hoàng hôn."
+      ],
+      "avoid": "Đúng lúc hoàng hôn, da dễ bị cam."
+    }
+  },
+  "boston-cool-tungsten-look": {
+    "en": {
+      "bestFor": "Artificially lit interiors, night streets and blue hour.",
+      "tips": [
+        "Under ordinary warm bulbs the blue shift lands close to neutral and slightly cool.",
+        "At blue hour the same settings turn everything deep blue, so include a warm lamp.",
+        "DR400 helps keep bare bulbs from burning out completely."
+      ],
+      "avoid": "Unflattering on skin in daylight."
+    },
+    "vi": {
+      "bestFor": "Trong nhà dưới ánh đèn, phố đêm và giờ xanh.",
+      "tips": [
+        "Dưới đèn vàng thông thường, độ lệch xanh đưa màu về gần trung tính và hơi lạnh.",
+        "Vào giờ xanh, cùng thông số này cho màu xanh rất đậm, nên thêm một ngọn đèn ấm vào khung.",
+        "DR400 giúp bóng đèn trần không cháy hoàn toàn."
+      ],
+      "avoid": "Ban ngày làm màu da kém đẹp."
+    }
+  },
+  "boston-autumn-tones-look": {
+    "en": {
+      "bestFor": "Autumn leaves, woods and old brick.",
+      "tips": [
+        "Color Chrome on Strong adds depth to saturated leaves, so let them fill the frame.",
+        "Light cloud keeps leaf color even; low side light adds texture.",
+        "It also suits wooden interiors, cafés and brown clothes."
+      ],
+      "avoid": "Spring greens look dull and yellowish."
+    },
+    "vi": {
+      "bestFor": "Lá mùa thu, rừng cây và tường gạch cũ.",
+      "tips": [
+        "Color Chrome ở mức Strong tăng chiều sâu cho lá đậm màu, nên để lá chiếm nhiều khung hình.",
+        "Mây nhẹ giữ màu lá đều; nắng xiên thấp làm nổi vân.",
+        "Cũng hợp nội thất gỗ, quán cà phê và trang phục nâu."
+      ],
+      "avoid": "Màu xanh non của mùa xuân sẽ xỉn và ngả vàng."
+    }
+  },
+  "boston-street-photography-look": {
+    "en": {
+      "bestFor": "Candid streets and markets, from day into evening.",
+      "tips": [
+        "DR400 and ISO up to 6400 let you walk from sun into an alley without changing anything.",
+        "Shadow +2 simplifies messy backgrounds; place the subject in the light.",
+        "Color −1 keeps bright signs from stealing attention."
+      ],
+      "avoid": "Too dry for scenes that are all about color."
+    },
+    "vi": {
+      "bestFor": "Đường phố và chợ, từ ban ngày sang chiều tối.",
+      "tips": [
+        "DR400 và ISO tới 6400 cho phép đi từ chỗ nắng vào ngõ tối mà không phải chỉnh gì.",
+        "Shadow +2 làm gọn hậu cảnh lộn xộn; hãy đặt chủ thể ở chỗ sáng.",
+        "Color −1 giữ biển hiệu sặc sỡ không giành mất chú ý."
+      ],
+      "avoid": "Quá khô khan với những cảnh mà màu sắc là chính."
+    }
+  },
+  "boston-portrait-soft-skin-look": {
+    "en": {
+      "bestFor": "Headshots and family pictures in window light.",
+      "tips": [
+        "Sharpness −2 softens skin texture, so focus carefully on the eyes to keep them crisp.",
+        "Face the subject towards a window and use the pale wall behind you as a reflector.",
+        "The +1/3 EV smooths skin a little more; check foreheads for shine."
+      ],
+      "avoid": "Too soft for detail, buildings or landscapes."
+    },
+    "vi": {
+      "bestFor": "Chân dung cận và ảnh gia đình bên cửa sổ.",
+      "tips": [
+        "Sharpness −2 làm mềm da, nên lấy nét kỹ vào mắt để mắt vẫn rõ.",
+        "Cho người mẫu quay về phía cửa sổ, tận dụng bức tường sáng sau lưng bạn để hắt sáng.",
+        "+1/3 EV làm da mịn thêm; để ý trán bị bóng."
+      ],
+      "avoid": "Quá mềm cho chi tiết, nhà cửa hay phong cảnh."
+    }
   }
 }

@@ -28,6 +28,14 @@ import { useRecipeText } from "@/hooks/use-recipe-text";
 import { Link } from "@/i18n/navigation";
 import { filterHrefForTag, groupSettings, sourceOf, type Recipe } from "@/lib/recipes";
 
+/** `Detail` message keys for the links to the original page, per source. */
+const SOURCE_LINK_KEYS: Record<string, { read: string; view: string }> = {
+  fujirecipes: { read: "readSource", view: "viewSource" },
+  "arpit-phillips": { read: "readArpit", view: "viewArpit" },
+  "boston-film": { read: "readBoston", view: "viewBoston" },
+  custom: { read: "readCustom", view: "viewCustom" },
+};
+
 export function RecipeDetail({
   recipe,
   titleAs: Title = "h2",
@@ -48,8 +56,7 @@ export function RecipeDetail({
   const tSources = useTranslations("Sources");
   // Which wording fits the link to the original page.
   const source = sourceOf(recipe);
-  const readKey = recipe.custom ? "readCustom" : source === "arpit-phillips" ? "readArpit" : "readSource";
-  const viewKey = recipe.custom ? "viewCustom" : source === "arpit-phillips" ? "viewArpit" : "viewSource";
+  const { read: readKey, view: viewKey } = SOURCE_LINK_KEYS[source] ?? SOURCE_LINK_KEYS.fujirecipes;
 
   /** The settings as plain text, in the language on screen. */
   function settingsText() {

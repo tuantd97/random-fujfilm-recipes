@@ -232,7 +232,9 @@
     "copySource": "Source: {url}",
     "source": "Source:",
     "readArpit": "Read the full derivation on arpitphillips.com",
-    "viewArpit": "View on arpitphillips.com"
+    "viewArpit": "View on arpitphillips.com",
+    "readBoston": "Read the recipe page on thebostonfilm.com",
+    "viewBoston": "View on thebostonfilm.com"
   },
   "NotFound": {
     "title": "Page not found",
@@ -327,6 +329,10 @@
     "arpit-phillips": {
       "name": "Arpit Phillips",
       "description": "Recipes from arpitphillips.com: film emulations, designed looks and an artist series."
+    },
+    "boston-film": {
+      "name": "The Boston Film",
+      "description": "Recipes from thebostonfilm.com: classic film looks and everyday styles, meant as starting points."
     }
   },
   "Pwa": {

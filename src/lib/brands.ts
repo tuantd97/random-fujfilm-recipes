@@ -1,5 +1,5 @@
 // Groups recipes by the maker of the film stock they emulate, for the brand filter.
-// Derived from `emulates` (fujirecipes.io) or from the card labels (arpitphillips.com),
+// Derived from `emulates` (fujirecipes.io, thebostonfilm.com) or from the card labels (arpitphillips.com),
 // so scraped data needs no changes.
 import type { Recipe } from "@/lib/recipes";
 
