@@ -199,7 +199,7 @@
     "searchLabel": "Tìm công thức",
     "simLabel": "Lọc theo film simulation",
     "allSims": "Mọi film simulation",
-    "resultCount": "{shown} / {total} công thức",
+    "resultCount": "{count} công thức",
     "clear": "Xoá bộ lọc",
     "empty": "Không có công thức nào khớp bộ lọc.",
     "bestFor": "Ánh sáng hợp:",

@@ -203,7 +203,7 @@ export function RecipeCatalog({
 
       <div className="flex items-center justify-between gap-2 text-sm text-muted-foreground">
         <p aria-live="polite">
-          {t("resultCount", { shown: results.length, total: inSource.length })}
+          {t("resultCount", { count: results.length })}
         </p>
         {hasFilters && (
           <Button

@@ -199,7 +199,7 @@
     "searchLabel": "Search recipes",
     "simLabel": "Filter by film simulation",
     "allSims": "All film simulations",
-    "resultCount": "{shown} / {total} recipes",
+    "resultCount": "{count, plural, one {# recipe} other {# recipes}}",
     "clear": "Clear filters",
     "empty": "No recipe matches these filters.",
     "bestFor": "Best light:",
