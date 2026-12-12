@@ -42,8 +42,8 @@
     "forecastIntroIn": "Light over the next {hours} hours from the forecast, each slot with its top {top} from {count, plural, one {# recipe} other {# recipes}} in {scope}.",
     "readingForecast": "Reading the hourly forecast…",
     "needForecast": "The forecast needs the weather. Pick a location above.",
-    "randomIntro": "{picks} random recipes from {count}",
-    "randomIntroIn": "{picks} random recipes from {count} in {scope}",
+    "randomIntro": "{picks, plural, one {# random recipe} other {# random recipes}} from {count}",
+    "randomIntroIn": "{picks, plural, one {# random recipe} other {# random recipes}} from {count} in {scope}",
     "pressSpace": "· press <kbd>Space</kbd>",
     "reroll": "Draw again",
     "detailHeading": "Recipe details"

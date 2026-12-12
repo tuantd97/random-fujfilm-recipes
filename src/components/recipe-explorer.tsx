@@ -2,12 +2,14 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { CalendarClock, CloudSun, Shuffle, Sparkles } from "lucide-react";
+import { useSearchParams } from "next/navigation";
 import { useTranslations } from "next-intl";
 
 import { ForecastHighlights, ForecastOutlook, slotElementId } from "@/components/forecast-outlook";
 import { RecipeDetail } from "@/components/recipe-detail";
 import { RecipePickCard } from "@/components/recipe-pick-card";
-import { ScopeFilters, type Scope } from "@/components/scope-filters";
+import { ScopeFilters } from "@/components/scope-filters";
+import { SourceFilter } from "@/components/source-switcher";
 import { WeatherPanel } from "@/components/weather-panel";
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
@@ -15,17 +17,21 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { useRecipeText } from "@/hooks/use-recipe-text";
 import { applyOverride, useSkyOverride } from "@/hooks/use-sky-override";
 import { useWeather } from "@/hooks/use-weather";
+import { usePathname } from "@/i18n/navigation";
+import { parseHomeParams, withResults, type PickScope } from "@/lib/home-params";
 import { findScene, findTag, pickRandomSet, recipes, recipesInScope, type Recipe } from "@/lib/recipes";
 import { forecastHighlights, forecastSlots, OUTLOOK_HOURS } from "@/lib/forecast-slots";
 import { phaseNow, readNow } from "@/lib/light";
 import { readingProfile, recommendFor } from "@/lib/recommend";
+import { findSource, type SourceSlug } from "@/lib/sources";
 
 const PICK_COUNT = 3;
 
 type Mode = "now" | "forecast" | "random";
 
-function syncUrl({ scene, tag }: Scope, recipeSlug?: string) {
+function syncUrl({ scene, tag, source }: PickScope, recipeSlug?: string) {
   const params = new URLSearchParams();
+  if (source) params.set("source", source);
   if (scene) params.set("scene", scene);
   if (tag) params.set("tag", tag);
   if (recipeSlug) params.set("r", recipeSlug);
@@ -35,18 +41,17 @@ function syncUrl({ scene, tag }: Scope, recipeSlug?: string) {
 
 export function RecipeExplorer({
   initialSlug,
-  initialScene,
-  initialTag,
+  initialScope,
 }: {
   initialSlug?: string;
-  initialScene?: string;
-  initialTag?: string;
+  initialScope: PickScope;
 }) {
   const t = useTranslations("Home");
   const tLight = useTranslations("Light");
+  const tSources = useTranslations("Sources");
   const text = useRecipeText();
   const weather = useWeather();
-  const [scope, setScope] = useState<Scope>({ scene: initialScene, tag: initialTag });
+  const [scope, setScope] = useState<PickScope>(initialScope);
   const [mode, setMode] = useState<Mode>("now");
   const [randomPicks, setRandomPicks] = useState<Recipe[]>([]);
   // A recipe the user clicked (or opened via ?r=). Undefined = show the first card.
@@ -55,10 +60,31 @@ export function RecipeExplorer({
   const [flashSlot, setFlashSlot] = useState<number>();
   const detailRef = useRef<HTMLElement>(null);
 
+  // Next keeps this page mounted, so follow the URL when it changes from outside (the Home
+  // link, browser Back). Other pages' URLs don't count while this one is kept in the background.
+  const onHome = usePathname() === "/";
+  const searchParams = useSearchParams();
+  const urlSearch = searchParams.toString();
+  const [seenSearch, setSeenSearch] = useState(urlSearch);
+  if (onHome && urlSearch !== seenSearch) {
+    setSeenSearch(urlSearch);
+    const next = parseHomeParams(Object.fromEntries(searchParams));
+    if (next.scene !== scope.scene || next.tag !== scope.tag || next.source !== scope.source) {
+      setScope(next);
+      setMode("now");
+      setRandomPicks([]);
+      setSelectedSlug(searchParams.get("r") ?? undefined);
+    }
+  }
+
   const pool = recipesInScope(scope);
   const activeScene = findScene(scope.scene);
   const activeTag = findTag(scope.tag);
+  const activeSource = findSource(scope.source);
+  // A narrow filter can leave fewer recipes than we normally show.
+  const picks = Math.min(PICK_COUNT, pool.length);
   const scopeLabel = [
+    activeSource && tSources(`${activeSource.slug}.name`),
     activeScene && text.sceneName(activeScene.slug, activeScene.name),
     activeTag && text.tagName(activeTag.name),
   ]
@@ -114,7 +140,7 @@ export function RecipeExplorer({
     recipes.find((r) => r.slug === selectedSlug) ?? (list.length > 0 ? list[0] : undefined);
 
   const roll = useCallback(
-    (inScope: Scope, avoid: string[]) => {
+    (inScope: PickScope, avoid: string[]) => {
       setRandomPicks(pickRandomSet(recipesInScope(inScope), PICK_COUNT, avoid));
       setSelectedSlug(undefined);
       setRolls((n) => n + 1);
@@ -146,11 +172,18 @@ export function RecipeExplorer({
     setTimeout(() => setFlashSlot(undefined), 1600);
   }
 
-  function changeScope(next: Scope) {
+  /** Switching source keeps the other filters unless they'd leave nothing to pick from. */
+  function changeSource(source?: SourceSlug) {
+    changeScope(withResults({ ...scope, source }));
+  }
+
+  function changeScope(next: PickScope) {
     setScope(next);
     setSelectedSlug(undefined);
     syncUrl(next);
+    // Picks from the old filters must not show up when the random tab is opened later.
     if (mode === "random") roll(next, randomPicks.map((r) => r.slug));
+    else setRandomPicks([]);
   }
 
   function selectRecipe(recipe: Recipe) {
@@ -194,9 +227,16 @@ export function RecipeExplorer({
         onOpen={openSlot}
       />
 
+      <SourceFilter active={scope.source} onChange={changeSource} />
+
       <section className="flex flex-col gap-3">
         <h2 className="text-sm font-medium text-muted-foreground">{t("filterHeading")}</h2>
-        <ScopeFilters scene={scope.scene} tag={scope.tag} onChange={changeScope} />
+        <ScopeFilters
+          scene={scope.scene}
+          tag={scope.tag}
+          source={scope.source}
+          onChange={(next) => changeScope({ ...next, source: scope.source })}
+        />
       </section>
 
       <Tabs value={mode} onValueChange={(value) => changeMode(value as Mode)} className="gap-4">
@@ -219,7 +259,7 @@ export function RecipeExplorer({
               <>
                 <span>
                   {t.rich("topFor", {
-                    count: PICK_COUNT,
+                    count: picks,
                     summary: `${tLight(profile.summary.phase)} · ${tLight(profile.summary.sky)}`,
                     b: (chunks) => <span className="font-medium text-foreground">{chunks}</span>,
                   })}
@@ -267,7 +307,7 @@ export function RecipeExplorer({
             {slots.length > 0
               ? t(scopeLabel ? "forecastIntroIn" : "forecastIntro", {
                   hours: OUTLOOK_HOURS,
-                  top: PICK_COUNT,
+                  top: picks,
                   count: pool.length,
                   scope: scopeLabel,
                 })
@@ -292,7 +332,7 @@ export function RecipeExplorer({
           <div className="flex flex-wrap items-center justify-between gap-2">
             <p className="text-sm text-muted-foreground">
               {t(scopeLabel ? "randomIntroIn" : "randomIntro", {
-                picks: PICK_COUNT,
+                picks,
                 count: pool.length,
                 scope: scopeLabel,
               })}

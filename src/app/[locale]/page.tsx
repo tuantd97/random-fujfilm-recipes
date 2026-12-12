@@ -2,22 +2,19 @@ import { Suspense } from "react";
 import { useTranslations } from "next-intl";
 
 import { RecipeExplorer } from "@/components/recipe-explorer";
-import { findScene, findTag, recipes } from "@/lib/recipes";
+import { parseHomeParams } from "@/lib/home-params";
+import { recipes } from "@/lib/recipes";
 
 async function Explorer({
   searchParams,
 }: {
   searchParams: PageProps<"/[locale]">["searchParams"];
 }) {
-  const { r, scene, tag } = await searchParams;
-  const initialScene = findScene(typeof scene === "string" ? scene : undefined);
+  const query = await searchParams;
+  const { r } = query;
   const initialRecipe = typeof r === "string" ? recipes.find((x) => x.slug === r) : undefined;
   return (
-    <RecipeExplorer
-      initialSlug={initialRecipe?.slug}
-      initialScene={initialScene?.slug}
-      initialTag={findTag(typeof tag === "string" ? tag : undefined)?.slug}
-    />
+    <RecipeExplorer initialSlug={initialRecipe?.slug} initialScope={parseHomeParams(query)} />
   );
 }
 

@@ -15,6 +15,7 @@ A web app that suggests Fujifilm film simulation recipes based on the weather wh
 - Top header with a menu to switch between Home and Recipes, and an **EN | VI** language switcher
 - **Three recipe sources**: the Recipes menu lists *All recipes*, *FujiRecipes* (39, from fujirecipes.io), *Arpit Phillips* (66, from arpitphillips.com Originals and Artist series) and *The Boston Film* (24, from thebostonfilm.com). Each has a page at `/recipes/source/<slug>` (`fujirecipes`, `arpit-phillips`, `boston-film`), with the same filters as `/recipes` and a tab row that carries them across. Some films exist in several sources with different settings; all are kept and every recipe shows its source.
 - **Film brand filter** (Kodak, Fujifilm, Cine, Ilford & Harman, other brands, looks) on every list (`?brand=<slug>`). It is derived in `src/lib/brands.ts`: from `emulates` for FujiRecipes and The Boston Film, from the source's own card labels for Arpit Phillips. Old `/recipes/brand/<slug>` links redirect to the filter.
+- The home page has the same source tabs as a filter (default: all). The "Now", "Next 12 h" and "Random" picks and the heads-ups all draw from the chosen source; it lives in the URL (`/<locale>?source=<slug>`).
 - Each recipe has its own shareable link: `/<locale>?r=<slug>` (with a filter: `/<locale>?scene=<scene>&r=<slug>`)
 - English and Vietnamese throughout, including shooting tips, recipe descriptions and setting names
 
