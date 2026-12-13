@@ -1,6 +1,6 @@
 "use client";
 
-import { ChevronDown, House, LibraryBig } from "lucide-react";
+import { ChevronDown, LibraryBig } from "lucide-react";
 import { useTranslations } from "next-intl";
 
 import {
@@ -16,23 +16,8 @@ import { sourceHref, sources } from "@/lib/sources";
 import { cn } from "@/lib/utils";
 
 const itemClass =
-  "flex items-center gap-1.5 rounded-md px-2.5 py-1.5 text-sm font-medium text-muted-foreground transition-colors hover:bg-muted hover:text-foreground";
+  "flex items-center gap-1.5 whitespace-nowrap rounded-md px-2.5 py-1.5 text-sm font-medium text-muted-foreground transition-colors hover:bg-muted hover:text-foreground";
 const activeClass = "bg-muted text-foreground";
-
-function HomeLink({ active }: { active: boolean }) {
-  const t = useTranslations("Nav");
-  return (
-    <Link
-      href="/"
-      aria-current={active ? "page" : undefined}
-      className={cn(itemClass, active && activeClass)}
-    >
-      <House className="size-4" />
-      <span className="hidden min-[420px]:inline">{t("home")}</span>
-      <span className="sr-only min-[420px]:hidden">{t("home")}</span>
-    </Link>
-  );
-}
 
 function RecipesMenu({ pathname }: { pathname: string }) {
   const t = useTranslations("Nav");
@@ -52,7 +37,7 @@ function RecipesMenu({ pathname }: { pathname: string }) {
       <DropdownMenuTrigger
         className={cn(itemClass, "outline-none focus-visible:ring-3 focus-visible:ring-ring/50", active && activeClass)}
       >
-        <LibraryBig className="size-4" />
+        <LibraryBig className="size-4 max-[359px]:hidden" />
         {t("recipes")}
         <ChevronDown className="size-3.5 opacity-60" />
       </DropdownMenuTrigger>
@@ -80,7 +65,6 @@ export function NavLinks() {
   const pathname = usePathname();
   return (
     <nav aria-label={t("main")} className="flex items-center gap-1">
-      <HomeLink active={pathname === "/"} />
       <RecipesMenu pathname={pathname} />
     </nav>
   );
@@ -91,9 +75,8 @@ export function NavLinksFallback() {
   const t = useTranslations("Nav");
   return (
     <nav aria-label={t("main")} className="flex items-center gap-1">
-      <HomeLink active={false} />
       <Link href="/recipes" className={itemClass}>
-        <LibraryBig className="size-4" />
+        <LibraryBig className="size-4 max-[359px]:hidden" />
         {t("recipes")}
       </Link>
     </nav>

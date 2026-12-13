@@ -38,7 +38,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations("Metadata");
   return {
     icons: { apple: "/icons/apple-180.png" },
-    appleWebApp: { capable: true, title: "Fuji Recipe", statusBarStyle: "black-translucent" },
+    appleWebApp: { capable: true, title: "Fuji X Today", statusBarStyle: "black-translucent" },
     title: { default: t("title"), template: `%s · ${t("title")}` },
     description: t("description"),
   };

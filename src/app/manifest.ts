@@ -2,8 +2,8 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Random Fuji Recipe",
-    short_name: "Fuji Recipe",
+    name: "Fuji X Today",
+    short_name: "Fuji X Today",
     description: "Fujifilm film simulation recipes picked for the weather where you are.",
     // The proxy sends "/" to the visitor's language.
     start_url: "/",

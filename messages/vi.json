@@ -1,6 +1,6 @@
 {
   "Metadata": {
-    "title": "Random Fuji Recipe",
+    "title": "Fuji X Today",
     "description": "Chọn công thức màu Fujifilm theo thời tiết hôm nay, hoặc bốc ngẫu nhiên.",
     "recipesTitle": "Tất cả công thức",
     "recipesDescription": "Đầy đủ {count} công thức màu Fujifilm, lọc theo điều kiện chụp và film simulation.",
@@ -23,7 +23,7 @@
     "credits": "Nguồn dữ liệu",
     "weather": "Thời tiết: Open-Meteo",
     "places": "Địa danh: BigDataCloud",
-    "madeBy": "© 2026 Random Fuji Recipe · Làm bởi <ig>@tuan.tang.foto</ig>",
+    "madeBy": "© 2026 Fuji X Today · Làm bởi <ig>@tuan.tang.foto</ig>",
     "disclaimer": "Không liên kết với Fujifilm."
   },
   "Home": {

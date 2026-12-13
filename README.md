@@ -1,6 +1,6 @@
-# Random Fuji Recipe
+# Fuji X Today
 
-A web app that suggests Fujifilm film simulation recipes based on the weather where you are, or picks them at random. The data comes from [fujirecipes.io/recipes](https://fujirecipes.io/recipes).
+A web app that suggests which Fujifilm film simulation recipe to shoot today, based on the light and weather where you are, or picks one at random. The recipes come from [fujirecipes.io](https://fujirecipes.io/recipes), [arpitphillips.com](https://arpitphillips.com/recipes/) and [thebostonfilm.com](https://thebostonfilm.com/recipes/). Not affiliated with Fujifilm.
 
 - Next.js 16 (App Router, TypeScript)
 - Tailwind CSS v4 + shadcn/ui

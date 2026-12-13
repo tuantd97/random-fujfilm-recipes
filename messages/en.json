@@ -1,6 +1,6 @@
 {
   "Metadata": {
-    "title": "Random Fuji Recipe",
+    "title": "Fuji X Today",
     "description": "Pick a Fujifilm film simulation recipe for today's weather, or at random.",
     "recipesTitle": "All recipes",
     "recipesDescription": "All {count} Fujifilm film simulation recipes, filterable by shooting condition and film simulation.",
@@ -23,7 +23,7 @@
     "credits": "Credits",
     "weather": "Weather: Open-Meteo",
     "places": "Place names: BigDataCloud",
-    "madeBy": "© 2026 Random Fuji Recipe · Made by <ig>@tuan.tang.foto</ig>",
+    "madeBy": "© 2026 Fuji X Today · Made by <ig>@tuan.tang.foto</ig>",
     "disclaimer": "Not affiliated with Fujifilm."
   },
   "Home": {

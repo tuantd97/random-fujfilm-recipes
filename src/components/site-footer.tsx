@@ -21,7 +21,7 @@ export function SiteFooter() {
       <div className="mx-auto w-full max-w-3xl px-4 py-8 text-sm text-muted-foreground">
         <div className="grid gap-8 sm:grid-cols-[1.4fr_1fr_1fr]">
           <div>
-            <p className="font-semibold text-foreground">Random Fuji Recipe</p>
+            <p className="font-semibold text-foreground">Fuji X Today</p>
             <p className="mt-2 max-w-xs">{t("tagline")}</p>
           </div>
 
